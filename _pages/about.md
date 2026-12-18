@@ -46,7 +46,7 @@ See the full list of current and past research projects: [here](/research/).
 <br/>**Project leaders**: L. Moncla ([LIRIS](https://liris.cnrs.fr/))
 <br/>**Consortium**: [LIRIS](https://liris.cnrs.fr/) (teams: DM2L, BD and TWEAK), [Universidade Federal Rural de Pernambuco](https://www.ufrpe.br)
 
-[VulgatIA](https://fil.cnrs.fr/les-projets-2027-2028/) (10 k€) - Fédération Informatique de Lyon (2025-2026)
+[VulgatIA](https://fil.cnrs.fr/les-projets-2027-2028/) (10 k€) - Fédération Informatique de Lyon (2027-2028)
 :   Agentic pipeline for the automated identification and annotation of biblical quotations in medieval Latin texts
 <br/>**Project leaders**: L. Moncla ([LIRIS](https://liris.cnrs.fr/)) and M. Burghart ([CIHAM](https://ciham.ens-lyon.fr))
 <br/>**Consortium**: [LIRIS](https://liris.cnrs.fr/), [CIHAM](https://ciham.ens-lyon.fr)
@@ -60,12 +60,6 @@ See the full list of current and past research projects: [here](/research/).
 :   Segmentation de corpus lexicographiques numérisés à l’aide de LLMs : étude du Dictionnaire Universel François-Latin et de La Grande Encyclopédie
 <br/>**Project leaders**: L. Moncla ([LIRIS](https://liris.cnrs.fr/))
 <br/>**Consortium**: [LIRIS](https://liris.cnrs.fr/), [ICAR](http://icar.cnrs.fr/)
-
-[KOGIA]() - CIFRE (2023-2026)
-:   Large Language Models, Knowledge Graphs and Dynamic Graph Neural Networks for competitive intelligence
-<br/>**Project leaders**: L. Moncla ([LIRIS](https://liris.cnrs.fr/)) and P. Cleau ([Auvalie Innovation](https://auvalie.com))
-<br/>**Consortium**: [LIRIS](https://liris.cnrs.fr/), [Auvalie Innovation](https://auvalie.com)
-
 
 
 
