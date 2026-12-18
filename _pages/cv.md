@@ -36,9 +36,11 @@ Avr. 2024 - ...
 * **[Baptiste Brunet de la Charie](https://liris.cnrs.fr/page-membre/baptiste-brunet-charie)**, Design of a semantic search engine to improve medical risk management: an approach based on the exploitation of internal data and scientific literature. Co-supervised with [Elod Egyed-Zsigmond](https://perso.liris.cnrs.fr/eegyedzs/dw/doku.php). CIFRE.
 
 
-Dec. 2023 - ...
+Dec. 2023 - Dec. 2006
 :   
 * **[Yassir Lairgi](https://lairgiyassir.github.io)**, Detection of Weak Signals in Graph-oriented Data: An Approach using LLM and DGNN. Co-supervised with [Khalid Bendabdeslem](http://kbenabde.free.fr/) and [Remy Cazabet](https://cazabetremy.fr). CIFRE.
+<br> 📝 [Manuscrit](https://theses.fr/s414244)
+
 
 
 Fev. 2021 - Juin 2025
