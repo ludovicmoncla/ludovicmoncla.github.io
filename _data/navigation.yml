@@ -9,10 +9,13 @@ main:
     url: /research/  
 
   - title: "Publications"
-    url: "https://scholar.google.fr/citations?user=KlJc_7kAAAAJ&hl=fr"
+    url: /publications/
 
-  - title: "Talks"
+  - title: "Talks & News"
     url: /talks/    
+
+  - title: "Students"
+    url: /students/
 
   - title: "Teaching"
     url: /teaching/    

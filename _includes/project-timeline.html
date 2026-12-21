@@ -1,0 +1,35 @@
+{% assign projects = site.data.projects | where: "status", include.status %}
+{% assign first_year = projects | map: "start" | sort | first %}
+{% assign last_year = projects | map: "end" | sort | last %}
+{% assign span = last_year | minus: first_year | plus: 1 %}
+{% assign intervals = span | minus: 1 | at_most: 4 %}
+<div class="project-timeline" style="--years: {{ span }}">
+  <div class="project-key">
+    Select a project for details
+  </div>
+  <div class="project-axis" aria-hidden="true">
+    {% assign divisor = intervals | at_least: 1 %}
+    {% for step in (0..intervals) %}
+      {% assign index = span | minus: 1 | times: step | divided_by: divisor %}
+      <span style="grid-column: {{ index | plus: 1 }}">{{ first_year | plus: index }}</span>
+    {% endfor %}
+  </div>
+  {% for project in projects %}
+    {% assign offset = project.start | minus: first_year | plus: 1 %}
+    {% assign duration = project.end | minus: project.start | plus: 1 %}
+    <details class="{{ project.status }}">
+      <summary>
+        <span class="project-name">{{ project.name | escape }}</span>
+        <span class="project-period">{{ project.start }}{% if duration > 1 %}–{{ project.end }}{% endif %}</span>
+        <span class="project-track" aria-hidden="true"><span style="grid-column: {{ offset }} / span {{ duration }}"></span></span>
+      </summary>
+      <div class="project-info">
+        <strong>{{ project.funder | escape }}{% if project.budget %} · {{ project.budget }}{% endif %}</strong>
+        {{ project.description | markdownify }}
+        {{ project.leaders | prepend: "**Project leadership** · " | markdownify }}
+        {{ project.partners | prepend: "**Consortium** · " | markdownify }}
+        {% if project.url %}<a href="{{ project.url | escape }}">Project website ↗</a>{% endif %}
+      </div>
+    </details>
+  {% endfor %}
+</div>

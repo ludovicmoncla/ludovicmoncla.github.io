@@ -1,0 +1,462 @@
+[
+  [
+    "Dynamique Évolutive du Trévoux",
+    "The evolution of the Trévoux dictionary"
+  ],
+  [
+    "Segmentation de corpus lexicographiques numérisés à l’aide de LLMs : étude du Dictionnaire Universel François-Latin et de La Grande Encyclopédie",
+    "Using LLMs to segment digitized dictionaries and encyclopedias, with a study of the Dictionnaire Universel François-Latin and La Grande Encyclopédie"
+  ],
+  [
+    "Encodage en XML-TEI de gros volumes de données textuelles assistée par l’IA",
+    "AI-assisted XML-TEI encoding of large text collections"
+  ],
+  [
+    ", Interprétation et raisonnement explicable sur les graphes de connaissance pour l’identification de signaux faibles. Master Mathématiques Appliquées Statistiques, Lyon 1. Co-encadrement avec Khalid Benabdeslem (LIRIS) et Rémy Cazabet (LIRIS).",
+    ", Explainable reasoning and interpretation of knowledge graphs for weak signal detection. Master’s in Applied Mathematics and Statistics, Lyon 1. Co-supervised with Khalid Benabdeslem (LIRIS) and Rémy Cazabet (LIRIS)."
+  ],
+  [
+    ", Identification automatique de domaines de connaissances et analyse de leur évolution. Licence Sciences du langage, Lyon 2. Co-encadrement avec Sabine Loudcher (ERIC). Financement FIL.",
+    ", Automatic identification of knowledge domains and analysis of their evolution. Bachelor’s in Linguistics, Lyon 2. Co-supervised with Sabine Loudcher (ERIC). Funded by FIL."
+  ],
+  [
+    ", IA & Deep Learning : OCR et LLMs pour la segmentation de dictionnaires anciens. Ecole Centrale Lyon. Co-encadrement avec Véronique Eglin (LIRIS). Financement MSH-LSE / IXXI.",
+    ", AI and deep learning: OCR and LLMs for segmenting historical dictionaries. École Centrale Lyon. Co-supervised with Véronique Eglin (LIRIS). Funded by MSH-LSE / IXXI."
+  ],
+  [
+    ", Encodage en XML-TEI de gros volumes de données textuelles assistée par l’IA . Master Humanités Numériques, Université Lyon 2. Co-encadrement avec Denis Vigier (ICAR). Financement LabEx ASLAN.",
+    ", AI-assisted XML-TEI encoding of large text collections. Master’s in Digital Humanities, Université Lyon 2. Co-supervised with Denis Vigier (ICAR). Funded by LabEx ASLAN."
+  ],
+  [
+    ", Construction automatique d’un graphe de connaissances géo-historiques à partir d’entrées encyclopédiques. Master Sciences du langage, Université Grenoble Alpes. Co-encadrement avec Fabien Duchateau (LIRIS) et Frédérique Laforest (LIRIS). Financement FIL.",
+    ", Automatic construction of a geo-historical knowledge graph from encyclopedia entries. Master’s in Linguistics, Université Grenoble Alpes. Co-supervised with Fabien Duchateau (LIRIS) and Frédérique Laforest (LIRIS). Funded by FIL."
+  ],
+  [
+    ", IA hybride (neuro-symbolique) pour la recherche d’information géographique. Master International Machine Learning, Université Jean Monnet. LabEx ASLAN.",
+    ", Hybrid (neuro-symbolic) AI for geographic information retrieval. International Master’s in Machine Learning, Université Jean Monnet. LabEx ASLAN."
+  ],
+  [
+    ", Classification automatique des domaines de connaissance d’entrées lexicographiques. Master LLCER Parcours TAL, Université de Franche-Comté. Co-encadrement avec Julien Velcin (ERIC). Financement LabEx ASLAN.",
+    ", Automatic classification of knowledge domains in dictionary entries. Master LLCER, NLP track, Université de Franche-Comté. Co-supervised with Julien Velcin (ERIC). Funded by LabEx ASLAN."
+  ],
+  [
+    ", Expérimentation et évaluation d’outils d’OLR/OCR. M1 Informatique, Univ. Lyon 2. Co-encadrement avec Julien Velcin (ERIC). Financement Univ. Lyon 2.",
+    ", Testing and evaluating OLR/OCR tools. M1 Computer Science, Université Lyon 2. Co-supervised with Julien Velcin (ERIC). Funded by Université Lyon 2."
+  ],
+  [
+    ", Analyse géographique et recherche d’information textuelle pour la cartographie de l’Encyclopédie de Diderot et d’Alembert. M1 Géographie Numérique, Université de Saint-Etienne. Financement LabEx ASLAN.",
+    ", Geographic analysis and text retrieval for mapping Diderot and d’Alembert’s Encyclopédie. M1 Digital Geography, Université de Saint-Étienne. Funded by LabEx ASLAN."
+  ],
+  [
+    ", Graph Neural Network pour l’annotation automatique d’entités nommées imbriquées. Master Technologie des langues, Université de Strasbourg. Financement LabEx ASLAN.",
+    ", Graph neural networks for automatic annotation of nested named entities. Master’s in Language Technology, Université de Strasbourg. Funded by LabEx ASLAN."
+  ],
+  [
+    ", Machine Learning et Word embeddings pour la classification et l’analyse d’articles encyclopédiques. M2 Informatique – Data Mining, Université Lumière Lyon 2. Financement LabEx ASLAN.",
+    ", Machine Learning and Word Embeddings for the classification and analysis of encyclopedic articles. M2 Computer Science – Data Mining, Université Lumière Lyon 2. Funding LabEx ASLAN."
+  ],
+  [
+    ", Word embeddings et Deep Learning pour la segmentation automatique de textes et l’extraction d’information géographique. M2 Informatique – Sciences des données et des systèmes complexes, Université de Strasbourg. (co-supervised with Prof. Thierry Joliveau). Financement LabEx IMU.",
+    ", Word embeddings and Deep Learning for automatic text segmentation and geographic information extraction. M2 Computer Science – Data and Complex Systems Sciences, University of Strasbourg. (co-supervised with Prof. Thierry Joliveau). Funding LabEx IMU."
+  ],
+  [
+    ", Conception d’une méthode hybride d’extraction d’informations géographiques à partir de données textuelles. Université Claude Bernard Lyon 1 (co-supervised with Prof. Thierry Joliveau). Financement LabEx IMU.",
+    ", Designing a hybrid method of extracting geographic information from textual data. Université Claude Bernard Lyon 1 (co-supervised with Prof. Thierry Joliveau). Funding LabEx IMU."
+  ],
+  [
+    ", Extraction des connaissances relatives à la navigation maritime côtière à partir de données textuelles pour le peuplement d’ontologie. Université de Bretagne Occidentale (co-supervised with Prof. Eric Saux and Wissame Laddada). Financement Ecole navale.",
+    ", Extracting knowledge about coastal navigation from text to populate an ontology. Université de Bretagne Occidentale. Co-supervised with Prof. Eric Saux and Wissame Laddada. Funded by École navale."
+  ],
+  [
+    "Présentation invitée à la journée IXXI 2025. Le programme complet de la journée est disponible ici : (https://www.ixxi.fr/evenements/journee-ixxi-2025)[https://www.ixxi.fr/evenements/journee-ixxi-2025]",
+    "Invited talk at the 2025 IXXI meeting. Programme: https://www.ixxi.fr/evenements/journee-ixxi-2025"
+  ],
+  [
+    "Présentation invitée à l’atelier “Pratiques d’intelligence artificielle appliquées aux données spatiales et géographiques” organisé par le",
+    "Invited talk at the workshop on AI methods for spatial and geographic data, organized by"
+  ],
+  [
+    "Conçue dans une perspective interdisciplinaire, cette intervention se propose de mettre en lumière la manière dont les évolutions techniques dans le champ des humanités numériques du traitement automatique de la langue et des systèmes d’information géographique permettent de progresser dans notre connaissance des discours encyclopédiques tenus dans le domaine de la géographie au XVIIIe s.",
+    "Designed from an interdisciplinary perspective, this intervention aims to highlight the way in which technical developments in the field of digital humanities of automatic language processing and geographic information systems allow us to progress in our knowledge of encyclopedic discourses held in the field of geography in the eighteenth century."
+  ],
+  [
+    "Journée d’étude organisée par Glenn Roe et Motasem Alrahabi (ObTIC - Sorbonne Université) le 16 mars 2023 à Institut d’études avancées de Paris",
+    "Study day organised by Glenn Roe and Motasem Alrahabi (ObTIC - Sorbonne University) on 16 March 2023 at the Institut d'études avancées de Paris"
+  ],
+  [
+    "organisé dans le cadre de la formation ANF TDM 2022 du CNRS (Exploration documentaire et extraction d’information).",
+    "organized as part of the 2022 CNRS ANF TDM training course on document exploration and information extraction."
+  ],
+  [
+    "Cet atelier a pour objectif de présenter l’utilisation de librairies Python (ie. NLTK, Stacy, Stanza) et de services Web (ie. PERDIDO) pour l’extraction d’entités nommées à partir de textes. Nous nous intéresserons en particulier au repérage des noms de lieux et à leur localisation sur une carte géographique. Nous mettrons en avant la simplicité d’utilisation de ces outils mais également leur limites.",
+    "The aim of this workshop is to present the use of Python libraries (ie. NLTK, Stacy, Stanza) and Web Services (ie. PERDIDO) for extracting named entities from texts. In particular, we will focus on identifying the names of places and their location on a geographical map. We will highlight the simplicity of using these tools but also their limitations."
+  ],
+  [
+    "Introduction et comparaison de différents outils de NER : librairies Python (NTLK, Spacy et Stanza), et Services Web (Perdido) Sélection des outils en fonction des corpus (nature des textes, choix de la langue, etc) Les expérimentations seront réalisées sur 2 cas d’application : descriptions de randonnées et articles encyclopédiques Notebook en ligne (Google Collab’) pour développer des prototypes d’applications faciles à utiliser et intuitifs en Python",
+    "Introduction and comparison of various NER tools: Python libraries (NTLK, Spacy and Stanza), and Web Services (Perdido) Selection of tools according to corpus (nature of texts, choice of language, etc.) Experiments will be carried out on 2 application cases: descriptions of hikes and encyclopedic articles Online Notebook (Google Collab) to develop easy-to-use and intuitive prototype applications in Python"
+  ],
+  [
+    "sur le thème de la “Combinaison d’approches qualitative et quantitative pour le repérage et la classification des entités nommées dans l’Encyclopédie de Diderot et d’Alembert (1751-1772)”",
+    "on the theme of the combination of qualitative and quantitative approaches for the identification and classification of entities named in the Encyclopedia of Diderot and d'Alembert (1751-1772)"
+  ],
+  [
+    "sur le thème du TAL et de l’apprentissage automatique appliqués au geparsing et à l’analyse géo-sémantique de textes.",
+    "on NLP and machine learning for geoparsing and geosemantic text analysis."
+  ],
+  [
+    "(GAST) — sera organisé lors d’EGC 2020. Cet atelier, s’appuyant sur le Groupe de Travail GAST, vise à regrouper les chercheurs, du domaine académique et de l’industrie, qui s’intéressent aux problématiques liées à la prise en compte de l’information temporelle ou spatiale – quantitative ou qualitative – dans leurs processus de gestion et d’analyse de données (méthodes et application de l’extraction, la gestion, la représentation, l’analyse et la visualisation d’informations).",
+    "(GAST) — will be organised during EGC 2020. This workshop, based on the GAST Working Group, aims to bring together researchers from the academic and industrial fields who are interested in issues related to the consideration of temporal or spatial information – quantitative or qualitative – in their data management and analysis processes (methods and application of extraction, management, representation, analysis and visualization of information)."
+  ],
+  [
+    "sur le repérage automatique, par implémentation de règles linguistiques, des entités nommées dans l’Encyclopédie de Diderot et d’Alembert (1751-1772).",
+    "project on the automatic recognition of named entities in Diderot and d’Alembert’s Encyclopédie (1751–1772) using linguistic rules."
+  ],
+  [
+    "Comment exploiter les Transformers (les modèles de langage pré-entraînés et les LLMs) pour extraire et structurer les données spatiales de l’Encyclopédie ?",
+    "How can Transformers, including pre-trained language models and LLMs, help extract and structure spatial data from the Encyclopédie?"
+  ],
+  [
+    "Un projet à l’intersection de l’histoire, de la géomatique, des sciences du langage et de l’IA impliquant des chercheurs des laboratoires LIRIS, Laboratoire ICAR (UMR 5191), UMR 5600 EVS - Environnement Ville Société.",
+    "A project at the intersection of history, geomatics, language sciences and AI involving researchers from LIRIS laboratories, Laboratory ICAR (UMR 5191), UMR 5600 EVS - Environment City Society."
+  ],
+  [
+    "Ce projet financé par la MSH LSE et l’IXXI pour la période 2026-2027 souhaite explorer l’application des grands modèles de langage (LLMs) pour la segmentation automatique de documents lexicographiques anciens numérisés. À partir de deux corpus majeurs — le Dictionnaire Universel François-Latin de Trévoux (1704–1771) et La Grande Encyclopédie (1886–1902) —, il vise à extraire automatiquement les entrées lexicographiques depuis deux types de données : PDF (image) et XML METS/ALTO (issus des chaînes de numérisation de la BnF). Deux approches seront expérimentées, respectivement fondées sur les modèles GPT, LLaMA et MistralOCR, afin d’évaluer leur efficacité sur des formats distincts mêlant texte et structure. L’objectif est de renforcer la segmentation de ces corpus complexes et de proposer une méthode réplicable pour l’analyse de collections patrimoniales numérisées.",
+    "This project funded by MSH LSE and IXXI for the period 2026-2027 aims to explore the application of large language models (LLMs) for the automatic segmentation of old digitized lexicographic documents. From two major corpuses — the Dictionnaire Universel François-Latin de Trévoux (1704–1771) and La Grande Encyclopédie (1886–1902) — it aims to automatically extract the lexicographic entries from two types of data: PDF (image) and XML METS/ALTO (derived from BnF's digitization channels). Two approaches, based on GPT, LLaMA and MistralOCR, will be tested to assess their effectiveness in distinct text and structure formats. The aim is to strengthen the segmentation of these complex corpuses and to propose a replicable method for the analysis of digitized heritage collections."
+  ],
+  [
+    "Algorithmique, programmation et modélisation en UML",
+    "Algorithms, programming and UML modeling"
+  ],
+  [
+    "Résolution Informatique de Problèmes",
+    "Computational problem solving"
+  ],
+  [
+    "Conception de bases de données et architecture des systèmes d'informations",
+    "Database design and information systems architecture"
+  ],
+  [
+    "Introduction à la Supply Chain (VBA programming)",
+    "Introduction to supply chain management (VBA programming)"
+  ],
+  [
+    "Introduction à la science des données",
+    "Introduction to data science"
+  ],
+  [
+    "Industrie du futur - Projet",
+    "Industry of the future – Project"
+  ],
+  [
+    "Algorithmique et Programmation",
+    "Algorithms and programming"
+  ],
+  [
+    "Modélisation et conception orientée objets",
+    "Object-oriented modeling and design"
+  ],
+  [
+    "Bases de données et XML",
+    "Databases and XML"
+  ],
+  [
+    "Master Géomatique / Géographies numériques",
+    "Master’s in Geomatics and Digital Geography"
+  ],
+  [
+    "Gestion et traitement des données spatio-temporelles",
+    "Spatiotemporal data management and processing"
+  ],
+  [
+    "Département formation scientifique (informatique)",
+    "Science Department (Computer Science)"
+  ],
+  [
+    "Architecture et Systèmes d’Information",
+    "Information systems architecture"
+  ],
+  [
+    "Algorithmique et programmation procédurale",
+    "Algorithms and procedural programming"
+  ],
+  [
+    "Base de données",
+    "Databases"
+  ],
+  [
+    "Programmation avancée",
+    "Advanced programming"
+  ],
+  [
+    "Introduction aux réseaux",
+    "Introduction to networks"
+  ],
+  [
+    "L1 Mathématiques / Informatique",
+    "L1 Mathematics / Computer Science"
+  ],
+  [
+    "Conception et élaboration de contenus scientifiques",
+    "Designing and producing scientific content"
+  ],
+  [
+    "L1 / L2 informatique",
+    "L1 / L2 Computer Science"
+  ],
+  [
+    "Programmation et algorithmique",
+    "Programming and algorithms"
+  ],
+  [
+    "Réseaux",
+    "Networks"
+  ],
+  [
+    "L3 Informatique",
+    "L3 Computer Science"
+  ],
+  [
+    "Structures et modèles des contenus du Web",
+    "Structures and models of web content"
+  ],
+  [
+    "M1 Informatique",
+    "M1 Computer Science"
+  ],
+  [
+    "Concepts et méthodes informatiques pour la recherche d’information",
+    "Computing concepts and methods for information retrieval"
+  ],
+  [
+    "M2 Informatique",
+    "M2 Computer Science"
+  ],
+  [
+    "co-organisé avec Carmen Brando lors des",
+    "co-organized with Carmen Brando at the"
+  ],
+  [
+    "à Bordeaux.",
+    "in Bordeaux."
+  ],
+  [
+    "Présentation des travaux menés dans le cadre du projet",
+    "Presentation of research conducted as part of the"
+  ],
+  [
+    "autour du traitement des entités nommées et des coordonnées géographiques.",
+    "project on processing named entities and geographic coordinates."
+  ],
+  [
+    "Vidéo du séminaire :",
+    "Seminar video:"
+  ],
+  [
+    "Le support de formation est disponible ici :",
+    "Training materials:"
+  ],
+  [
+    "Présentation :",
+    "Presentation:"
+  ],
+  [
+    "Programme :",
+    "Programme:"
+  ],
+  [
+    "co-organisé avec Carmen Brando dans le cadre de la conférence",
+    "co-organized with Carmen Brando at"
+  ],
+  [
+    "à Avignon.",
+    "in Avignon."
+  ],
+  [
+    "co-organisé avec Thomas Guyet, Eric Kergosien et Christian Sallaberry lors de la conférence",
+    "co-organized with Thomas Guyet, Eric Kergosien and Christian Sallaberry at"
+  ],
+  [
+    "à Blois.",
+    "in Blois."
+  ],
+  [
+    "Séminaire au laboratoire ICAR (ENS Lyon)",
+    "Seminar at the ICAR laboratory (ENS Lyon)"
+  ],
+  [
+    "Séminaire du laboratoire",
+    "Seminar at the"
+  ],
+  [
+    "Séminaire au laboratoire ERIC (Lyon)",
+    "Seminar at the ERIC laboratory (Lyon)"
+  ],
+  [
+    "Le sixième atelier —",
+    "The sixth workshop —"
+  ],
+  [
+    "Présentation des travaux conduits dans le cadre du projet",
+    "Presentation of research conducted as part of the"
+  ],
+  [
+    "Identification automatique de domaines de connaissances dans un dictionnaire universel du XVIIIe s.",
+    "Automatically identifying knowledge domains in an eighteenth-century universal dictionary"
+  ],
+  [
+    "Construction automatique d’un graphe de connaissances géo-historiques à partir de textes encyclopédiques anciens",
+    "Automatic construction of a geo-historical knowledge graph from early encyclopedic texts"
+  ],
+  [
+    "Encyclopedia2GeoKG : un outil pour l’extraction d’informations et la génération de graphes de connaissances géo-historiques à partir d’articles encyclopédiques",
+    "Encyclopedia2GeoKG: a tool for extracting information and building geo-historical knowledge graphs from encyclopedia articles"
+  ],
+  [
+    "Construction few-shot et fusion de graphes de connaissances temporels dynamiques atomiques à partir de textes",
+    "Few-shot construction and merging of atomic dynamic temporal knowledge graphs from text"
+  ],
+  [
+    "L’usage de l’IA pour une étude interdisciplinaire de la géographie dans l’Encyclopédie de Diderot et d’Alembert",
+    "Using AI for an interdisciplinary study of geography in Diderot and d’Alembert’s Encyclopédie"
+  ],
+  [
+    "Évaluation des Grands Modèles de Langage pour la Reconnaissance d’Entités Nommées",
+    "Evaluating large language models for named entity recognition"
+  ],
+  [
+    "Propositions pour une étude interdisciplinaire de la géographie dans un dictionnaire universel et une encyclopédie du XVIIIe siècle",
+    "An interdisciplinary approach to geography in an eighteenth-century universal dictionary and encyclopedia"
+  ],
+  [
+    "Atelier HNS MAGIS 2023",
+    "HNS MAGIS workshop 2023"
+  ],
+  [
+    "Un projet cartographique pour l’Encyclopédie",
+    "A mapping project for the Encyclopédie"
+  ],
+  [
+    "Vers une cartographie de l’Encyclopédie de Diderot et d’Alembert",
+    "Towards a map of Diderot and d’Alembert’s Encyclopédie"
+  ],
+  [
+    "Formation ANF TDM CNRS 2022",
+    "CNRS ANF TDM training course 2022"
+  ],
+  [
+    "Atelier TALN 2022",
+    "TALN workshop 2022"
+  ],
+  [
+    "Atelier GAST EGC 2022",
+    "GAST workshop at EGC 2022"
+  ],
+  [
+    "Workshop Données et discours géographiques en France au 18e siècle",
+    "Workshop on geographic data and discourse in eighteenth-century France"
+  ],
+  [
+    "TAL et apprentissage automatique pour le geoparsing de textes historiques",
+    "NLP and machine learning for geoparsing historical texts"
+  ],
+  [
+    "Résolution de toponymes par apprentissage profond à partir de cooccurrences et de relations spatiales",
+    "Deep learning for toponym resolution using co-occurrences and spatial relationships"
+  ],
+  [
+    "Extraction et visualisation d’information géographique à partir de textes",
+    "Extracting and visualizing geographic information from text"
+  ],
+  [
+    "Journée OpenDataCamp ‘Comment constituer un outil de recherche performant par interaction entre les solutions existantes, les moteurs de recherche génériques et une nouvelle brique à inventer ?’",
+    "OpenDataCamp: how can existing tools, general search engines and a new component be combined to build an effective search tool?"
+  ],
+  [
+    "Plateforme de services pour l’extraction automatique d’information géographique",
+    "A platform for automatically extracting geographic information"
+  ],
+  [
+    "Cartographier les odonymes de Paris citées dans les romans du XIXème siècle",
+    "Mapping Paris street names mentioned in nineteenth-century novels"
+  ],
+  [
+    "Expérimentation de méthodes d’extraction d’informations géographiques pour les documents historiques.",
+    "Testing geographic information extraction methods on historical documents"
+  ],
+  [
+    ", Graph Neural Network for Named Entity Recognition and Nested Named Entity Classification. Master DISS, Université Claude Bernard Lyon 1. Financement FIL (Fédération Informatique de Lyon).",
+    ", Graph Neural Network for Named Entity Recognition and Nested Named Entity Classification. Master DISS, Université Claude Bernard Lyon 1. Funding from FIL (Fédération Informatique de Lyon)."
+  ],
+  [
+    "Librairies Python et Services Web pour la reconnaissance d’entités nommées et la résolution de toponymes",
+    "Python libraries and web services for named entity recognition"
+  ],
+  [
+    "Segmentation de corpus lexicographiques numérisés à l'aide de LLMs : étude du Dictionnaire Universel François-Latin et de La Grande Encyclopédie",
+    "Using LLMs to segment digitized dictionaries and encyclopedias, with a study of the Dictionnaire Universel François-Latin and La Grande Encyclopédie"
+  ],
+  [
+    "Construction automatique d'un graphe de connaissances géo-historiques à partir de textes encyclopédiques anciens",
+    "Automatic construction of a geo-historical knowledge graph from early encyclopedic texts"
+  ],
+  [
+    "Encyclopedia2GeoKG : un outil pour l'extraction d'informations et la génération de graphes de connaissances géo-historiques à partir d'articles encyclopédiques",
+    "Encyclopedia2GeoKG: a tool for extracting information and building geo-historical knowledge graphs from encyclopedia articles"
+  ],
+  [
+    "L'usage de l'IA pour une étude interdisciplinaire de la géographie dans l'Encyclopédie de Diderot et d'Alembert",
+    "Using AI for an interdisciplinary study of geography in Diderot and d’Alembert’s Encyclopédie"
+  ],
+  [
+    "Évaluation des Grands Modèles de Langage pour la Reconnaissance d'Entités Nommées",
+    "Evaluating large language models for named entity recognition"
+  ],
+  [
+    "Un projet cartographique pour l'Encyclopédie",
+    "A mapping project for the Encyclopédie"
+  ],
+  [
+    "Vers une cartographie de l'Encyclopédie de Diderot et d'Alembert",
+    "Towards a map of Diderot and d’Alembert’s Encyclopédie"
+  ],
+  [
+    "Extraction et visualisation d'information géographique à partir de textes",
+    "Extracting and visualizing geographic information from text"
+  ],
+  [
+    "Journée OpenDataCamp 'Comment constituer un outil de recherche performant par interaction entre les solutions existantes, les moteurs de recherche génériques et une nouvelle brique à inventer ?'",
+    "OpenDataCamp: how can existing tools, general search engines and a new component be combined to build an effective search tool?"
+  ],
+  [
+    "Plateforme de services pour l'extraction automatique d'information géographique",
+    "A platform for automatically extracting geographic information"
+  ],
+  [
+    "Expérimentation de méthodes d'extraction d'informations géographiques pour les documents historiques.",
+    "Testing geographic information extraction methods on historical documents"
+  ],
+  [
+    "Programme complet de la journée : http://scidolyse.ens-lyon.fr/meetings/meeting-5-online",
+    "Full programme: http://scidolyse.ens-lyon.fr/meetings/meeting-5-online"
+  ],
+  [
+    ", Conférence",
+    ", Conference"
+  ],
+  [
+    "Atelier MAGIS",
+    "MAGIS workshop"
+  ],
+  [
+    "Atelier",
+    "Workshop"
+  ],
+  [
+    "Conférence",
+    "Conference"
+  ],
+  [
+    "(Journée)",
+    "(Study day)"
+  ]
+]

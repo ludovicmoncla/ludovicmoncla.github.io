@@ -1,0 +1,1230 @@
+[
+  {
+    "title_s": [
+      "Construction automatique d'un graphe de connaissances géo-historiques à partir de textes encyclopédiques anciens"
+    ],
+    "journalTitle_s": "Revue des Nouvelles Technologies de l'Information",
+    "authFullName_s": [
+      "Bin Yang",
+      "Ludovic Moncla",
+      "Fabien Duchateau",
+      "Frederique Laforest"
+    ],
+    "uri_s": "https://hal.science/hal-05486291v1",
+    "docType_s": "ART",
+    "producedDateY_i": 2026,
+    "fileMain_s": "https://hal.science/hal-05486291/document",
+    "producedDate_s": "2026-01-28"
+  },
+  {
+    "title_s": [
+      "ATOM: AdapTive and OptiMized dynamic temporal knowledge graph construction using LLMs"
+    ],
+    "conferenceTitle_s": "Findings of the Association for Computational Linguistics: EACL 2026",
+    "authFullName_s": [
+      "Yassir Lairgi",
+      "Ludovic Moncla",
+      "Khalid Benabdeslem",
+      "Rémy Cazabet",
+      "Pierre Cléau"
+    ],
+    "uri_s": "https://hal.science/hal-05602658v1",
+    "docType_s": "COMM",
+    "doiId_s": "10.18653/v1/2026.findings-eacl.49",
+    "producedDateY_i": 2026,
+    "producedDate_s": "2026-03"
+  },
+  {
+    "title_s": [
+      "C-Unseen: Weak Signal Detection in Dynamic Temporal Knowledge Graphs via LLM Reasoning"
+    ],
+    "conferenceTitle_s": "The 27th International Conference on Web Information Systems Engineering (WISE 2026)",
+    "authFullName_s": [
+      "Yassir Lairgi",
+      "Ludovic Moncla",
+      "Khalid Benabdeslem",
+      "Rémy Cazabet",
+      "Pierre Cléau"
+    ],
+    "uri_s": "https://hal.science/hal-05790956v1",
+    "docType_s": "COMM",
+    "producedDateY_i": 2026,
+    "fileMain_s": "https://hal.science/hal-05790956/document",
+    "producedDate_s": "2026-11"
+  },
+  {
+    "title_s": [
+      "Encyclopedia2GeoKG : un outil pour l'extraction d'informations et la génération de graphes de connaissances géo-historiques à partir d'articles encyclopédiques"
+    ],
+    "conferenceTitle_s": "EGC 2026",
+    "authFullName_s": [
+      "Bin Yang",
+      "Ludovic Moncla",
+      "Fabien Duchateau",
+      "Frederique Laforest"
+    ],
+    "uri_s": "https://hal.science/hal-05486272v1",
+    "docType_s": "POSTER",
+    "producedDateY_i": 2026,
+    "fileMain_s": "https://hal.science/hal-05486272/document",
+    "producedDate_s": "2026-01-27"
+  },
+  {
+    "title_s": [
+      "Translation from the Information Bottleneck Perspective: an Efficiency Analysis of Spatial Prepositions in Bitexts"
+    ],
+    "conferenceTitle_s": "15th Workshop on Cognitive Modeling and Computational Linguistics (CMCL) at the 2026 Language Resources and Evaluation Conference (LREC 2026)",
+    "authFullName_s": [
+      "Antoine Taroni",
+      "Ludovic Moncla",
+      "Frederique Laforest"
+    ],
+    "uri_s": "https://hal.science/hal-05631049v1",
+    "docType_s": "COMM",
+    "producedDateY_i": 2026,
+    "fileMain_s": "https://hal.science/hal-05631049/document",
+    "producedDate_s": "2026-05-16"
+  },
+  {
+    "title_s": [
+      "Édition numérique du Dictionnaire universel françois et latin, vulgairement appellé Dictionnaire de Trévoux"
+    ],
+    "authFullName_s": [
+      "Ludovic Moncla",
+      "Denis Vigier"
+    ],
+    "uri_s": "https://hal.science/hal-05530824v1",
+    "docType_s": "OTHER",
+    "bookTitle_s": "Projet TRÉVOUX",
+    "producedDateY_i": 2026,
+    "producedDate_s": "2026-02-23"
+  },
+  {
+    "title_s": [
+      "Extracting and Analysing Geographic Information from Natural Language Texts"
+    ],
+    "journalTitle_s": "International Journal of Geographical Information Science",
+    "authFullName_s": [
+      "Xuke Hu",
+      "Ross Purves",
+      "Ludovic Moncla",
+      "Jens Kersten",
+      "Kristin Stock"
+    ],
+    "uri_s": "https://hal.science/hal-05530814v1",
+    "docType_s": "ISSUE",
+    "doiId_s": "10.1080/13658816.2026.2629948",
+    "producedDateY_i": 2026,
+    "producedDate_s": "2026-02-24"
+  },
+  {
+    "title_s": [
+      "TEI XML Encoding of the Dictionnaire Universel François et Latin de Trévoux : Proposals and Outlooks",
+      "L’encodage en XML-TEI du Dictionnaire Universel François et Latin de Trévoux. Propositions et perspectives"
+    ],
+    "journalTitle_s": "Corpus",
+    "authFullName_s": [
+      "Maritza Garcia-Rodriguez",
+      "Ludovic Moncla",
+      "Denis Vigier",
+      "Tatiana Lesnova"
+    ],
+    "uri_s": "https://hal.science/hal-05757157v1",
+    "docType_s": "ART",
+    "producedDateY_i": 2026,
+    "producedDate_s": "2026"
+  },
+  {
+    "title_s": [
+      "GEODE: Encyclopedic Geographical Discourse Writing about Geography in France from the Enlignthement to the Age of Wikipedia. Experience feedback"
+    ],
+    "conferenceTitle_s": "Inter-Transdisciplinarité (ITD) : enjeux, prospectives et retours d’expérience du LabEx ASLAN",
+    "authFullName_s": [
+      "Denis Vigier",
+      "Ludovic Moncla"
+    ],
+    "uri_s": "https://hal.science/hal-05770445v1",
+    "docType_s": "COMM",
+    "producedDateY_i": 2026,
+    "producedDate_s": "2026-02-26"
+  },
+  {
+    "title_s": [
+      "Identification automatique de domaines de connaissances dans un dictionnaire universel du XVIIIe s."
+    ],
+    "conferenceTitle_s": "ConCorDial III (2026) – Continuités, innovations, transitions : enjeux linguistiques et méthodologiques",
+    "authFullName_s": [
+      "Nicolas Neila",
+      "Ludovic Moncla",
+      "Denis Vigier",
+      "Sabine Loudcher",
+      "Julien Velcin",
+      "Nicolas Gutehrlé"
+    ],
+    "uri_s": "https://hal.science/hal-05748044v1",
+    "docType_s": "COMM",
+    "producedDateY_i": 2026,
+    "producedDate_s": "2026-11-12"
+  },
+  {
+    "title_s": [
+      "La traduction du point de vue de l'Information Bottleneck : une analyse d'efficience des prépositions spatiales dans des bitextes"
+    ],
+    "authFullName_s": [
+      "Antoine Taroni",
+      "Ludovic Moncla",
+      "Frédérique Laforest"
+    ],
+    "uri_s": "https://hal.science/hal-05619899v2",
+    "docType_s": "UNDEFINED",
+    "producedDateY_i": 2026,
+    "fileMain_s": "https://hal.science/hal-05619899/document",
+    "producedDate_s": "2026-05-22"
+  },
+  {
+    "title_s": [
+      "Translation as Efficient Meaning Compression: An Information Bottleneck Analysis of Spatial Terms"
+    ],
+    "conferenceTitle_s": "The 8th Workshop on Research in Computational Linguistic Typology and Multilingual NLP",
+    "authFullName_s": [
+      "Antoine Taroni",
+      "Ludovic Moncla",
+      "Frédérique Laforest"
+    ],
+    "uri_s": "https://hal.science/hal-05602660v1",
+    "docType_s": "COMM",
+    "producedDateY_i": 2026,
+    "fileMain_s": "https://hal.science/hal-05602660/document",
+    "producedDate_s": "2026-03-29"
+  },
+  {
+    "title_s": [
+      "Stabilités et instabilités dans le Dictionnaire universel de Trévoux"
+    ],
+    "conferenceTitle_s": "Stabiliser l’instable : modèles, outils et pratiques de l’édition numérique",
+    "authFullName_s": [
+      "Ludovic Moncla",
+      "Denis Vigier"
+    ],
+    "uri_s": "https://hal.science/hal-05801860v1",
+    "docType_s": "COMM",
+    "producedDateY_i": 2026,
+    "producedDate_s": "2026-11-04"
+  },
+  {
+    "title_s": [
+      "Automatic Construction of a Geo-Historical Knowledge Graph from Early Modern Encyclopedic Texts"
+    ],
+    "conferenceTitle_s": "Fourth International Workshop on Geographic Information Extraction from Texts (GeoExT)",
+    "authFullName_s": [
+      "Bin Yang",
+      "Ludovic Moncla",
+      "Fabien Duchateau",
+      "Frédérique Laforest"
+    ],
+    "uri_s": "https://hal.science/hal-05602670v1",
+    "docType_s": "COMM",
+    "producedDateY_i": 2026,
+    "producedDate_s": "2026-04-02"
+  },
+  {
+    "title_s": [
+      "Construction few-shot et fusion de graphes de connaissances temporels dynamiques atomiques à partir de textes"
+    ],
+    "conferenceTitle_s": "Atelier Graphes de connaissances et Ontologies : de l'Apprentissage à l'Exploitation (GOLE), Conférence EGC 2026",
+    "authFullName_s": [
+      "Yassir Lairgi",
+      "Ludovic Moncla",
+      "Khalid Benabdeslem",
+      "Rémy Cazabet",
+      "Pierre Cléau"
+    ],
+    "uri_s": "https://hal.science/hal-05486325v1",
+    "docType_s": "COMM",
+    "producedDateY_i": 2026,
+    "fileMain_s": "https://hal.science/hal-05486325/document",
+    "producedDate_s": "2026-01-27"
+  },
+  {
+    "title_s": [
+      "EDDA-Coordinata: An Annotated Dataset of Historical Geographic Coordinates"
+    ],
+    "conferenceTitle_s": "The 15th International Language Resources and Evaluation Conference (LREC)",
+    "authFullName_s": [
+      "Ludovic Moncla",
+      "Pierre Nugues",
+      "Thierry Joliveau",
+      "Katherine Mcdonough"
+    ],
+    "uri_s": "https://hal.science/hal-05602665v1",
+    "docType_s": "COMM",
+    "producedDateY_i": 2026,
+    "producedDate_s": "2026-05-11"
+  },
+  {
+    "title_s": [
+      "3rd International Workshop on Geographic Information Extraction from Texts (GeoExT 2025)"
+    ],
+    "conferenceTitle_s": "3rd International Workshop on Geographic Information Extraction from Texts (GeoExT 2025)",
+    "authFullName_s": [
+      "Xuke Hu",
+      "Ross Purves",
+      "Ludovic Moncla",
+      "Jens Kersten",
+      "Anna Kruspe"
+    ],
+    "uri_s": "https://hal.science/hal-05062543v1",
+    "docType_s": "PROCEEDINGS",
+    "doiId_s": "10.1007/978-3-031-88720-8_54",
+    "producedDateY_i": 2025,
+    "producedDate_s": "2025-04-07"
+  },
+  {
+    "title_s": [
+      "Token and Span Classification for Entity Recognition in French Historical Encyclopedias"
+    ],
+    "authFullName_s": [
+      "Ludovic Moncla",
+      "Hédi Zeghidi"
+    ],
+    "uri_s": "https://hal.science/hal-05111169v1",
+    "docType_s": "UNDEFINED",
+    "producedDateY_i": 2025,
+    "fileMain_s": "https://hal.science/hal-05111169/document",
+    "producedDate_s": "2025-06-03"
+  },
+  {
+    "title_s": [
+      "Universal dictionaries and ancyclopædias from the eighteenth century to the digital age",
+      "Les dictionnaires universels du XVIII e s. et les encyclopédies à l'âge numérique"
+    ],
+    "conferenceTitle_s": "ICHLL15 International Conference on Historical Lexicography and Lexicology",
+    "authFullName_s": [
+      "Denis Vigier",
+      "Tatiana Lesnova",
+      "Ludovic Moncla",
+      "Thierry Joliveau"
+    ],
+    "uri_s": "https://hal.science/hal-05135577v1",
+    "docType_s": "COMM",
+    "producedDateY_i": 2025,
+    "producedDate_s": "2025-06-24"
+  },
+  {
+    "title_s": [
+      "Vers une Extraction Automatique de Structures Spatiales Statiques pour le Français",
+      "Towards the Automatic Extraction of Static Spatial Structures for French"
+    ],
+    "conferenceTitle_s": "Atelier Humanités Numériques Spatialisées à l’ère des graphes de connaissances et des grands modèles de langage, Conférence SAGEO",
+    "authFullName_s": [
+      "Antoine Taroni",
+      "Ludovic Moncla",
+      "Frédérique Laforest"
+    ],
+    "uri_s": "https://hal.science/hal-05059975v1",
+    "docType_s": "COMM",
+    "producedDateY_i": 2025,
+    "fileMain_s": "https://hal.science/hal-05059975/document",
+    "producedDate_s": "2025-05-21"
+  },
+  {
+    "title_s": [
+      "Propositions pour une étude interdisciplinaire de la géographie dans un dictionnaire universel et une encyclopédie du XVIIIe siècle"
+    ],
+    "conferenceTitle_s": "1er colloque du réseau METALEX : « Lexicographie, Métalexicographie, nouveaux défis »",
+    "authFullName_s": [
+      "Ludovic Moncla",
+      "Thierry Joliveau",
+      "Denis Vigier"
+    ],
+    "uri_s": "https://hal.science/hal-04604333v1",
+    "docType_s": "COMM",
+    "producedDateY_i": 2024,
+    "producedDate_s": "2024-06-06"
+  },
+  {
+    "title_s": [
+      "Evaluating Named Entity Recognition Using Few-Shot Prompting with Large Language Models"
+    ],
+    "conferenceTitle_s": "A Conversation between AI and the Humanities",
+    "authFullName_s": [
+      "Hédi Zeghidi",
+      "Ludovic Moncla"
+    ],
+    "uri_s": "https://hal.science/hal-04770687v1",
+    "docType_s": "COMM",
+    "producedDateY_i": 2024,
+    "producedDate_s": "2024-11-14"
+  },
+  {
+    "title_s": [
+      "GeoEDdA: A Gold Standard Dataset for Geo-semantic Annotation of Diderot & d'Alembert's Encyclopédie"
+    ],
+    "conferenceTitle_s": "Second International Workshop on Geographic Information Extraction from Texts (GeoExT) to be held at the 46th European Conference on Information Retrieval (ECIR 2024)",
+    "authFullName_s": [
+      "Ludovic Moncla",
+      "Denis Vigier",
+      "Katherine Mcdonough"
+    ],
+    "uri_s": "https://hal.science/hal-04511909v2",
+    "docType_s": "COMM",
+    "producedDateY_i": 2024,
+    "fileMain_s": "https://hal.science/hal-04511909/document",
+    "producedDate_s": "2024-03-24"
+  },
+  {
+    "title_s": [
+      "A Methodology for the Analysis of Global Protest Tendencies from Wikipedia Articles"
+    ],
+    "conferenceTitle_s": "16th European Sociological Association Conference 2024",
+    "authFullName_s": [
+      "Jiyun Beak",
+      "Ludovic Moncla"
+    ],
+    "uri_s": "https://hal.science/hal-04663742v1",
+    "docType_s": "COMM",
+    "producedDateY_i": 2024,
+    "producedDate_s": "2024-08-27"
+  },
+  {
+    "title_s": [
+      "A digital exploration of geographic knowledge in Diderot and d’Alembert’s Encyclopédie"
+    ],
+    "conferenceTitle_s": "30th International Conference on the History of Cartography (ICHC)",
+    "authFullName_s": [
+      "Thierry Joliveau",
+      "Ludovic Moncla",
+      "Antoine Taroni",
+      "Denis Vigier",
+      "Katherine Mcdonough"
+    ],
+    "uri_s": "https://hal.science/hal-04625233v1",
+    "docType_s": "COMM",
+    "producedDateY_i": 2024,
+    "fileMain_s": "https://hal.science/hal-04625233/document",
+    "producedDate_s": "2024-07-01"
+  },
+  {
+    "title_s": [
+      "Evaluation of Transformer Models (from BERT to GPT) for Geographic Information Recognition"
+    ],
+    "conferenceTitle_s": "Thematic Semester Digital Humanities and Artificial intelligence - Final Conference",
+    "authFullName_s": [
+      "Ludovic Moncla"
+    ],
+    "uri_s": "https://hal.science/hal-04772518v1",
+    "docType_s": "COMM",
+    "producedDateY_i": 2024,
+    "producedDate_s": "2024-12-10"
+  },
+  {
+    "title_s": [
+      "From BERT Fine-tuning to LLM Prompting"
+    ],
+    "conferenceTitle_s": "First workshop of the PHC GeoLiaison project",
+    "authFullName_s": [
+      "Ludovic Moncla"
+    ],
+    "uri_s": "https://hal.science/hal-04693689v1",
+    "docType_s": "COMM",
+    "producedDateY_i": 2024,
+    "producedDate_s": "2024-09-10"
+  },
+  {
+    "title_s": [
+      "iText2KG: Incremental Knowledge Graphs Construction Using Large Language Models"
+    ],
+    "conferenceTitle_s": "25th International Conference on Web Information Systems Engineering (WISE 2024)",
+    "authFullName_s": [
+      "Yassir Lairgi",
+      "Ludovic Moncla",
+      "Rémy Cazabet",
+      "Khalid Benabdeslem",
+      "Pierre Cléau"
+    ],
+    "uri_s": "https://hal.science/hal-04780445v1",
+    "docType_s": "COMM",
+    "doiId_s": "10.1007/978-981-96-0573-6_16",
+    "producedDateY_i": 2024,
+    "fileMain_s": "https://hal.science/hal-04780445/document",
+    "producedDate_s": "2024-12-02"
+  },
+  {
+    "title_s": [
+      "Knowledge Graph Construction Using Large Language Models"
+    ],
+    "conferenceTitle_s": "Journée nationale sur la fouille de textes",
+    "authFullName_s": [
+      "Yassir Lairgi",
+      "Ludovic Moncla",
+      "Rémy Cazabet",
+      "Khalid Benabdeslem",
+      "Pierre Cléau"
+    ],
+    "uri_s": "https://hal.science/hal-04607294v1",
+    "docType_s": "COMM",
+    "producedDateY_i": 2024,
+    "producedDate_s": "2024-06-10"
+  },
+  {
+    "title_s": [
+      "Mapping Global Protest Tendencies: Geolocating Trends and Topics Through Wikipedia Analysis"
+    ],
+    "conferenceTitle_s": "Second International Workshop on Geographic Information Extraction from Texts (GeoExT)",
+    "authFullName_s": [
+      "Jiyun Beak",
+      "Ludovic Moncla"
+    ],
+    "uri_s": "https://hal.science/hal-04511913v2",
+    "docType_s": "COMM",
+    "producedDateY_i": 2024,
+    "fileMain_s": "https://hal.science/hal-04511913/document",
+    "producedDate_s": "2024-03-24"
+  },
+  {
+    "title_s": [
+      "2nd International Workshop on Geographic Information Extraction from Texts (GeoExT 2024)"
+    ],
+    "conferenceTitle_s": "European Conference on Information Retrieval (ECIR)",
+    "journalTitle_s": "Advances in Information Retrieval",
+    "authFullName_s": [
+      "Xuke Hu",
+      "Ross Purves",
+      "Ludovic Moncla",
+      "Jens Kersten",
+      "Kristin Stock"
+    ],
+    "uri_s": "https://hal.science/hal-04771851v1",
+    "docType_s": "PROCEEDINGS",
+    "doiId_s": "10.1007/978-3-031-56069-9_60",
+    "producedDateY_i": 2024,
+    "producedDate_s": "2024-03"
+  },
+  {
+    "title_s": [
+      "Évaluation des Grands Modèles de Langage pour la Reconnaissance d'Entités Nommées"
+    ],
+    "conferenceTitle_s": "L'impact des larges modèles de langue et des agents conversationnels sur les études du texte",
+    "authFullName_s": [
+      "Hédi Zeghidi",
+      "Ludovic Moncla"
+    ],
+    "uri_s": "https://hal.science/hal-04770715v1",
+    "docType_s": "COMM",
+    "producedDateY_i": 2024,
+    "fileMain_s": "https://hal.science/hal-04770715/document",
+    "producedDate_s": "2024-11-26"
+  },
+  {
+    "title_s": [
+      "Perdido: Python library for geoparsing and geocoding French texts"
+    ],
+    "conferenceTitle_s": "First International Workshop on Geographic Information Extraction from Texts (GeoExT)",
+    "authFullName_s": [
+      "Ludovic Moncla",
+      "Mauro Gaio"
+    ],
+    "uri_s": "https://hal.science/hal-04049794v1",
+    "docType_s": "COMM",
+    "producedDateY_i": 2023,
+    "fileMain_s": "https://hal.science/hal-04049794/document",
+    "producedDate_s": "2023-04-02"
+  },
+  {
+    "title_s": [
+      "Comparaison diachronique de motifs récurrents dans deux encyclopédies"
+    ],
+    "conferenceTitle_s": "11e Journées Linguistique de Corpus",
+    "authFullName_s": [
+      "Alice Brenon",
+      "Denis Vigier",
+      "Ludovic Moncla",
+      "Frederique Laforest"
+    ],
+    "uri_s": "https://hal.science/hal-04146494v1",
+    "docType_s": "COMM",
+    "producedDateY_i": 2023,
+    "fileMain_s": "https://hal.science/hal-04146494/document",
+    "producedDate_s": "2023-07-03"
+  },
+  {
+    "title_s": [
+      "Extracting positive descriptions and exploring landscape value using text analysis in the Cairngorms National Park"
+    ],
+    "conferenceTitle_s": "7th ACM SIGSPATIAL International Workshop on Geospatial Humanities",
+    "authFullName_s": [
+      "Daniela Mariño",
+      "Ludovic Moncla",
+      "Ross Purves"
+    ],
+    "uri_s": "https://hal.science/hal-04274439v1",
+    "docType_s": "COMM",
+    "doiId_s": "10.1145/3615887.3627758",
+    "producedDateY_i": 2023,
+    "fileMain_s": "https://hal.science/hal-04274439/document",
+    "producedDate_s": "2023-11-13"
+  },
+  {
+    "title_s": [
+      "GeoHumanities '23: Proceedings of the 7th ACM SIGSPATIAL International Workshop on Geospatial Humanities"
+    ],
+    "authFullName_s": [
+      "Ludovic Moncla",
+      "Bruno Martins",
+      "Katherine Mcdonough",
+      "Xuke Hu"
+    ],
+    "uri_s": "https://hal.science/hal-04276547v1",
+    "docType_s": "PROCEEDINGS",
+    "doiId_s": "10.1145/3615887",
+    "producedDateY_i": 2023,
+    "producedDate_s": "2023-11-13"
+  },
+  {
+    "title_s": [
+      "Perdido : librairie Python pour le geoparsing et le geocoding de textes en français"
+    ],
+    "conferenceTitle_s": "Extraction et Gestion des Connaissances (EGC'2023)",
+    "authFullName_s": [
+      "Ludovic Moncla",
+      "Mauro Gaio"
+    ],
+    "uri_s": "https://hal.science/hal-03928358v1",
+    "docType_s": "COMM",
+    "producedDateY_i": 2023,
+    "fileMain_s": "https://hal.science/hal-03928358/document",
+    "producedDate_s": "2023-01-16"
+  },
+  {
+    "title_s": [
+      "Classifying encyclopedia articles: Comparing machine and deep learning methods and exploring their predictions"
+    ],
+    "journalTitle_s": "Data and Knowledge Engineering",
+    "authFullName_s": [
+      "Alice Brenon",
+      "Ludovic Moncla",
+      "Katherine Mcdonough"
+    ],
+    "uri_s": "https://hal.science/hal-03821073v1",
+    "docType_s": "ART",
+    "doiId_s": "10.1016/j.datak.2022.102098",
+    "producedDateY_i": 2022,
+    "fileMain_s": "https://hal.science/hal-03821073/document",
+    "producedDate_s": "2022-11"
+  },
+  {
+    "title_s": [
+      "Perdido Geoparser"
+    ],
+    "authFullName_s": [
+      "Ludovic Moncla"
+    ],
+    "uri_s": "https://hal.science/hal-04916262v1",
+    "docType_s": "SOFTWARE",
+    "producedDateY_i": 2022,
+    "producedDate_s": "2022"
+  },
+  {
+    "title_s": [
+      "GeoHumanities '22: Proceedings of the 6th ACM SIGSPATIAL International Workshop on Geospatial Humanities"
+    ],
+    "conferenceTitle_s": "SIGSPATIAL '22: The 30th International Conference on Advances in Geographic Information Systems",
+    "authFullName_s": [
+      "Ludovic Moncla",
+      "Bruno Martins",
+      "Katherine Mcdonough"
+    ],
+    "uri_s": "https://hal.science/hal-04771935v1",
+    "docType_s": "PROCEEDINGS",
+    "producedDateY_i": 2022,
+    "producedDate_s": "2022-11"
+  },
+  {
+    "title_s": [
+      "Glacial Narratives: How Can They Be Captured?"
+    ],
+    "authFullName_s": [
+      "Katrín Anna Lund",
+      "Ludovic Moncla",
+      "Gabriel Viehhauser"
+    ],
+    "uri_s": "https://hal.science/hal-03899546v1",
+    "docType_s": "COUV",
+    "bookTitle_s": "Unlocking Environmental Narratives: Towards Understanding Human Environment Interactions through Computational Text Analysis",
+    "doiId_s": "10.5334/bcs.e",
+    "producedDateY_i": 2022,
+    "fileMain_s": "https://hal.science/hal-03899546/document",
+    "producedDate_s": "2022-12-14"
+  },
+  {
+    "title_s": [
+      "Les articles de géographie dans le Dictionnaire Universel de Trévoux et l’Encyclopédie de Diderot et d’Alembert",
+      "Geography Articles in the Dictionnaire Universel de Trévoux and the Encyclopédie edited by Diderot and d’Alembert"
+    ],
+    "journalTitle_s": "Langue française",
+    "authFullName_s": [
+      "Denis Vigier",
+      "Ludovic Moncla",
+      "Isabelle Lefort",
+      "Thierry Joliveau",
+      "Katherine Mcdonough"
+    ],
+    "uri_s": "https://hal.science/hal-03694141v1",
+    "docType_s": "ART",
+    "doiId_s": "10.3917/lf.214.0059",
+    "producedDateY_i": 2022,
+    "fileMain_s": "https://hal.science/hal-03694141/document",
+    "producedDate_s": "2022-06"
+  },
+  {
+    "title_s": [
+      "Discovering Spatial Referencing Strategies in Environmental Narratives"
+    ],
+    "authFullName_s": [
+      "Simon Scheider",
+      "Ludovic Moncla",
+      "Gabriel Viehhauser"
+    ],
+    "uri_s": "https://hal.science/hal-03899551v1",
+    "docType_s": "COUV",
+    "bookTitle_s": "Unlocking Environmental Narratives: Towards Understanding Human Environment Interactions through Computational Text Analysis",
+    "doiId_s": "10.5334/bcs.k",
+    "producedDateY_i": 2022,
+    "fileMain_s": "https://hal.science/hal-03899551/document",
+    "producedDate_s": "2022-12-14"
+  },
+  {
+    "title_s": [
+      "Classification automatique d'articles encyclopédiques"
+    ],
+    "conferenceTitle_s": "Extraction et Gestion des Connaissances (EGC'2022)",
+    "authFullName_s": [
+      "Ludovic Moncla",
+      "Khaled Chabane",
+      "Alice Brenon"
+    ],
+    "uri_s": "https://hal.science/hal-03481219v1",
+    "docType_s": "COMM",
+    "producedDateY_i": 2022,
+    "fileMain_s": "https://hal.science/hal-03481219/document",
+    "producedDate_s": "2022-01-25"
+  },
+  {
+    "title_s": [
+      "Deep Learning for Toponym Resolution: Geocoding Based on Pairs of Toponyms"
+    ],
+    "journalTitle_s": "ISPRS International Journal of Geo-Information",
+    "authFullName_s": [
+      "Jacques Fize",
+      "Ludovic Moncla",
+      "Bruno Martins"
+    ],
+    "uri_s": "https://hal.science/hal-03464000v1",
+    "docType_s": "ART",
+    "doiId_s": "10.3390/ijgi10120818",
+    "producedDateY_i": 2021,
+    "fileMain_s": "https://hal.science/hal-03464000/document",
+    "producedDate_s": "2021"
+  },
+  {
+    "title_s": [
+      "Approche symbolique pour la classification des entités nommées dans l'Encyclopédie de Diderot et d'Alembert"
+    ],
+    "conferenceTitle_s": "Atelier UChicago Center \"Données et discours géographiques en France au 18e siècle\"",
+    "authFullName_s": [
+      "Ludovic Moncla",
+      "Denis Vigier",
+      "Katherine Mcdonough",
+      "Alice Brenon",
+      "Thierry Joliveau"
+    ],
+    "uri_s": "https://hal.science/hal-03259058v1",
+    "docType_s": "COMM",
+    "producedDateY_i": 2021,
+    "producedDate_s": "2021-06-14"
+  },
+  {
+    "title_s": [
+      "GeoHumanities '21: Proceedings of the 5th ACM SIGSPATIAL International Workshop on Geospatial Humanities"
+    ],
+    "conferenceTitle_s": "SIGSPATIAL '21: 29th International Conference on Advances in Geographic Information Systems",
+    "authFullName_s": [
+      "Ludovic Moncla",
+      "Carmen Brando",
+      "Katherine Mcdonough"
+    ],
+    "uri_s": "https://hal.science/hal-04771945v1",
+    "docType_s": "PROCEEDINGS",
+    "producedDateY_i": 2021,
+    "producedDate_s": "2021-11"
+  },
+  {
+    "title_s": [
+      "Combinaison d’approches qualitative et quantitative pour le repérage et la classification des entités nommées dans l’Encyclopédie de Diderot et d’Alembert (1751-1772)"
+    ],
+    "conferenceTitle_s": "Theoretical linguistics in the light of the interaction of qualitative and quantitative approaches",
+    "authFullName_s": [
+      "Ludovic Moncla",
+      "Denis Vigier",
+      "Katherine Mcdonough",
+      "Alice Brenon",
+      "Thierry Joliveau"
+    ],
+    "uri_s": "https://shs.hal.science/halshs-03271672v1",
+    "docType_s": "COMM",
+    "producedDateY_i": 2021,
+    "producedDate_s": "2021-06-21"
+  },
+  {
+    "title_s": [
+      "Résolution de toponymes par apprentissage profond à partir de cooccurrences et de relations spatiales."
+    ],
+    "conferenceTitle_s": "16th Spatial Analysis and Geomatics Conference (SAGEO 2021)",
+    "authFullName_s": [
+      "Jacques Fize",
+      "Ludovic Moncla",
+      "Bruno Martins"
+    ],
+    "uri_s": "https://hal.science/hal-03225106v1",
+    "docType_s": "POSTER",
+    "producedDateY_i": 2021,
+    "fileMain_s": "https://hal.science/hal-03225106/document",
+    "producedDate_s": "2021-05-05"
+  },
+  {
+    "title_s": [
+      "Domaines et articles dans l'Encyclopédie : problèmes de classification"
+    ],
+    "conferenceTitle_s": "Atelier UChicago Center \"Données et discours géographiques en France au 18e siècle\"",
+    "authFullName_s": [
+      "Ludovic Moncla",
+      "Khaled Chabane",
+      "Alice Brenon"
+    ],
+    "uri_s": "https://hal.science/hal-03259053v1",
+    "docType_s": "COMM",
+    "producedDateY_i": 2021,
+    "producedDate_s": "2021-06-15"
+  },
+  {
+    "title_s": [
+      "Classification des entités nommées dans l'Encyclopédie ou dictionnaire raisonné des sciences des arts et des métiers par une société de gens de lettres (1751-1772)",
+      "Named entity classification in the Encyclopédie ou dictionnaire raisonné des sciences et des métiers par une société de gens de lettres (1751-1772)"
+    ],
+    "conferenceTitle_s": "7ème Congrès Mondial de Linguistique Française",
+    "authFullName_s": [
+      "Denis Vigier",
+      "Ludovic Moncla",
+      "Alice Brenon",
+      "Katherine Mcdonough",
+      "Thierry Joliveau"
+    ],
+    "uri_s": "https://hal.science/hal-02578029v1",
+    "docType_s": "COUV",
+    "bookTitle_s": "Actes du 7ème Congrès Mondial de Linguistique Française, Jul 2020, Montpellier, France",
+    "doiId_s": "10.1051/shsconf/20207811008",
+    "producedDateY_i": 2020,
+    "fileMain_s": "https://hal.science/hal-02578029/document",
+    "producedDate_s": "2020"
+  },
+  {
+    "title_s": [
+      "Proceedings of the 4th ACM SIGSPATIAL Workshop on Geospatial Humanities"
+    ],
+    "conferenceTitle_s": "4th ACM SIGSPATIAL Workshop on Geospatial Humanities",
+    "authFullName_s": [
+      "Ludovic Moncla",
+      "Patricia Murrieta-Flores",
+      "Carmen Brando"
+    ],
+    "uri_s": "https://hal.science/hal-03160455v1",
+    "docType_s": "PROCEEDINGS",
+    "producedDateY_i": 2020,
+    "producedDate_s": "2020-11"
+  },
+  {
+    "title_s": [
+      "Ontology-Based Approach for Neighborhood and Real Estate Recommendations"
+    ],
+    "conferenceTitle_s": "4th ACM SIGSPATIAL Workshop on Location-Based Recommendations, Geosocial Networks, and Geoadvertising (LocalRec'20)",
+    "authFullName_s": [
+      "Wissame Laddada",
+      "Fabien Duchateau",
+      "Franck Favetta",
+      "Ludovic Moncla"
+    ],
+    "uri_s": "https://hal.science/hal-03040142v1",
+    "docType_s": "COMM",
+    "doiId_s": "10.1145/3423334.3431452",
+    "producedDateY_i": 2020,
+    "fileMain_s": "https://hal.science/hal-03040142/document",
+    "producedDate_s": "2020-11-03"
+  },
+  {
+    "title_s": [
+      "Geoparsing and geocoding places in a dynamic space context: The case of hiking descriptions"
+    ],
+    "journalTitle_s": "Human Cognitive Processing",
+    "authFullName_s": [
+      "Mauro Gaio",
+      "Ludovic Moncla"
+    ],
+    "uri_s": "https://hal.science/hal-02117833v1",
+    "docType_s": "ART",
+    "doiId_s": "10.1075/hcp.66.10gai",
+    "producedDateY_i": 2019,
+    "producedDate_s": "2019"
+  },
+  {
+    "title_s": [
+      "Toponym disambiguation in historical documents using network analysis of qualitative relationships"
+    ],
+    "conferenceTitle_s": "3rd ACM SIGSPATIAL International Workshop on Geospatial Humanities",
+    "authFullName_s": [
+      "Ludovic Moncla",
+      "Katherine Mcdonough",
+      "Denis Vigier",
+      "Thierry Joliveau",
+      "Alice Brenon"
+    ],
+    "uri_s": "https://hal.science/hal-02350193v1",
+    "docType_s": "COMM",
+    "doiId_s": "10.1145/3356991.3365471",
+    "producedDateY_i": 2019,
+    "fileMain_s": "https://hal.science/hal-02350193/document",
+    "producedDate_s": "2019-11-05"
+  },
+  {
+    "title_s": [
+      "Named entity recognition goes to old regime France: geographic text analysis for early modern French corpora"
+    ],
+    "journalTitle_s": "International Journal of Geographical Information Science",
+    "authFullName_s": [
+      "Katherine Mcdonough",
+      "Ludovic Moncla",
+      "Matje van de Camp"
+    ],
+    "uri_s": "https://hal.science/hal-02141257v1",
+    "docType_s": "ART",
+    "doiId_s": "10.1080/13658816.2019.1620235",
+    "producedDateY_i": 2019,
+    "producedDate_s": "2019-05-27"
+  },
+  {
+    "title_s": [
+      "GeoDISCO: Encyclopedic Geographical Discourse in France from the Enlightenment to Wikipedia",
+      "GeoDISCO: Le discours géographique en France des Lumières à Wikipédia"
+    ],
+    "conferenceTitle_s": "GIR'19, 13th International Workshop on Geographic Information Retrieval",
+    "authFullName_s": [
+      "Denis Vigier",
+      "Ludovic Moncla",
+      "Thierry Joliveau",
+      "Katherine Mcdonough",
+      "Alice Brenon"
+    ],
+    "uri_s": "https://hal.science/hal-02474835v1",
+    "docType_s": "COMM",
+    "producedDateY_i": 2019,
+    "producedDate_s": "2019-11-28"
+  },
+  {
+    "title_s": [
+      "Étude des quartiers : défis et pistes de recherche"
+    ],
+    "conferenceTitle_s": "Conférence Extraction et Gestion de Connaissances 2019 (EGC2019) Atelier DigitAl Humanities and cuLtural herItAge: data and knowledge management and analysis (DAHLIA 2019) -",
+    "authFullName_s": [
+      "Loïc Bonneval",
+      "Fabien Duchateau",
+      "Franck Favetta",
+      "Aurélien Gentil",
+      "Mohamed Nader Jelassi",
+      "Maryvonne Miquel",
+      "Ludovic Moncla"
+    ],
+    "uri_s": "https://hal.science/hal-02005923v1",
+    "docType_s": "COMM",
+    "producedDateY_i": 2019,
+    "fileMain_s": "https://hal.science/hal-02005923/document",
+    "producedDate_s": "2019-01-22"
+  },
+  {
+    "title_s": [
+      "Mapping urban fingerprints of odonyms automatically extracted from French novels"
+    ],
+    "journalTitle_s": "International Journal of Geographical Information Science",
+    "authFullName_s": [
+      "Ludovic Moncla",
+      "Mauro Gaio",
+      "Thierry Joliveau",
+      "Yves-François Le Lay",
+      "Noémie Boeglin",
+      "Pierre-Olivier Mazagol"
+    ],
+    "uri_s": "https://hal.science/hal-02070456v1",
+    "docType_s": "ART",
+    "doiId_s": "10.1080/13658816.2019.1584804",
+    "producedDateY_i": 2019,
+    "fileMain_s": "https://hal.science/hal-02070456/document",
+    "producedDate_s": "2019"
+  },
+  {
+    "title_s": [
+      "An automatic extraction method of static and dynamic spatial contexts from texts"
+    ],
+    "conferenceTitle_s": "Atelier Science des Données et Humanités Numériques (SDHN), Conférence Internationale Francophone sur l'Extraction et la Gestion de Connaissance (EGC 2018)",
+    "authFullName_s": [
+      "Ludovic Moncla",
+      "Mauro Gaio",
+      "Ekaterina Egorova",
+      "Christophe Claramunt"
+    ],
+    "uri_s": "https://hal.science/hal-01695643v1",
+    "docType_s": "COMM",
+    "producedDateY_i": 2018,
+    "fileMain_s": "https://hal.science/hal-01695643/document",
+    "producedDate_s": "2018-01-23"
+  },
+  {
+    "title_s": [
+      "Cartographier les odonymes de Paris cités dans les romans du XIXème siècle"
+    ],
+    "conferenceTitle_s": "Atelier Humanités Numériques Spatialisées (HumaNS’2018) - SAGEO 2018",
+    "authFullName_s": [
+      "Ludovic Moncla",
+      "Mauro Gaio",
+      "Thierry Joliveau"
+    ],
+    "uri_s": "https://hal.science/hal-01917027v1",
+    "docType_s": "COMM",
+    "producedDateY_i": 2018,
+    "producedDate_s": "2018-11-06"
+  },
+  {
+    "title_s": [
+      "Services Web pour l’annotation sémantique d’information spatiale à partir de corpus textuels"
+    ],
+    "journalTitle_s": "Revue Internationale de Géomatique",
+    "authFullName_s": [
+      "Ludovic Moncla",
+      "Mauro Gaio"
+    ],
+    "uri_s": "https://hal.science/hal-02113434v1",
+    "docType_s": "ART",
+    "doiId_s": "10.3166/rig.2018.00066",
+    "producedDateY_i": 2018,
+    "fileMain_s": "https://hal.science/hal-02113434/document",
+    "producedDate_s": "2018"
+  },
+  {
+    "title_s": [
+      "Expérimentation de méthodes d’extraction d’informations géographiques pour les documents historiques"
+    ],
+    "conferenceTitle_s": "Atelier Humanités Numériques Spatialisées (HumaNS’2018) - SAGEO 2018",
+    "authFullName_s": [
+      "Katherine Mcdonough",
+      "Ludovic Moncla",
+      "Matje van de Camp"
+    ],
+    "uri_s": "https://hal.science/hal-01917024v1",
+    "docType_s": "COMM",
+    "producedDateY_i": 2018,
+    "producedDate_s": "2018-11-06"
+  },
+  {
+    "title_s": [
+      "Automated Geoparsing of Paris Street Names in 19th Century Novels"
+    ],
+    "conferenceTitle_s": "1st ACM SIGSPATIAL Workshop on Geospatial Humanities",
+    "authFullName_s": [
+      "Ludovic Moncla",
+      "Mauro Gaio",
+      "Thierry Joliveau",
+      "Yves-François Le Lay"
+    ],
+    "uri_s": "https://hal.science/hal-01633344v1",
+    "docType_s": "COMM",
+    "doiId_s": "10.1145/3149858.3149859",
+    "producedDateY_i": 2017,
+    "fileMain_s": "https://hal.science/hal-01633344/document",
+    "producedDate_s": "2017-11-07"
+  },
+  {
+    "title_s": [
+      "Services Web pour l'annotation sémantique d'information spatiale à partir de corpus textuels"
+    ],
+    "conferenceTitle_s": "SAGEO Spatial Analysis and GEOmatics 2017",
+    "authFullName_s": [
+      "Ludovic Moncla",
+      "Mauro Gaio"
+    ],
+    "uri_s": "https://hal.science/hal-01633342v1",
+    "docType_s": "COMM",
+    "producedDateY_i": 2017,
+    "fileMain_s": "https://hal.science/hal-01633342/document",
+    "producedDate_s": "2017-11-06"
+  },
+  {
+    "title_s": [
+      "Projet CHOUCAS : Intégration de données hétérogènes et raisonnement spatial pour l'aide à la localisation des victimes en montagne"
+    ],
+    "conferenceTitle_s": "Spatial Analysis and GEOmatics 2017",
+    "authFullName_s": [
+      "Ana-Maria Olteanu-Raimond",
+      "Paule-Annick Davoine",
+      "Mauro Gaio",
+      "Eric Gouarderes",
+      "Marie-Dominique van Damme",
+      "Marlène Villanova-Oliver",
+      "Mickaël Brasebin",
+      "Catherine Domingues",
+      "Cécile Duchêne",
+      "Olivier Favre",
+      "Sébastien Mustière",
+      "Florent Devin",
+      "Yannick Le Nir",
+      "Ludovic Moncla",
+      "Sylvain Bouveret",
+      "Philippe Genoud",
+      "Jérôme Gensel",
+      "Danielle Ziebelin"
+    ],
+    "uri_s": "https://hal.science/hal-01649156v1",
+    "docType_s": "COMM",
+    "producedDateY_i": 2017,
+    "fileMain_s": "https://hal.science/hal-01649156/document",
+    "producedDate_s": "2017-11-06"
+  },
+  {
+    "title_s": [
+      "Extended Named Entity Recognition Using Finite-State Transducers: An Application To Place Names"
+    ],
+    "conferenceTitle_s": "The Ninth International Conference on Advanced Geographic Information Systems, Applications, and Services (GEOProcessing 2017)",
+    "authFullName_s": [
+      "Mauro Gaio",
+      "Ludovic Moncla"
+    ],
+    "uri_s": "https://hal.science/hal-01492994v1",
+    "docType_s": "COMM",
+    "producedDateY_i": 2017,
+    "fileMain_s": "https://hal.science/hal-01492994/document",
+    "producedDate_s": "2017-03-19"
+  },
+  {
+    "title_s": [
+      "Integration of automatic spatial annotations from different sources by means of semantic technologies",
+      "Integración de anotaciones espaciales automáticas de diferentes fuentes mediante tecnologías semánticas"
+    ],
+    "journalTitle_s": "Scire: Representación y Organización del Conocimiento",
+    "authFullName_s": [
+      "Javier Nogueras-Iso",
+      "Verónica Lázaro",
+      "Ludovic Moncla"
+    ],
+    "uri_s": "https://hal.science/hal-01396158v1",
+    "docType_s": "ART",
+    "producedDateY_i": 2016,
+    "fileMain_s": "https://hal.science/hal-01396158/document",
+    "producedDate_s": "2016-11"
+  },
+  {
+    "title_s": [
+      "A multi-layer markup language for geospatial semantic annotations"
+    ],
+    "conferenceTitle_s": "9th Workshop on Geographic Information Retrieval",
+    "authFullName_s": [
+      "Ludovic Moncla",
+      "Mauro Gaio"
+    ],
+    "uri_s": "https://hal.science/hal-01256370v1",
+    "docType_s": "COMM",
+    "doiId_s": "10.1145/2837689.2837700",
+    "producedDateY_i": 2015,
+    "fileMain_s": "https://hal.science/hal-01256370/document",
+    "producedDate_s": "2015-11-26"
+  },
+  {
+    "title_s": [
+      "Automatic reconstruction of itineraries from descriptive texts",
+      "Reconstruction automatique d'itinéraires à partir de textes descriptifs"
+    ],
+    "authFullName_s": [
+      "Ludovic Moncla"
+    ],
+    "uri_s": "https://theses.hal.science/tel-01249999v1",
+    "docType_s": "THESE",
+    "producedDateY_i": 2015,
+    "fileMain_s": "https://theses.hal.science/tel-01249999/document",
+    "producedDate_s": "2015-12-03"
+  },
+  {
+    "title_s": [
+      "Reconstruction of itineraries from annotated text with an informed spanning tree algorithm"
+    ],
+    "journalTitle_s": "International Journal of Geographical Information Science",
+    "authFullName_s": [
+      "Ludovic Moncla",
+      "Mauro Gaio",
+      "Javier Nogueras-Iso",
+      "Sébastien Mustière"
+    ],
+    "uri_s": "https://hal.science/hal-01228876v1",
+    "docType_s": "ART",
+    "doiId_s": "10.1080/13658816.2015.1108422",
+    "producedDateY_i": 2015,
+    "fileMain_s": "https://hal.science/hal-01228876/document",
+    "producedDate_s": "2015-11-09"
+  },
+  {
+    "title_s": [
+      "Geocoding for texts with fine-grain toponyms: an experiment on a geoparsed hiking descriptions corpus"
+    ],
+    "conferenceTitle_s": "ACM SIGSPATIAL International Conference on Advances in Geographic Information Systems (ACM SIGSPATIAL 2014)",
+    "authFullName_s": [
+      "Ludovic Moncla",
+      "Walter Renteria-Agualimpia",
+      "Javier Nogueras-Iso",
+      "Mauro Gaio"
+    ],
+    "uri_s": "https://hal.science/hal-01069625v2",
+    "docType_s": "COMM",
+    "doiId_s": "10.1145/2666310.2666386",
+    "producedDateY_i": 2014,
+    "fileMain_s": "https://hal.science/hal-01069625/document",
+    "producedDate_s": "2014-11-04"
+  },
+  {
+    "title_s": [
+      "Automatic Itinerary Reconstruction from Texts"
+    ],
+    "conferenceTitle_s": "Eighth International Conference on Geographic Information Science (GIScience 2014)",
+    "authFullName_s": [
+      "Ludovic Moncla",
+      "Mauro Gaio",
+      "Sébastien Mustière"
+    ],
+    "uri_s": "https://hal.science/hal-01082082v1",
+    "docType_s": "COMM",
+    "doiId_s": "10.1007/978-3-319-11593-1_17",
+    "producedDateY_i": 2014,
+    "fileMain_s": "https://hal.science/hal-01082082/document",
+    "producedDate_s": "2014-09-23"
+  },
+  {
+    "title_s": [
+      "Topographic Subtyping of Place Named Entities: a linguistic approach"
+    ],
+    "conferenceTitle_s": "AGILE 2013",
+    "authFullName_s": [
+      "Tien Nguyen Van",
+      "Mauro Gaio",
+      "Ludovic Moncla"
+    ],
+    "uri_s": "https://hal.science/hal-00847505v1",
+    "docType_s": "COMM",
+    "bookTitle_s": "Geographic Information Science at the Heart of Europe",
+    "producedDateY_i": 2013,
+    "fileMain_s": "https://hal.science/hal-00847505/document",
+    "producedDate_s": "2013-05-14"
+  }
+]

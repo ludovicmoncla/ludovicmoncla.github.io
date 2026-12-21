@@ -4,33 +4,35 @@ title: "Publications"
 permalink: /publications/
 author_profile: true
 ---
-
-{% if site.author.googlescholar %}
-  <div class="wordwrap">You can also find my articles on <a href="{{site.author.googlescholar}}">my Google Scholar profile</a>.</div>
-{% endif %}
-
-{% include base_path %}
-
-<!-- New style rendering if publication categories are defined -->
-{% if site.publication_category %}
-  {% for category in site.publication_category  %}
-    {% assign title_shown = false %}
-    {% for post in site.publications reversed %}
-      {% if post.category != category[0] %}
-        {% continue %}
-      {% endif %}
-      {% unless title_shown %}
-        <h2>{{ category[1].title }}</h2><hr />
-        {% assign title_shown = true %}
-      {% endunless %}
-      {% include archive-single.html %}
-    {% endfor %}
+<h1 class="page__title">Publications</h1>
+<p>Records from <a href="https://cv.hal.science/ludovic-moncla">HAL</a> ·
+  <a href="{{ site.author.googlescholar | escape }}">Google Scholar</a></p>
+<div id="publication-summary" role="group" aria-label="Records by publication type"></div>
+<div id="filters" hidden>
+  <input type="search" id="query" aria-label="Search publications" placeholder="Title, author, venue or year">
+  <select id="kind" aria-label="Publication type"><option value="">All types</option></select>
+</div>
+<p id="count" role="status"></p>
+<div id="papers">
+{% assign years = site.data.hal | sort: "producedDate_s" | reverse | group_by: "producedDateY_i" %}
+{% for year in years %}
+  <section><h2><span>{{ year.name }}</span> <small>({{ year.items | size }})</small></h2>
+  {% for item in year.items %}
+    <article data-kind="{{ item.docType_s | escape }}">
+      <h3><a href="{{ item.uri_s | escape }}">{{ item.title_s.first | escape }}</a></h3>
+      <p>{{ item.authFullName_s | join: ", " | escape }}</p>
+      <em>{{ item.journalTitle_s | default: item.conferenceTitle_s | default: item.bookTitle_s | escape }}</em>
+      <div>
+        <a href="{{ item.uri_s | escape }}">HAL</a>
+        {% assign hal_id = item.uri_s | split: "/" | last | split: "v" | first %}
+        {% assign doi = item.doiId_s | default: site.data.hal_dois[hal_id] %}
+        {% if doi %}<a href="https://doi.org/{{ doi | escape }}">DOI{% if doi contains "10.48550/" %} · arXiv{% endif %}</a>{% endif %}
+        {% if item.fileMain_s %}<a class="full-text" href="{{ item.fileMain_s | escape }}">Full text</a>{% endif %}
+      </div>
+    </article>
   {% endfor %}
-{% else %}
-  {% for post in site.publications reversed %}
-    {% include archive-single.html %}
-  {% endfor %}
-{% endif %}
-
-
-
+  </section>
+{% endfor %}
+</div>
+<script type="application/json" id="hal-dois">{{ site.data.hal_dois | jsonify }}</script>
+<script defer src="{{ site.baseurl }}/assets/js/publications.js"></script>

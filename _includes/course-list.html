@@ -1,0 +1,18 @@
+<ul class="course-list">
+  {% for course in include.courses %}
+    <li>
+      <div>
+        <strong>{{ course.title | escape }}</strong>
+        <span class="course-level">{{ course.level | escape }}</span>
+        <span>{% if course.end %}{{ course.start }}–{{ course.end }}{% else %}Since {{ course.start }}{% endif %}</span>
+        <span> · {{ course.format }}</span>
+      </div>
+      {% if course.moodle or course.github %}
+        <div class="course-links">
+          {% if course.moodle %}<a href="{{ course.moodle | escape }}" aria-label="Moodle · {{ course.title | escape }}">Moodle</a>{% endif %}
+          {% if course.github %}<a href="{{ course.github | escape }}" aria-label="GitHub · {{ course.title | escape }}">GitHub</a>{% endif %}
+        </div>
+      {% endif %}
+    </li>
+  {% endfor %}
+</ul>

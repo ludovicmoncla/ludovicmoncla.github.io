@@ -15,6 +15,42 @@
   document.documentElement.className = document.documentElement.className.replace(/\bno-js\b/g, '') + ' js ';
 </script>
 
+<!-- Apply the preference before loading CSS to avoid a flash of the other theme. -->
+<script>
+  (() => {
+    const root = document.documentElement;
+    const system = window.matchMedia('(prefers-color-scheme: dark)');
+    let preference;
+    try { preference = localStorage.getItem('theme'); } catch {}
+    function applyTheme() {
+      const dark = preference ? preference === 'dark' : system.matches;
+      const theme = dark ? 'dark' : 'light';
+      if (root.dataset.theme && theme !== root.dataset.theme) {
+        root.classList.add('changing-theme');
+        requestAnimationFrame(() => requestAnimationFrame(() => root.classList.remove('changing-theme')));
+      }
+      root.dataset.theme = theme;
+      const button = document.getElementById('theme-toggle');
+      if (!button) return;
+      const french = root.lang === 'fr';
+      button.title = dark
+        ? (french ? 'Passer au thème clair' : 'Switch to light mode')
+        : (french ? 'Passer au thème sombre' : 'Switch to dark mode');
+      button.setAttribute('aria-label', button.title);
+    }
+    applyTheme();
+    document.addEventListener('DOMContentLoaded', () => {
+      applyTheme();
+      document.getElementById('theme-toggle').addEventListener('click', () => {
+        preference = root.dataset.theme === 'dark' ? 'light' : 'dark';
+        try { localStorage.setItem('theme', preference); } catch {}
+        applyTheme();
+      });
+      system.addEventListener('change', applyTheme);
+    });
+  })();
+</script>
+
 <!-- For all browsers -->
 <link rel="stylesheet" href="{{ base_path }}/assets/css/main.css">
 

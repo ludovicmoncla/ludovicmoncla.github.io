@@ -1,0 +1,1958 @@
+[
+  [
+    "Agentic pipeline for the automated identification and annotation of biblical quotations in medieval Latin texts",
+    "Identification et annotation automatiques des citations bibliques dans les textes latins médiévaux à l’aide d’agents logiciels"
+  ],
+  [
+    "Knowledge graph construction and Entity Linking for Historical Dictionaries",
+    "Construction de graphes de connaissances et liaison d’entités pour les dictionnaires historiques"
+  ],
+  [
+    "This inter-laboratory project revolves around two research objectives: 1. Automatic identification of knowledge domains and analysis of their evolution. 2. Construction of a geo-historical knowledge graph (involving spatial and temporal dimensions). These objectives will be applied to a corpus of texts composed of several editions of the Dictionnaire Universel François-Latin de Trévoux (DUFLT) published between 1704 and 1771.",
+    "Ce projet interlaboratoires s'articule autour de deux objectifs de recherche : 1. Identification automatique des domaines de connaissances et analyse de leur évolution. 2. Construction d'un graphique des connaissances géohistoriques (impliquant des dimensions spatiales et temporelles). Ces objectifs s'appliqueront à un corpus de textes composé de plusieurs éditions du Dictionnaire Universel François-Latin de Trévoux (DUFLT) publié entre 1704 et 1771."
+  ],
+  [
+    "PrepaEmadit aims to carry out preliminary research into the automatic processing of lexicographical data extracted from Trévoux’s Dictionnaire Universel François-Latin. The funds allocated will be used to acquire the annotated version of the 3rd edition (1743), to digitise the 7th edition (1743) in collaboration with the BnF and to organise a two-day workshop in Lyon.",
+    "PrepaEmadit vise à effectuer des recherches préliminaires sur le traitement automatique des données lexicographiques extraites de Trévoux.Dictionnaire Universel François-Latin. Les fonds alloués serviront à l'acquisition de la version annotée de la 3ème édition (1743), à la numérisation de la 7ème édition (1743) en collaboration avec la BnF et à l'organisation d'un atelier de deux jours à Lyon."
+  ],
+  [
+    "Co-PrepaEmadit aims to carry out preliminary research studies on the automatic processing of lexicographical data extracted from Trévoux’s Dictionnaire Universel François-Latin. This funding enables us to recruit three Master 2 students in computer science and digital humanities for 6-month internships.",
+    "Co-PrepaEmadit vise à réaliser des études préliminaires sur le traitement automatique des données lexicographiques extraites de Trévoux.Dictionnaire Universel François-Latin. Ce financement nous permet de recruter trois étudiants de Master 2 en informatique et en sciences humaines numériques pour des stages de 6 mois."
+  ],
+  [
+    "Large Language Models, Knowledge Graphs and Dynamic Graph Neural Networks for competitive intelligence",
+    "Grands modèles de langage, graphes de connaissances et réseaux de neurones sur graphes dynamiques pour la veille concurrentielle"
+  ],
+  [
+    "The project deals with the spatio-temporal study of discourse, in two independent (and multilingual: French/English) corpora. The objective is to develop and experiment methods to answer the following questions: How to characterize discourse in general? How to measure and interpret temporal evolutions in the characteristics of discourse? How to spatialize the results obtained?",
+    "Le projet traite de l'étude spatio-temporelle du discours, dans deux corpus indépendants (et multilingues : français/anglais). L'objectif est de développer et d'expérimenter des méthodes pour répondre aux questions suivantes : Comment caractériser le discours en général ? Comment mesurer et interpréter les évolutions temporelles dans les caractéristiques du discours? Comment spatialiser les résultats obtenus?"
+  ],
+  [
+    "This project will be part of an interdisciplinary collaboration (computer science, linguistics and geography) whose objective is the development of methods for text classification and representation of information. This exploratory project is upstream of the work that will be carried out in the GEODE (2020-2024) project funded by LabEx ASLAN, the main objective of which is a diachronic study of geographical discourse within French encyclopedias.",
+    "Ce projet s'inscrit dans le cadre d'une collaboration interdisciplinaire (informatique, linguistique et géographie) dont l'objectif est l'élaboration de méthodes de classification textuelle et de représentation de l'information. Ce projet exploratoire est en amont des travaux qui seront réalisés dans le cadre du projet GEODE (2020-2024) financé par LabEx ASLAN, dont l'objectif principal est une étude diachronique du discours géographique au sein des encyclopédies françaises."
+  ],
+  [
+    "GEODE studies the major changes in geographic discourses in French encyclopedias between 1751 (the publication date of the first volume of the Encyclopédie ou dictionnaire raisonné des sciences, des arts et des métiers) and today (Wikipedia-France, 2018). The corpus will include not only these two encyclopedias, but also La Grande Encyclopédie (1885-1902), the Encyclopædia Universalis (2018). Each of these works constitutes a major step in the editorial history of encyclopedic publications in France since the Enlightenment. Our approach is resolutely interdisciplinary, including experts from linguistics, geographic information retrieval, computational linguistics, geography, history and digital humanities.",
+    "GEODE étudie les changements majeurs des discours géographiques dans les encyclopédies françaises entre 1751 (la date de publication du premier volume de l'Encyclopédie ou dictionnaire raisonné des sciences, des arts et des métiers) et aujourd'hui (Wikipedia-France, 2018). Le corpus comprendra non seulement ces deux encyclopédies, mais aussi La Grande Encyclopédie (1885-1902), l'Encyclopædia Universalis (2018). Chacune de ces œuvres constitue une étape majeure dans l'histoire éditoriale des publications encyclopédiques en France depuis les Lumières. Notre approche est résolument interdisciplinaire, incluant des experts en linguistique, recherche d'information géographique, linguistique informatique, géographie, histoire et humanités numériques."
+  ],
+  [
+    "This project aims to design a software platform integrating different methods of the field of artificial intelligence combining",
+    "Ce projet vise à concevoir une plate-forme logicielle intégrant différentes méthodes du domaine de l'intelligence artificielle combinant"
+  ],
+  [
+    "for the processing and analysis of",
+    "pour le traitement et l'analyse de"
+  ],
+  [
+    ". This project will strengthen interdisciplinary collaborations and federate research in engineering (computer science, data science) and social sciences (geography, history) around digital and societal issues related to the territory and the exploitation of textual data.",
+    ". Ce projet renforcera les collaborations entre les sciences de l’ingénieur (informatique, science des données) et les sciences humaines et sociales (géographie, histoire) autour des enjeux numériques et sociétaux liés aux territoires et à l’exploitation des données textuelles."
+  ],
+  [
+    "around the same question: “What geographical representations of the world do French encyclopedias convey through their discourses, and what do these representations tell us about the time when these encyclopedias were written and published? This project is part of a network of national and international collaborations around encyclopedias and dictionaries.",
+    "autour de la même question : Quelles représentations géographiques du monde les encyclopédies françaises transmettent-elles à travers leurs discours, et que disent ces représentations sur le moment où ces encyclopédies ont été écrites et publiées ? Ce projet fait partie d'un réseau de collaborations nationales et internationales autour des encyclopédies et dictionnaires."
+  ],
+  [
+    "Integration of heterogeneous data and spatial reasoning for assistance in locating victims in mountains. The project CHOUCAS is interdisciplinary involving researchers in geographic information sciences, computer science and natural language processing. The aim of the project is to provide methods and tools for enriching, structuring, querying and visualising spatial data coming from heterogeneous sources and reasoning to help the rescue teams to speed up the phase of victims location and to better estimate a probable location area.",
+    "Intégration de données hétérogènes et de raisonnements spatiaux pour aider à localiser les victimes dans les montagnes. Le projet CHOUAS est interdisciplinaire et fait intervenir des chercheurs en sciences de l'information géographique, en informatique et en traitement des langues naturelles. L'objectif du projet est de fournir des méthodes et des outils pour enrichir, structurer, interroger et visualiser les données spatiales provenant de sources et de raisonnements hétérogènes afin d'aider les équipes de secours à accélérer la phase de localisation des victimes et à mieux estimer une zone de localisation probable."
+  ],
+  [
+    "The aim of the project is to improve the",
+    "L'objectif du projet est d'améliorer"
+  ],
+  [
+    "by proposing neighbourhoods to people seeking housing. It consists of two parts. The first concerns the",
+    "en proposant des quartiers aux personnes cherchant un logement. Il se compose de deux parties. La première concerne la"
+  ],
+  [
+    "analysis and categorisation of neighbourhoods",
+    "analyse et catégorisation des quartiers"
+  ],
+  [
+    "through a multidisciplinary perspective. Based on existing data, this involves producing an original typology of neighbourhoods in the Lyon conurbation and formalising these results and selected indicators in a computer model. The second part concerns the recommendation itself, with the aim of developing a method for matching the types of neighbourhood and the profiles of purchasers using the Home in Love platform.",
+    "à travers une perspective multidisciplinaire. Sur la base des données existantes, il s'agit de produire une typologie originale des quartiers de l'agglomération lyonnaise et de formaliser ces résultats et certains indicateurs dans un modèle informatique. La seconde partie concerne la recommandation elle-même, dans le but de développer une méthode de correspondance entre les types de quartier et les profils des acheteurs utilisant la plateforme Home in Love."
+  ],
+  [
+    "Open Source implementation of the multilingual processing chain for recognition, disambiguation and geocoding of place names from hiking descriptions.",
+    "Mise en œuvre d'Open Source de la chaîne de traitement multilingue pour la reconnaissance, la désambiguation et le géocodage des noms de lieux des descriptions de randonnées."
+  ],
+  [
+    "Project for extracting and retrieving displacements from textual documents. The main objective is the automatic geocoding of itineraries described in natural language. The work is divided into two main tasks. The first task aims at identifying and extracting information describing the itinerary in texts such as spatial named entities and expressions of displacement or perception. The second task deals with the reconstruction of the itinerary.",
+    "Projet d'extraction et de récupération des déplacements à partir de documents textuels. L'objectif principal est le géocodage automatique des itinéraires décrits en langage naturel. Le travail est divisé en deux tâches principales. La première tâche consiste à identifier et à extraire des informations décrivant l'itinéraire dans des textes tels que les entités spatiales nommées et les expressions de déplacement ou de perception. La deuxième tâche concerne la reconstruction de l'itinéraire."
+  ],
+  [
+    ", Interpretability of large language models: towards a hybrid neuro-symbolic approach for geographical discourse analysis. Co-supervised with",
+    ", Interprétabilité des grands modèles de langage: vers une approche neuro-symbolique hybride pour l'analyse du discours géographique. Co-encadrement avec"
+  ],
+  [
+    ", Design of a semantic search engine to improve medical risk management: an approach based on the exploitation of internal data and scientific literature. Co-supervised with",
+    ", Conception d'un moteur de recherche sémantique pour améliorer la gestion des risques médicaux: une approche basée sur l'exploitation des données internes et de la littérature scientifique. Co-encadrement avec"
+  ],
+  [
+    ", Detection of Weak Signals in Graph-oriented Data: An Approach using LLM and DGNN. Co-supervised with",
+    ", Détection de signaux faibles dans des données structurées en graphes à l’aide de grands modèles de langage et de réseaux de neurones sur graphes dynamiques. Co-encadrement avec"
+  ],
+  [
+    ", Methods and Tools for the Diachronic Study of Geographic Discourse in French Encylopedia. GEODE project. Co-supervised with",
+    ", Méthodes et outils pour l’étude diachronique du discours géographique dans les encyclopédies françaises. Projet GEODE. Co-encadrement avec"
+  ],
+  [
+    ", Design of hybrid NLP and Data Mining methods for extracting geographical information. HextGEO project. IMPULSION IDEX LYON.",
+    ", Conception de méthodes hybrides associant TAL et fouille de données pour extraire l’information géographique. Projet HExtGEO. IMPULSION IDEX LYON."
+  ],
+  [
+    ", Toponym Disambiguation, Entity Linking and Geographic Knowledge Graphs. GEODE project. LabEx ASLAN.",
+    ", Désambiguïsation des toponymes, liaison d’entités et graphes de connaissances géographiques. Projet GEODE. LabEx ASLAN."
+  ],
+  [
+    ", Frugal and Sovereign Knowledge Graph Construction from Heterogeneous Data Using Local LLMs and Agentic Systems. Industrial Engineering INSA Lyon. Co-supervised with Mehdi Kaytoue (LIRIS).",
+    ", Construction frugale et souveraine de graphes de connaissances à partir de données hétérogènes avec des LLM locaux et des systèmes multi-agents. Génie industriel, INSA Lyon. Co-encadrement avec Mehdi Kaytoue (LIRIS)."
+  ],
+  [
+    ", Trends of Energy Transition in Social Media. Industrial Engineering INSA Lyon. Co-supervised with Carlos Olivos (Universidad Católica del Norte, Chile).",
+    ", Tendances de la transition énergétique dans les médias sociaux. Ingénierie industrielle INSA Lyon. Co-encadrement avec Carlos Olivos (Universidad Católica del Norte, Chili)."
+  ],
+  [
+    ", Graph Neural Network for Named Entity Recognition and Nested Named Entity Classification. Master DISS, Université Claude Bernard Lyon 1. Financement FIL (Fédération Informatique de Lyon).",
+    ", Réseaux de neurones sur graphes pour la reconnaissance d’entités nommées et la classification d’entités imbriquées. Master DISS, Université Claude Bernard Lyon 1. Financement FIL (Fédération Informatique de Lyon)."
+  ],
+  [
+    "on defending his PhD at INSA Lyon! I co-supervised his research on using large language models to build temporal knowledge graphs and detect weak signals.",
+    "pour sa soutenance de thèse à l’INSA Lyon ! J’ai coencadré ses recherches sur la construction de graphes de connaissances temporels à l’aide de grands modèles de langage et la détection de signaux faibles."
+  ],
+  [
+    "I served as an examiner at Rémy Decoupes’ PhD defense at the Université de Montpellier. His dissertation was titled",
+    "J’ai participé en tant qu’examinateur au jury de thèse de Rémy Decoupes à l’Université de Montpellier. Sa thèse s’intitule"
+  ],
+  [
+    "in Montpellier, Denis Vigier and I presented our work on automatically identifying fields of knowledge in an eighteenth-century universal dictionary. This was joint work with Nicolas Neila, Sabine Loudcher, Julien Velcin and Nicolas Gutehrlé.",
+    "à Montpellier, Denis Vigier et moi avons présenté nos travaux sur l’identification automatique des domaines de connaissances dans un dictionnaire universel du XVIIIᵉ siècle, menés avec Nicolas Neila, Sabine Loudcher, Julien Velcin et Nicolas Gutehrlé."
+  ],
+  [
+    "Talk: “From Text to Graph: Mapping Geographic Knowledge in the Encyclopédie and Beyond” at the Computational Approaches to Eighteenth-Century Studies Symposium organized by ARTFL at the University of Chicago. This talk will explore the use of computational methods to extract and structure geographic knowledge from the Encyclopédie as a kownledge graph.",
+    "Intervention au colloque Computational Approaches to Eighteenth-Century Studies, organisé par ARTFL à l’université de Chicago. Cette présentation explore les méthodes informatiques qui permettent d’extraire les connaissances géographiques de l’Encyclopédie et de les structurer sous forme de graphe."
+  ],
+  [
+    "Abstract: Early modern encyclopedias, such as Diderot and d’Alembert’s (1751–1772), offer a valuable resource for studying the evolution of geographical knowledge, yet their sheer scale complicates manual analysis. This paper presents an automated method for constructing a geo-historical knowledge graph from these texts. We propose spatial and provenance ontologies tailored to the corpus and introduce a gold standard of 2,750 geographical articles. The pipeline combines supervised learning and Large Language Models (LLMs) for article classification, entity typing, and spatial relation extraction. Performance reaches F1 = 92% for relations and F1 > 97% for classification, resulting in an RDF graph of 35,000 entities and 46,000 relations. This work paves the way for the computational analysis of early geographical knowledge. Data, models, and code are available on HuggingFace and Gitlab.",
+    "Résumé : Les premières encyclopédies modernes, comme Diderot et d'Alembert (1751–1772), constituent une ressource précieuse pour l'étude de l'évolution des connaissances géographiques, mais leur ampleur complique l'analyse manuelle. Cet article présente une méthode automatisée pour construire un graphe de connaissances géohistoriques à partir de ces textes. Nous proposons des ontologies spatiales et de provenance adaptées au corpus et introduisons une norme d'or de 2 750 articles géographiques. Le pipeline combine l'apprentissage supervisé et les modèles de grande langue (LLM) pour la classification des articles, la dactylographie des entités et l'extraction des relations spatiales. La performance atteint F1 = 92 % pour les relations et F1 > 97 % pour la classification, ce qui donne un graphique RDF de 35 000 entités et 46 000 relations. Ce travail ouvre la voie à l'analyse computationnelle des premières connaissances géographiques. Les données, les modèles et le code sont disponibles sur HuggingFace et Gitlab."
+  ],
+  [
+    "Our full paper on automatically building a geo-historical knowledge graph from historical encyclopedias was presented at EGC 2026. I co-authored this work with Bin Yang, Fabien Duchateau and Frédérique Laforest.",
+    "Notre article complet sur la construction automatique d'un graphique des connaissances géohistoriques à partir d'encyclopédies historiques a été présenté à l'EGC 2026. J'ai co-écrit ce travail avec Bin Yang, Fabien Duchateau et Frédérique Laforest."
+  ],
+  [
+    "featured Encyclopedia2GeoKG (D3), a tool for extracting information from encyclopedia entries and building geo-historical knowledge graphs. This was joint work with Bin Yang, Fabien Duchateau and Frédérique Laforest.",
+    "présentait Encyclopedia2GeoKG (D3), un outil d’extraction d’informations et de construction de graphes de connaissances géo-historiques à partir d’articles encyclopédiques. Ce travail a été réalisé avec Bin Yang, Fabien Duchateau et Frédérique Laforest."
+  ],
+  [
+    "Our contribution to the GOLE workshop explored how to construct and merge temporal knowledge graphs from text using few-shot learning. I co-authored this work with Yassir Lairgi, Khalid Benabdeslem, Rémy Cazabet and Pierre Cléau.",
+    "À l’atelier GOLE, nous avons présenté une méthode de construction et de fusion de graphes de connaissances temporels à partir de textes et de quelques exemples. Ce travail a été réalisé avec Yassir Lairgi, Khalid Benabdeslem, Rémy Cazabet et Pierre Cléau."
+  ],
+  [
+    "Invited talk at the final conference of the Digital Humanities and Artificial Intelligence Thematic Semester supported by the CNRS center of Artificial intelligence for science, science for artificial intelligence (AISSAI):",
+    "Exposé invité lors de la conférence finale du semestre thématique des humanités numériques et de l'intelligence artificielle soutenu par le centre CNRS de l'intelligence artificielle pour la science, la science pour l'intelligence artificielle (AISSAI) :"
+  ],
+  [
+    "Invited talk at the first workshop of the GeoLiaison PHC project organized by Davide Buscaldi (LIPN) and Jochen L. Leidner (Coburg U.):",
+    "Exposé invité lors du premier atelier du projet GeoLiaison PHC organisé par Davide Buscaldi (LIPN) et Jochen L. Leidner (Coburg U.):"
+  ],
+  [
+    "How was geography communicated in Diderot and d’Alembert’s Encyclopédie (1751-72)? In this presentation, the interdisciplinary GEODE team will investigate the role of geographical knowledge within this encyclopedia, as part of our larger project to study these themes across French encyclopedias from the eighteenth to the twenty-first centuries. The Encyclopédie consists of 17 volumes of text (~74k articles, or 22M words) and 11 volumes of plates. And yet, the latter contain no maps. Apart from some pages (vol. 5 of plates) related to the “construction of globes” all the geography of the Encyclopédie is contained in the volumes of text. Addressing critics of the approach to the selection of knowledge shared throughout the work in his “Encyclopédie” article (vol. 5 of text), Diderot argues that an Encyclopedia might be seen as “dry”, but that its role is to share geographical knowledge of places that is “scientific”. It should be able to be used to “create good maps”. We take up Diderot’s call, using information retrieval and spatial analysis to create a dataset of all place names in the Encyclopédie, identify historical spatial coordinates as reported in the text, and connect all named places to modern coordinates through entity linking. The resulting dataset allows us to map the Encyclopédie. We explore the spatial coverage of the text, including the outsized representation of certain parts of the world, like France. In addition to this explicit geospatial approach to the data, we use network analysis to explore references to places across articles and volumes. Using such a variety of methods, for the first time, we name, define, classify, and locate, and map places in this key Enlightenment text.",
+    "Comment la géographie a-t-elle été communiquée dans Diderot et d'Alembert dans l'Encyclopédie (1751-1772)? Dans cette présentation, l'équipe interdisciplinaire GEODE étudiera le rôle des connaissances géographiques dans cette encyclopédie, dans le cadre de notre projet plus vaste d'étude de ces thèmes à travers les encyclopédies françaises du XVIIIe au XXIe siècle. L'Encyclopédie se compose de 17 volumes de texte (~74k articles, ou 22M mots) et 11 volumes de plaques. Et pourtant, ces derniers ne contiennent aucune carte. Outre quelques pages (vol. 5 des plaques) relatives à la construction des globes, toute la géographie de l'Encyclopédie est contenue dans les volumes de texte. En s'adressant aux critiques de l'approche de la sélection des connaissances partagées tout au long de l'œuvre dans son article de l'Encyclopédie (vol. 5 du texte), Diderot fait valoir qu'une Encyclopédie pourrait être considérée comme \"dry\", mais que son rôle est de partager la connaissance géographique des lieux qui est \"scientifique\". Il devrait pouvoir être utilisé pour créer de bonnes cartes. Nous prenons l'appel de Diderot, en utilisant la recherche d'informations et l'analyse spatiale pour créer un ensemble de données de tous les noms de lieux dans l'Encyclopédie, identifier les coordonnées spatiales historiques telles que rapportées dans le texte, et connecter tous les lieux nommés aux coordonnées modernes par liaison d'entité. L'ensemble de données qui en résulte nous permet de cartographier l'Encyclopédie. Nous explorons la couverture spatiale du texte, y compris la représentation surdimensionnée de certaines parties du monde, comme la France. En plus de cette approche géospatiale explicite des données, nous utilisons l'analyse en réseau pour explorer les références aux endroits entre les articles et les volumes. En utilisant une telle variété de méthodes, pour la première fois, nous nommons, définissons, classifions et localisons, et mapions les endroits dans ce texte clé des Lumières."
+  ],
+  [
+    "MapReader, which received the 2023 Roy Rosenweig Prize for Innovation in Digital History from the American Historical Association, is a software library that was designed for humanities research with big digitised map collections. It was developed on the recently concluded Living with Machines project, but it has been created with the wider community of historians in mind as future users.",
+    "MapReader, qui a reçu le prix Roy Rosenweig 2023 pour l'innovation en histoire numérique de l'American Historical Association, est une bibliothèque logicielle conçue pour la recherche en humanités avec de grandes collections de cartes numérisées. Il a été développé sur le projet de Living with Machines récemment conclu, mais il a été créé avec l'ensemble de la communauté des historiens à l'esprit en tant que futurs utilisateurs."
+  ],
+  [
+    "Abstract: This paper describes the methodology for creating GeoEDdA, a gold standard dataset of geo-semantic annotations from entries in Diderot and d’Alembert’s eighteenth-century Encyclopédie. Aiming to explore spatial information beyond toponyms identified with the commonly used Named Entity Recognition (NER) task, we test the newer span categorization task as an approach for retrieving complex references to places, generic spatial terms, other entities, and relations. We test an active learning method, using the Prodigy web-based tool to iteratively train a machine learning span categorization model. The resulting dataset includes labeled spans from 2,200 paragraphs. As a preliminary experiment, a custom spaCy spancat model demonstrates strong overall performance, achieving an F-score of 86.42%. Evaluations for each span category reveal strengths in recognizing spatial entities and persons (including nominal entities, named entities and nested entities).",
+    "Résumé: Cet article décrit la méthodologie de création de GeoEDdA, un ensemble de données standard d'or des annotations géosémantiques issues des entrées de Diderot et d'Alembert de l'Encyclopédie du XVIIIe siècle. Afin d'explorer l'information spatiale au-delà des toponymes identifiés avec la tâche couramment utilisée de reconnaissance des entités nommées (NER), nous testons la nouvelle tâche de catégorisation de la portée comme approche pour récupérer des références complexes aux lieux, aux termes géographiques génériques, aux autres entités et aux relations. Nous testons une méthode d'apprentissage actif en utilisant l'outil Prodigy web pour former un modèle de catégorisation de la portée de l'apprentissage automatique. L'ensemble de données qui en résulte comprend des échelles marquées de 2 200 paragraphes. À titre d'expérience préliminaire, un modèle spaCy personnalisé démontre une performance globale élevée, atteignant un score en F de 86,42 %. Les évaluations pour chaque catégorie d'échelle révèlent des points forts dans la reconnaissance des entités et des personnes spatiales (y compris les entités nominales, les entités nommées et les entités imbriquées)."
+  ],
+  [
+    "Following the success of previous editions, this workshop concerns with the use of geographic information systems and other spatial technologies in humanities research, placing an emphasis on new methodologies that leverage the aforementioned technical developments. The standard tools from geographic information systems, as well as more advanced methods such as text- and image-based geographical analysis or spatial simulation, can all benefit from innovative approaches leveraging machine learning, parallel and/or distributed computation, semantic technologies, etc. on humanities sources like archival manuscripts, maps, encyclopedias, newspapers, correspondence collections and more. These kinds of documents pose new challenges for identifying and analyzing spatial information. The workshop aims to bring together researchers and practitioners from different sub-fields of computer science and the geographical information sciences interested in the application of spatial methods and technology to the humanities to discuss how to address these issues in ways that generate new knowledge in multiple disciplines. Participants will demonstrate their contributions and explore how modern GIS and other technologies can inform, and be inspired by, the digital humanities.",
+    "Suite au succès des éditions précédentes, cet atelier porte sur l'utilisation de systèmes d'information géographique et d'autres technologies spatiales dans la recherche en sciences humaines, en mettant l'accent sur les nouvelles méthodologies qui tirent parti des développements techniques susmentionnés. Les outils standard des systèmes d'information géographique, ainsi que les méthodes plus avancées telles que l'analyse géographique basée sur le texte et l'image ou la simulation spatiale, peuvent tous bénéficier d'approches novatrices faisant appel à l'apprentissage automatique, au calcul parallèle et/ou distribué, aux technologies sémantiques, etc., sur des sources humaines telles que les manuscrits d'archives, les cartes, les encyclopédies, les journaux, les collections de correspondance et plus encore. Ces types de documents posent de nouveaux défis pour l'identification et l'analyse de l'information spatiale. L'atelier vise à réunir des chercheurs et des praticiens de différents sous-domaines de l'informatique et des sciences de l'information géographique intéressés par l'application de méthodes et de technologies spatiales aux humanités pour discuter de la façon de traiter ces questions de manière à générer de nouvelles connaissances dans de multiples disciplines. Les participants feront la démonstration de leurs contributions et exploreront comment les SIG modernes et d'autres technologies peuvent éclairer les humanités numériques et s'en inspirer."
+  ],
+  [
+    "Abstract: This paper introduces the Perdido Python library for geoparsing and geocoding French texts. The architecture of the Perdido Geoparser, which includes three layers: back-office, API, and Python library, is outlined. We also provide details on the methods used in the development of the processing chain and the various tasks covered, such as named entity recognition and classification (NERC), and toponym resolution. Lastly, we showcase the different features of the Python library and explain how to use it. The library is built as an overlay using API services, enabling users to manipulate, visualize, and export the results of geoparsing and geocoding. A",
+    "Résumé : Cet article présente la bibliothèque Perdido Python pour le géoparsage et le géocodage des textes français. L'architecture du Perdido Geoparser, qui comprend trois couches : back-office, API et Python Library, est décrite. Nous fournissons également des détails sur les méthodes utilisées pour le développement de la chaîne de traitement et sur les différentes tâches couvertes, telles que la reconnaissance et la classification des entités désignées (NERC) et la résolution toponymique. Enfin, nous présentons les différentes caractéristiques de la bibliothèque Python et nous expliquons comment l'utiliser. La bibliothèque est construite comme une superposition utilisant les services API, permettant aux utilisateurs de manipuler, visualiser et exporter les résultats du géoparsage et du géocodage. A"
+  ],
+  [
+    "In this tutorial, we demonstrate how to use a custom version of the Perdido geoparser python library developed in the framework of the GEODE project. We will use texts from Diderot and d’Alembert’s Encyclopédie as a case study for querying a corpus and wrangling geoparsed data. We will also compare Perdido’s NER annotations (e.g. its output) to the results of other well-known python NER libraries (spaCy and Stanza).",
+    "Dans ce tutoriel, nous montrons comment utiliser une version personnalisée de la bibliothèque Python de géoparser Perdido développée dans le cadre du projet GEODE. Nous utiliserons des textes de Diderot et d'Alembert en Encyclopédie comme étude de cas pour interroger un corpus et démêler des données géoparsées. Nous comparerons également les annotations de NER Perdido , par exemple sa sortie, aux résultats d'autres bibliothèques de NER python bien connues (spaCy et Stanza)."
+  ],
+  [
+    "Workshop organized for the end of the SOUNDCITYVE project - Archaeology of the sound landscape: a sensitive restoring of the Sounds of the past in the City of Lyon.",
+    "Atelier organisé pour la fin du projet SOUNDCITYVE - Archéologie du paysage sonore : une restauration sensible des sons du passé dans la Ville de Lyon."
+  ],
+  [
+    "Workshop: Ethical Visualization in the Age of Big Data. Contemporary Cultural Implications of Pre-Twentieth-Century French Texts. A workshop to seek interdisciplinary expert perspectives on ethically and visually representing the historical place of misrepresented peoples and locales.",
+    "Atelier : Visualisation éthique à l'ère du Big Data. Contemporary Cultural Implications of Pre-Twentieth-Century French Texts. Un atelier pour rechercher des perspectives interdisciplinaires d'experts sur l'éthique et la représentation visuelle de la place historique des peuples et des localités mal représentés."
+  ],
+  [
+    "will be held in Lyon, France from the 28th-29th November 2019. This workshop will address all aspects of Geographic Information Retrieval - including but not limited to the provision of methods to retrieve and analyse geo-spatial textual content, identify the geographic scope and relevance rank documents or other resources from both unstructured and partially structured collections.",
+    "se tiendra à Lyon, France, du 28 au 29 novembre 2019. Cet atelier portera sur tous les aspects de la récupération de l'information géographique - y compris, sans s'y limiter, la fourniture de méthodes pour extraire et analyser le contenu textuel géospatial, déterminer la portée géographique et la pertinence des documents de classement ou d'autres ressources provenant à la fois de collections non structurées et partiellement structurées."
+  ],
+  [
+    "aims at studying the major changes in encyclopedic geographical discourse in France between 1751 (when the first volume of the Encyclopédie ou dictionnaire raisonné des sciences, des arts et des métiers, by Diderot and D’Alembert, was published) and today (Wikipedia-France, 2018). Using linguistic and GIS methods to investigate patterns in geographical content will help us understand why authors deployed language in such ways that use place as a scaffold for ideas and practices. The spatial history of French encyclopedias is a foundation for asking broader questions about the relationship between early modern geographical information and digital geographical resources.",
+    "vise à étudier les changements majeurs du discours géographique encyclopédique en France entre 1751 (lorsque le premier volume de l'Encyclopédie ou dictionnaire raisonné des sciences, des arts et des métiers, par Diderot et D. Alembert, a été publié) et aujourd'hui (Wikipedia-France, 2018). L'utilisation de méthodes linguistiques et de SIG pour étudier les modèles de contenu géographique nous aidera à comprendre pourquoi les auteurs ont déployé le langage de manière à utiliser le lieu comme échafaudage pour les idées et les pratiques. L'histoire spatiale des encyclopédies françaises est une base pour poser des questions plus larges sur la relation entre l'information géographique moderne et les ressources géographiques numériques."
+  ],
+  [
+    "Abstract: Points of interest (POI) are central in many applications such as tourism, itinerary search, crisis management. Cartographic providers usually represent these POI with a spatial entity. However, the description of these entities may significantly vary from one provider to another (e.g., missing properties, outdated information, conflicting values). Spatial entity matching (or record linkage) aims at detecting correspondences between entities referring to the same POI. Most existing approaches have a fixed function for combining similarity measures, thus limiting customization. Besides, evaluating the matching quality is a difficult task since a ground truth dataset cannot be built for all entities and providers. In this paper, we describe GeoAlign, an application that allows fine-grained tuning for spatial entity matching. A merging step is also provided using different strategies. Finally, we propose to estimate the quality of correspondences based on the differences between combination functions and to visualize this estimation in GeoAlign.",
+    "Résumé : Les points d'intérêt (POI) sont au cœur de nombreuses applications telles que le tourisme, la recherche d'itinéraires, la gestion des crises. Les fournisseurs de cartes représentent habituellement ces PVE avec une entité spatiale. Toutefois, la description de ces entités peut varier considérablement d'un fournisseur à l'autre (p. ex., propriétés manquantes, renseignements périmés, valeurs contradictoires). L'appariement d'entités spatiales (ou le couplage d'enregistrements) vise à détecter les correspondances entre entités faisant référence à la même PVE. La plupart des approches existantes ont une fonction fixe pour combiner les mesures de similitude, limitant ainsi la personnalisation. En outre, il est difficile d'évaluer la qualité de l'appariement, car un ensemble de données de vérité au sol ne peut être construit pour toutes les entités et tous les fournisseurs. Dans cet article, nous décrivons GeoAlign, une application qui permet un réglage fin pour l'appariement d'entités spatiales. Une étape de fusion est également fournie à l'aide de différentes stratégies. Enfin, nous proposons d'estimer la qualité des correspondances en fonction des différences entre les fonctions de combinaison et de visualiser cette estimation dans GeoAlign."
+  ],
+  [
+    "Following the success of previous editions in 2017 and 2018, this workshop concerns with the use of geographic information systems and other spatial technologies in humanities research, placing a strong emphasis on new methodologies that leverage the aforementioned technical developments (e.g., the above-mentioned standard tools from geographic information systems, as well as more advanced methods such as text-based geographical analysis or spatial simulation, can all benefit from innovative approaches leveraging machine learning, parallel and/or distributed computation, semantic technologies, etc.). The workshop aims to bring together researchers and practitioners from different sub-fields of computer science and the geographical information sciences, interested in the application of spatial methods and technology to the humanities, to discuss progress in the field. Participants will explore and demonstrate the contributions to knowledge that modern GIS technologies can enable within and beyond the digital humanities.",
+    "Suite au succès des éditions précédentes en 2017 et 2018, cet atelier porte sur l'utilisation de systèmes d'information géographique et d'autres technologies spatiales dans la recherche en sciences humaines, mettant fortement l'accent sur les nouvelles méthodologies qui tirent parti des développements techniques susmentionnés (par exemple, les outils standard susmentionnés des systèmes d'information géographique, ainsi que des méthodes plus avancées telles que l'analyse géographique par texte ou la simulation spatiale, peuvent toutes bénéficier d'approches novatrices qui tirent parti de l'apprentissage automatique, du calcul parallèle et/ou distribué, des technologies sémantiques, etc.). L'atelier vise à réunir des chercheurs et des praticiens de différents sous-domaines de l'informatique et des sciences de l'information géographique, intéressés par l'application de méthodes et de technologies spatiales aux humanités, pour discuter des progrès réalisés dans ce domaine. Les participants exploreront et démontreront les contributions à la connaissance que les technologies SIG modernes peuvent permettre à l'intérieur et à l'extérieur des humanités numériques."
+  ],
+  [
+    "Abstract: In this paper we use network analysis to identify qualitative “neighbors” for toponyms in an eighteenth-century French encyclopedia, but could apply to any entry-based text with annotated toponyms. This method draws on relations in a corpus of articles, which improves disambiguation at a later stage with an external resource. We suggest the network as an alternative to geospatial representation, a useful proxy when no historical gazetteer exists for the source material’s period. Our first experiments have shown that this approach goes beyond a simple text analysis and is able to find relations between toponyms that are not co-occurring in the same documents. Network relations are also usefully compared with disambiguated toponyms to evaluate geographical coverage, and the ways that geographical discourse is expressed, in historical texts.",
+    "Résumé: Dans cet article, nous utilisons l'analyse de réseau pour identifier les voisins qualitatifs pour les toponymes dans une encyclopédie française du XVIIIe siècle, mais pourrait s'appliquer à tout texte basé sur l'entrée avec toponymes annotés. Cette méthode s'appuie sur des rapports dans un ensemble d'articles, ce qui améliore la désambicuation à un stade ultérieur avec une ressource externe. Nous suggérons le réseau comme une alternative à la représentation géospatiale, un proxy utile quand il n'existe pas de gazette historique pour la période source. Nos premières expériences ont montré que cette approche va au-delà d'une simple analyse textuelle et est capable de trouver des relations entre toponymes qui ne cohabitent pas dans les mêmes documents. Les relations en réseau sont également utilement comparées aux toponymes désambigués pour évaluer la couverture géographique, et les façons dont le discours géographique est exprimé, dans les textes historiques."
+  ],
+  [
+    "Abstract: In this talk I briefly describe some of our previous and current works on geographic information retrieval. Then, I introduce some first results that show how our works can be linked to English narratives and particularly how it can be used for geoparsing and geocoding environmental narratives.",
+    "Résumé : Dans ce discours, je décris brièvement quelques-uns de nos travaux précédents et actuels sur la recherche d'information géographique. Ensuite, j'introduis quelques premiers résultats qui montrent comment nos œuvres peuvent être liées aux récits anglais et en particulier comment elles peuvent être utilisées pour le géoparsage et le géocodage des récits environnementaux."
+  ],
+  [
+    "Abstract: In this article, we address two gaps in NLP research: working with his- torical French and working with complex textual structures moving beyond running text or lists of place names. Our methodology is based on the evaluation of the results of two spatial named entity recognition tools in the context of early modern document analysis structured as dictionaries.",
+    "Résumé: Dans cet article, nous traitons deux lacunes dans la recherche NLP: travailler avec le français torique et travailler avec des structures textuelles complexes allant au-delà du texte courant ou des listes de noms de lieux. Notre méthodologie est basée sur l'évaluation des résultats de deux outils de reconnaissance d'entités nommées spatialement dans le contexte de l'analyse documentaire moderne, structurée en dictionnaires."
+  ],
+  [
+    "Abstract: Our project involves building a platform able to retrieve, map and analyze the occurrences of place names in fictional novels published between 1800 and 1914 and whose action occurs wholly or partly in Paris. We describe a proof of concept using queries made via the TXM textual analysis platform for the extraction of street names. Then, we propose a fully automatic process using the named entity recognition (NER) components of the PERDIDO platform. This paper describes some encouraging initial results obtained by combining NLP approaches (NER methods) with textometric tools for the automated geoparsing of street names.",
+    "Résumé : Notre projet consiste à construire une plate-forme capable de récupérer, de cartographier et d'analyser les occurrences de noms de lieux dans des romans fictifs publiés entre 1800 et 1914 et dont l'action se produit entièrement ou partiellement à Paris. Nous décrivons une preuve de concept en utilisant des requêtes faites via la plate-forme d'analyse textuelle TXM pour l'extraction des noms de rue. Ensuite, nous proposons un processus entièrement automatique en utilisant les composants de reconnaissance d'entité (NER) nommés de la plate-forme PERDIDO. Cet article décrit certains résultats initiaux encourageants obtenus en combinant les approches NLP (méthodes NRE) avec des outils textométriques pour la géoparsure automatisée des noms de rue."
+  ],
+  [
+    "Abstract: The textual geographical information is frequently or- ganized around spatial named entities. Such entities have intrinsic ambiguities and Named Entity Recognition and Classification methods should be improved in order to handle this problem. This article describes a knowledge-based method implementing a full process with the aim of annotating in a more precise way the spatial information in the textual documents. This gain in accuracy guarantees a better analysis of the spatial information and a better disambiguation of places. The backbone of our proposal is a construction grammar and a cascaded finite-state transducers. The evaluation shows that the introduced concept of hierarchical overlapping, is very helpful to detect a local context associated with Named Entities.",
+    "Résumé : L'information géographique textuelle est fréquemment ou organisée autour d'entités nommées spatialement. Ces entités ont des ambiguïtés intrinsèques et les méthodes de reconnaissance et de classification des entités désignées devraient être améliorées afin de résoudre ce problème. Cet article décrit une méthode basée sur la connaissance qui met en œuvre un processus complet dans le but d' annoter plus précisément l'information spatiale dans les documents textuels. Ce gain de précision garantit une meilleure analyse de l'information spatiale et une meilleure désambigation des lieux. L'épine dorsale de notre proposition est une grammaire de construction et un transducteur à état fini en cascade. L'évaluation montre que le concept introduit de chevauchement hiérarchique est très utile pour détecter un contexte local associé aux Entités nommées."
+  ],
+  [
+    "Abstract: One of the main challenge of this work is to connect text with geographicspaceand to provide a map-based representation of itineraries described intextual documents. The main objectives are:",
+    "Résumé: L'un des principaux défis de ce travail est de connecter le texte à l'espace géographique et de fournir une représentation cartographique des itinéraires décrits dans les documents textuels. Les principaux objectifs sont les suivants:"
+  ],
+  [
+    "Abstract: Geoparsing and geocoding are two essential middleware ser- vices to facilitate final user applications such as location- aware searching or different types of location-based services. The objective of this work is to propose a method for es- tablishing a processing chain to support the geoparsing and geocoding of text documents describing events strongly lin- ked with space and with a frequent use of fine-grain topo- nyms. The geoparsing part is a Natural Language Proces- sing approach which combines the use of part of speech and syntactico-semantic combined patterns (cascade of transdu- cers). However, the real novelty of this work lies in the geoco- ding method. The geocoding algorithm is unsupervised and takes profit of clustering techniques to provide a solution for disambiguating the toponyms found in gazetteers, and at the same time estimating the spatial footprint of those other fine-grain toponyms not found in gazetteers. The fea- sibility of the proposal has been tested with a corpus of hiking descriptions in French, Spanish and Italian.",
+    "Résumé : Le géoparsage et le géocodage sont deux services intermédiaires essentiels pour faciliter les applications finales de l'utilisateur, comme la recherche de localisation ou les différents types de services basés sur l'emplacement. L'objectif de ce travail est de proposer une méthode pour l'établissement d'une chaîne de traitement pour soutenir le géoparsage et le géocodage des documents texte décrivant fortement les événements lin- ked avec de l'espace et avec une utilisation fréquente de topo-nymes à grains fins. La partie géoparsing est une approche du langage naturel- chant qui combine l'utilisation d'une partie de la parole et syntactico-sémantique des motifs combinés (cascade de transdu- cers). Cependant, la véritable nouveauté de ce travail réside dans la méthode de géoco-ding. L'algorithme de géocodage n'est pas supervisé et prend profit des techniques de regroupement pour fournir une solution permettant de désambiguer les toponymes trouvés dans les gazetteurs, et en même temps estimer l'empreinte spatiale de ces autres toponymes à grains fins non trouvés dans les gazetteurs. La faisabilité de la proposition a été testée avec un corpus de descriptions de randonnées en français, espagnol et italien."
+  ],
+  [
+    "Abstract: This paper proposes an approach for the reconstruction of itineraries extracted from narrative texts. This approach is divided into two main tasks. The first extracts geographical information with natural language processing. Its outputs are annotations of so called expanded entities and expressions of displacement or perception from hiking descriptions. In order to reconstruct a plausible footprint of an itinerary described in the text, the second task uses the outputs of the first task to compute a minimum spanning tree.",
+    "Résumé: Cet article propose une approche pour la reconstruction des itinéraires extraits de textes narratifs. Cette approche est divisée en deux tâches principales. Le premier extrait l'information géographique avec le traitement du langage naturel. Ses produits sont des annotations d'entités dites élargies et des expressions de déplacement ou de perception à partir de descriptions de randonnées. Afin de reconstruire une empreinte plausible d'un itinéraire décrit dans le texte, la seconde tâche utilise les sorties de la première tâche pour calculer un arbre de calibrage minimum."
+  ],
+  [
+    "Abstract: The aim of this work is to find sub-types for Place Named Entities, from the analysis of relations between Place Names and a nominal group within a specific phrasal context. The proposed method combines the use of specific intra-sentential lexico-syntactic relations and external resources like gazetteers, thesauri, or ontologies. It relies on expanded spatial named entities recognition transcribed into a symbolic representation expressed in terms of semantic features. This symbolic representation will then be associated with a geo-coded representation, depending on the available resources. Our method is completely implemented and has been tested on a corpus of travelogues.",
+    "Résumé: L'objectif de ce travail est de trouver des sous-types pour les entités nommées en lieu, à partir de l'analyse des relations entre les noms de lieux et un groupe nominal dans un contexte phraséen spécifique. La méthode proposée combine l'utilisation de relations intrasententielles spécifiques lexico-syntactiques et de ressources externes comme les gazetteurs, les thésaurus ou les ontologies. Il s'appuie sur une reconnaissance spatiale élargie des entités nommées transcrite en une représentation symbolique exprimée en termes de caractéristiques sémantiques. Cette représentation symbolique sera alors associée à une représentation géocodée, selon les ressources disponibles. Notre méthode est complètement implémentée et a été testée sur un corpus de carnets de voyage."
+  ],
+  [
+    "It is a pluri-disciplinary group of researchers from different fieds such as computer science, geography, history, linguistics, archaeology, etc.",
+    "Il s'agit d'un groupe pluridisciplinaire de chercheurs issus de différentes disciplines, comme l'informatique, la géographie, l'histoire, la linguistique, l'archéologie, etc."
+  ],
+  [
+    "Development and release of linguistic and data resources (text corpora, historical gazetteers, etc.) with a perspective of reusability.",
+    "Développement et diffusion de ressources linguistiques et de données (corps de texte, nomenclatures historiques, etc.) avec une perspective de réutilisabilité."
+  ],
+  [
+    "Visualization, cartographic representations and spatial analysis based on textual sources from social sciences and humanities.",
+    "Visualisation, représentations cartographiques et analyse spatiale basées sur des sources textuelles issues des sciences humaines."
+  ],
+  [
+    "MapReader allows users to identify concepts of visual interest on maps, and then to define queries for predicting whether those concepts are present on hundreds or thousands of individual sheets. The power of this approach is its flexibility for any number of spatially-driven research questions.",
+    "MapReader permet aux utilisateurs d'identifier les concepts d'intérêt visuel sur les cartes, puis de définir des requêtes pour prédire si ces concepts sont présents sur des centaines ou des milliers de feuilles individuelles. Le pouvoir de cette approche est sa flexibilité pour un certain nombre de questions de recherche spatiales."
+  ],
+  [
+    "Cultural heritage organisations hold an increasing number of digitised maps among their collections; and yet, while textual material can be explored ‘at scale’ using a number of digital tools and methods, there are few comparable ways to do this with visual sources, including maps.",
+    "Les organisations du patrimoine culturel détiennent un nombre croissant de cartes numérisées parmi leurs collections; et pourtant, bien que le matériel textuel puisse être exploré «à l'échelle» à l'aide d'un certain nombre d'outils et de méthodes numériques, il existe peu de façons comparables de le faire avec des sources visuelles, y compris des cartes."
+  ],
+  [
+    "This workshop aims to bring together historians and others with an interest in using digitised historical map collections as primary sources for digitally-inflected research. By bringing together peers working in this space, we aim to learn about and discuss ways to encourage open research in the humanities through skill development and shared digital resources and infrastructure.",
+    "Cet atelier vise à réunir des historiens et d'autres intéressés à utiliser les collections de cartes historiques numérisées comme sources principales de recherche numérique. En réunissant des pairs qui travaillent dans cet espace, nous avons pour objectif d'apprendre et de discuter des moyens d'encourager la recherche ouverte dans les humanités par le développement des compétences et le partage des ressources et des infrastructures numériques."
+  ],
+  [
+    "Ludovic Moncla Feed",
+    "Flux de Ludovic Moncla"
+  ],
+  [
+    "Research",
+    "Recherche"
+  ],
+  [
+    "Talks & News",
+    "Interventions et actualités"
+  ],
+  [
+    "Students",
+    "Encadrement"
+  ],
+  [
+    "Teaching",
+    "Enseignement"
+  ],
+  [
+    "Associate Professor | INSA Lyon, LIRIS CNRS UMR 5205",
+    "Maître de conférences | INSA Lyon, LIRIS CNRS UMR 5205"
+  ],
+  [
+    "Follow",
+    "Suivre"
+  ],
+  [
+    "Website",
+    "Site web"
+  ],
+  [
+    "Email",
+    "Courriel"
+  ],
+  [
+    "Associate Professor in Computer Science",
+    "Maître de conférences en informatique"
+  ],
+  [
+    "Browse publications →",
+    "Voir les publications →"
+  ],
+  [
+    "Research projects",
+    "Projets de recherche"
+  ],
+  [
+    "I teach at the",
+    "J’enseigne au"
+  ],
+  [
+    "Industrial Engineering Department",
+    "département Génie industriel"
+  ],
+  [
+    "and conduct research in the",
+    "et je mène mes recherches dans l’équipe"
+  ],
+  [
+    "research group at",
+    "du"
+  ],
+  [
+    "LIRIS laboratory",
+    "laboratoire LIRIS"
+  ],
+  [
+    "I study how to extract knowledge from text and represent it in knowledge graphs using natural language processing (NLP) and large language models (LLMs). More broadly, I explore how to uncover relationships and patterns in complex, heterogeneous data. I also work at the intersection of geographic information science and the digital humanities.",
+    "J’étudie comment extraire des connaissances à partir de textes et les représenter sous forme de graphes grâce au traitement automatique des langues (TAL) et aux grands modèles de langage (LLM). Plus largement, je cherche à mettre en évidence des relations et des motifs dans des données complexes et hétérogènes. Je travaille aussi à la croisée des sciences de l’information géographique et des humanités numériques."
+  ],
+  [
+    "Latest news",
+    "Actualités"
+  ],
+  [
+    "Yassir Lairgi’s PhD defense",
+    "Soutenance de thèse de Yassir Lairgi"
+  ],
+  [
+    "Rémy Decoupes’ PhD defense",
+    "Soutenance de thèse de Rémy Decoupes"
+  ],
+  [
+    "View all talks & news →",
+    "Toutes les interventions et actualités →"
+  ],
+  [
+    "Research interests",
+    "Thèmes de recherche"
+  ],
+  [
+    "Natural Language Processing (NLP)",
+    "Traitement automatique des langues (TAL)"
+  ],
+  [
+    "Large Language Models (LLMs)",
+    "Grands modèles de langage (LLM)"
+  ],
+  [
+    "Information Extraction",
+    "Extraction d’information"
+  ],
+  [
+    "Named Entity Recognition and Linking",
+    "Reconnaissance et liaison d’entités nommées"
+  ],
+  [
+    "Knowledge Graph Construction",
+    "Construction de graphes de connaissances"
+  ],
+  [
+    "Information Retrieval (IR)",
+    "Recherche d’information (RI)"
+  ],
+  [
+    "Hybrid IR (machine learning and rule-based methods)",
+    "RI hybride (apprentissage automatique et méthodes à base de règles)"
+  ],
+  [
+    "Geographic Information Science (GIScience)",
+    "Sciences de l’information géographique"
+  ],
+  [
+    "Geographical Information Retrieval (GIR)",
+    "Recherche d’information géographique"
+  ],
+  [
+    "Geoparsing and Toponym Disambiguation",
+    "Géoparsing et désambiguïsation des toponymes"
+  ],
+  [
+    "Digital Humanities",
+    "Humanités numériques"
+  ],
+  [
+    "Research responsibilities",
+    "Responsabilités scientifiques"
+  ],
+  [
+    "Co-organizer",
+    "Coorganisateur"
+  ],
+  [
+    "of the International Workshop on Geographic Information Extraction from Texts (",
+    "de l’atelier international Geographic Information Extraction from Texts ("
+  ],
+  [
+    ") at ECIR.",
+    ") à ECIR."
+  ],
+  [
+    "Editorial board member",
+    "Membre du comité éditorial"
+  ],
+  [
+    "Scientific committee member",
+    "Membre du comité scientifique"
+  ],
+  [
+    "Work package leader",
+    "Responsable du volet"
+  ],
+  [
+    "Co-leader",
+    "Coanimateur"
+  ],
+  [
+    "working group of",
+    "du"
+  ],
+  [
+    ", with",
+    ", avec"
+  ],
+  [
+    "RAPIDO project",
+    "projet RAPIDO"
+  ],
+  [
+    "Expert evaluator",
+    "Expert évaluateur"
+  ],
+  [
+    "for the French National Research Agency (ANR), evaluation committee CE38.",
+    "pour l’Agence nationale de la recherche (ANR), comité CE38."
+  ],
+  [
+    "of the ACM SIGSPATIAL",
+    "de l’atelier ACM SIGSPATIAL"
+  ],
+  [
+    "View more",
+    "Voir plus"
+  ],
+  [
+    "Teaching responsibilities",
+    "Responsabilités pédagogiques"
+  ],
+  [
+    "Study abroad co-coordinator",
+    "Coordinateur adjoint de la mobilité internationale"
+  ],
+  [
+    "for the Industrial Engineering Department at INSA Lyon",
+    "du département Génie industriel de l’INSA Lyon"
+  ],
+  [
+    "Member of the Industrial Engineering Department Steering Committee",
+    "Membre du comité de direction du département Génie industriel"
+  ],
+  [
+    "of INSA Lyon",
+    "de l’INSA Lyon"
+  ],
+  [
+    "Educational representative",
+    "Référent pédagogique"
+  ],
+  [
+    "of the Industrial Engineering Department for INSA Lyon’s ATENA unit, contributing to the coordination and development of teaching practices and educational initiatives.",
+    "du département Génie industriel auprès d’ATENA à l’INSA Lyon pour la coordination et le développement des pratiques et initiatives pédagogiques."
+  ],
+  [
+    "Coordinator of the competency-based assessment initiative",
+    "Coordinateur de l’évaluation par compétences"
+  ],
+  [
+    "within the Industrial Engineering Department, contributing to the development and implementation of competency-based evaluation practices.",
+    "au département Génie industriel, chargé du développement et de la mise en œuvre de ces pratiques d’évaluation."
+  ],
+  [
+    "JupyterLab Server Administrator",
+    "Administrateur du serveur JupyterLab"
+  ],
+  [
+    "for Computer Science Teaching",
+    "pour l’enseignement de l’informatique"
+  ],
+  [
+    "Elected member",
+    "Membre élu"
+  ],
+  [
+    "of the Industrial Engineering Department Council at INSA Lyon.",
+    "du conseil du département Génie industriel de l’INSA Lyon."
+  ],
+  [
+    "Research affiliations",
+    "Affiliations scientifiques"
+  ],
+  [
+    "· Team member at",
+    "· Membre de l’équipe au"
+  ],
+  [
+    "· Research group member",
+    "· Membre du groupe de recherche"
+  ],
+  [
+    "· Team member at Sorbonne University",
+    "· Membre de l’équipe à Sorbonne Université"
+  ],
+  [
+    "Current and upcoming research projects",
+    "Projets de recherche en cours et à venir"
+  ],
+  [
+    "Select a project for details",
+    "Sélectionnez un projet pour afficher les détails"
+  ],
+  [
+    "Project leadership",
+    "Responsables"
+  ],
+  [
+    "Project website ↗",
+    "Site du projet ↗"
+  ],
+  [
+    "(teams: DM2L, BD and TWEAK),",
+    "(équipes DM2L, BD et TWEAK),"
+  ],
+  [
+    "View all research projects →",
+    "Tous les projets de recherche →"
+  ],
+  [
+    "INSA Lyon campus map",
+    "Plan du campus de l’INSA Lyon"
+  ],
+  [
+    "Sitemap",
+    "Plan du site"
+  ],
+  [
+    "Follow:",
+    "Suivre :"
+  ],
+  [
+    "Feed",
+    "Flux RSS"
+  ],
+  [
+    ", a fork of",
+    ", dérivé de"
+  ],
+  [
+    "Current and upcoming projects",
+    "Projets en cours et à venir"
+  ],
+  [
+    "Past projects",
+    "Projets terminés"
+  ],
+  [
+    "NLP",
+    "TAL"
+  ],
+  [
+    "and",
+    "et"
+  ],
+  [
+    "Data Mining",
+    "fouille de données"
+  ],
+  [
+    "geographic information",
+    "l’information géographique"
+  ],
+  [
+    "Géodisco combines",
+    "Géodisco associe"
+  ],
+  [
+    "GIS",
+    "SIG"
+  ],
+  [
+    "textometry",
+    "textométrie"
+  ],
+  [
+    "discourse analysis",
+    "analyse du discours"
+  ],
+  [
+    "ANR project",
+    "Projet ANR"
+  ],
+  [
+    "spatial recommendation procedures",
+    "méthodes de recommandation spatiale"
+  ],
+  [
+    "Course lists",
+    "Listes des cours"
+  ],
+  [
+    "Current courses",
+    "Enseignements actuels"
+  ],
+  [
+    "Past courses",
+    "Enseignements passés"
+  ],
+  [
+    "3rd year",
+    "3ᵉ année"
+  ],
+  [
+    "· TP (practicals)",
+    "· TP"
+  ],
+  [
+    "· CM (lectures) · TP (practicals)",
+    "· CM et TP"
+  ],
+  [
+    "4th year",
+    "4ᵉ année"
+  ],
+  [
+    "Data Science",
+    "Science des données"
+  ],
+  [
+    "5th year",
+    "5ᵉ année"
+  ],
+  [
+    "Computer Science Department",
+    "Département informatique"
+  ],
+  [
+    "Students & research staff",
+    "Étudiants et personnel de recherche"
+  ],
+  [
+    "Current and past supervision by role. Select a category to see the projects and available documents.",
+    "Encadrements en cours et passés. Sélectionnez une catégorie pour consulter les projets et les documents disponibles."
+  ],
+  [
+    "Supervision by role",
+    "Encadrements par catégorie"
+  ],
+  [
+    "PhD students",
+    "Doctorants"
+  ],
+  [
+    "Postdoctoral researchers",
+    "Postdoctorants"
+  ],
+  [
+    "Research engineers",
+    "Ingénieurs de recherche"
+  ],
+  [
+    "MSc students",
+    "Étudiants en master"
+  ],
+  [
+    ". INSA Lyon doctoral grant.",
+    ". Contrat doctoral de l’INSA Lyon."
+  ],
+  [
+    "Manuscript",
+    "Manuscrit"
+  ],
+  [
+    "Report",
+    "Rapport"
+  ],
+  [
+    "Slides",
+    "Diaporama"
+  ],
+  [
+    "CV sections",
+    "Rubriques du CV"
+  ],
+  [
+    "Employment",
+    "Parcours professionnel"
+  ],
+  [
+    "Students ↗",
+    "Encadrement ↗"
+  ],
+  [
+    "Professional activities",
+    "Activités professionnelles"
+  ],
+  [
+    "Associate Professor at",
+    "Maître de conférences à l’"
+  ],
+  [
+    "LIRIS lab",
+    "au laboratoire LIRIS"
+  ],
+  [
+    "Teaching and research assistant (CER) at",
+    "Enseignant-chercheur (CER) à"
+  ],
+  [
+    "French Naval Academy Research Institute",
+    "l’Institut de recherche de l’École navale"
+  ],
+  [
+    "Teaching and research assistant (ATER) in the",
+    "Attaché temporaire d’enseignement et de recherche (ATER) au"
+  ],
+  [
+    "Computer Science University department",
+    "département informatique"
+  ],
+  [
+    "Sessional lecturer in the",
+    "Enseignant vacataire au"
+  ],
+  [
+    "Software Engineer at",
+    "Ingénieur logiciel chez"
+  ],
+  [
+    "PhD examination committees",
+    "Jurys de thèse"
+  ],
+  [
+    "Member (Examiner) of the PhD defense of Rémy Decoupes",
+    "Examinateur de la thèse de Rémy Decoupes"
+  ],
+  [
+    "Member (Examiner) of the PhD defense of Alicia Blanchi",
+    "Examinateur de la thèse d’Alicia Blanchi"
+  ],
+  [
+    "Member (Examiner) of the PhD defense of Lucie Cadorel",
+    "Examinateur de la thèse de Lucie Cadorel"
+  ],
+  [
+    "Organizing committees",
+    "Comités d’organisation"
+  ],
+  [
+    "IJGIS Special Issue on",
+    "Numéro spécial de l’IJGIS sur"
+  ],
+  [
+    "at the",
+    "aux"
+  ],
+  [
+    "Program committees and peer review",
+    "Comités de programme et évaluation scientifique"
+  ],
+  [
+    "conference",
+    ""
+  ],
+  [
+    "Journal reviewing",
+    "Évaluation pour des revues internationales"
+  ],
+  [
+    "Other activities",
+    "Autres activités"
+  ],
+  [
+    "Study abroad co-coordinator for the Industrial Engineering Department at INSA Lyon (2027–present)",
+    "Coordinateur adjoint de la mobilité internationale du département Génie industriel de l’INSA Lyon (depuis 2027)"
+  ],
+  [
+    "Member of the Industrial Engineering Department Steering Committee of INSA Lyon (2025-)",
+    "Membre du comité de direction du département Génie industriel de l’INSA Lyon (depuis 2025)"
+  ],
+  [
+    "Educational representative of the Industrial Engineering Department for INSA Lyon’s ATENA unit, contributing to the coordination and development of teaching practices and educational initiatives. (2025-)",
+    "Référent pédagogique du département Génie industriel auprès d’ATENA à l’INSA Lyon pour la coordination et le développement des pratiques pédagogiques (depuis 2025)"
+  ],
+  [
+    "Coordinator of the competency-based assessment initiative within the Industrial Engineering Department, contributing to the development and implementation of competency-based evaluation practices. (2025-)",
+    "Coordinateur de la démarche d’évaluation par compétences au département Génie industriel (depuis 2025)"
+  ],
+  [
+    "JupyterLab Server Administrator for Computer Science Teaching (2024-)",
+    "Administrateur du serveur JupyterLab pour l’enseignement de l’informatique (depuis 2024)"
+  ],
+  [
+    "Member of the scientific committee of Consortium-HN ARIANE (Analyses, Recherches, Intelligence Artificielle et Nouvelles Editions numériques) -",
+    "Membre du comité scientifique du Consortium-HN ARIANE (Analyses, Recherches, Intelligence Artificielle et Nouvelles Éditions numériques) –"
+  ],
+  [
+    "Evaluator for the ANR evaluation committee CE38 - Interfaces : mathématiques, sciences du numérique – sciences humaines et sociales (2024)",
+    "Évaluateur pour le comité CE38 de l’ANR – Interfaces entre mathématiques, sciences du numérique et sciences humaines et sociales (2024)"
+  ],
+  [
+    "Member of the scientific committee of the RAPIDO project (Rendre Accessibles des Publications scientifiques Indexées et liées à des DOnnées certifiées) -",
+    "Membre du comité scientifique du projet RAPIDO (Rendre Accessibles des Publications scientifiques Indexées et liées à des DOnnées certifiées) –"
+  ],
+  [
+    "Member of the editorial board of the IJGIS journal (2022-)",
+    "Membre du comité éditorial de la revue IJGIS (depuis 2022)"
+  ],
+  [
+    "Scientific manager of the",
+    "Responsable scientifique du"
+  ],
+  [
+    "Modeling and Digital Humanities Work Package",
+    "volet Modélisation et humanités numériques"
+  ],
+  [
+    "of LabEx",
+    "du LabEx"
+  ],
+  [
+    "Elected member of the Industrial Engineering departement council of INSA Lyon (2021-2025)",
+    "Membre élu du conseil du département Génie industriel de l’INSA Lyon (2021–2025)"
+  ],
+  [
+    "Member of the steering committee of the “Journée Sciences Navales (JSN) 2018”",
+    "Membre du comité de pilotage de la Journée Sciences Navales 2018"
+  ],
+  [
+    "Travel grant (Early carreer support): 10th RDA Plenary Meeting à Montréal, September 2017",
+    "Bourse de mobilité pour jeunes chercheurs, 10ᵉ réunion plénière de la RDA à Montréal, septembre 2017"
+  ],
+  [
+    "WG Member of the keystone COST Action IC1302",
+    "Membre du groupe de travail de l’action COST Keystone IC1302"
+  ],
+  [
+    "Member of the scientific committee at Université de Pau et des Pays de l’Adour (2014-2016)",
+    "Membre du comité scientifique de l’Université de Pau et des Pays de l’Adour (2014–2016)"
+  ],
+  [
+    "Records from",
+    "Notices issues de"
+  ],
+  [
+    "Records by publication type",
+    "Publications par catégorie"
+  ],
+  [
+    "Search publications",
+    "Rechercher des publications"
+  ],
+  [
+    "Title, author, venue or year",
+    "Titre, auteur, revue ou année"
+  ],
+  [
+    "Publication type",
+    "Type de publication"
+  ],
+  [
+    "All types",
+    "Toutes les catégories"
+  ],
+  [
+    "Select a point to explore talks. Numbers show how many talks are grouped together.",
+    "Sélectionnez un point pour consulter les interventions. Les nombres indiquent le nombre d’interventions regroupées."
+  ],
+  [
+    "Show all locations",
+    "Afficher tous les lieux"
+  ],
+  [
+    "Interactive map of talk locations",
+    "Carte interactive des interventions"
+  ],
+  [
+    "Congratulations to",
+    "Félicitations à"
+  ],
+  [
+    "At",
+    "À"
+  ],
+  [
+    "Authors: Bin Yang,",
+    "Auteurs : Bin Yang,"
+  ],
+  [
+    "The",
+    "La"
+  ],
+  [
+    "EGC 2026 demo session",
+    "session de démonstrations d’EGC 2026"
+  ],
+  [
+    "Authors:",
+    "Auteurs :"
+  ],
+  [
+    "Jury member for Lucie Cadorel’s Ph.D. Defense at INRIA Sophia-Antipolis, France.",
+    "Membre du jury de thèse de Lucie Cadorel à Inria Sophia Antipolis, France."
+  ],
+  [
+    "Organized by",
+    "Organisation :"
+  ],
+  [
+    ", and",
+    ", et"
+  ],
+  [
+    "Jupyter notebook",
+    "Carnet Jupyter"
+  ],
+  [
+    "is also provided to demonstrate all the functionalities implemented in the library.",
+    "illustre également l’utilisation de la bibliothèque."
+  ],
+  [
+    "Tutorial:",
+    "Tutoriel :"
+  ],
+  [
+    "Youtube link:",
+    "Lien YouTube :"
+  ],
+  [
+    "Meeting of the ‘",
+    "Réunion du groupe «"
+  ],
+  [
+    "’ working group of the",
+    "» du"
+  ],
+  [
+    "Launch meeting of the ‘",
+    "Réunion de lancement du groupe «"
+  ],
+  [
+    "I lead the session about ‘Adapting and integrating existing open source projects’.",
+    "J’ai animé la session sur l’adaptation et l’intégration de projets libres existants."
+  ],
+  [
+    ", and Alice Brenon",
+    ", et Alice Brenon"
+  ],
+  [
+    "Abstract: The",
+    "Résumé : Le"
+  ],
+  [
+    "GeoDISCO project",
+    "projet GeoDISCO"
+  ],
+  [
+    "Organized by Carmen Brando, Francesca Frontini, and Mathieu Roche.",
+    "Organisation : Carmen Brando, Francesca Frontini et Mathieu Roche."
+  ],
+  [
+    ", and Matje van de Camp",
+    ", et Matje van de Camp"
+  ],
+  [
+    "data mining forGeographic Information Retrieval(GIR),",
+    "fouille de données pour la recherche d’information géographique,"
+  ],
+  [
+    "toponym resolution and disambiguation,",
+    "résolution et désambiguïsation des toponymes,"
+  ],
+  [
+    "extract and retrieve displacement fromtextual documents.",
+    "extraction des déplacements décrits dans des textes."
+  ],
+  [
+    "Authors: Van Tien Nguyen,",
+    "Auteurs : Van Tien Nguyen,"
+  ],
+  [
+    "Page Not Found",
+    "Page introuvable"
+  ],
+  [
+    "Sorry, but the page you were trying to view does not exist.",
+    "La page demandée n’existe pas."
+  ],
+  [
+    "A list of all the posts and pages found on the site. For you robots out there, there is an",
+    "Liste des pages et publications du site. Une"
+  ],
+  [
+    "XML version",
+    "version XML"
+  ],
+  [
+    "available for digesting as well.",
+    "est également disponible."
+  ],
+  [
+    "talks",
+    "interventions"
+  ],
+  [
+    "Published:",
+    "Publié le"
+  ],
+  [
+    "Date:",
+    "Date :"
+  ],
+  [
+    "Share on",
+    "Partager sur"
+  ],
+  [
+    "Share on X",
+    "Partager sur X"
+  ],
+  [
+    "X (formerly Twitter)",
+    "X (anciennement Twitter)"
+  ],
+  [
+    "Share on Facebook",
+    "Partager sur Facebook"
+  ],
+  [
+    "Share on LinkedIn",
+    "Partager sur LinkedIn"
+  ],
+  [
+    "Previous",
+    "Précédent"
+  ],
+  [
+    "Next",
+    "Suivant"
+  ],
+  [
+    "Program and details:",
+    "Programme et détails :"
+  ],
+  [
+    "HAL record",
+    "Notice HAL"
+  ],
+  [
+    "Conference programme",
+    "Programme de la conférence"
+  ],
+  [
+    "The main actions will focus on meetings, discussions, tutorials and workshops organisation dealing with",
+    "Les principales activités incluront des réunions, des discussions, des tutoriels et des ateliers autour des thèmes suivants"
+  ],
+  [
+    "Extraction of geographic information from texts : TAL, data mining, machine learning, semantic web, …",
+    "Extraction d’informations géographiques à partir de textes (TAL, fouille de données, apprentissage automatique, web sémantique…)"
+  ],
+  [
+    "Design of tools dedicated to textual data compatible with GIS (including historical GIS).",
+    "Conception d’outils pour les données textuelles compatibles avec les SIG, y compris les SIG historiques."
+  ],
+  [
+    "program",
+    "programme"
+  ],
+  [
+    "From Text to Graph: Mapping Geographic Knowledge in the Encyclopédie and Beyond",
+    "Du texte au graphe : cartographier les connaissances géographiques dans l’Encyclopédie et au-delà"
+  ],
+  [
+    "Automatic Construction of a Geo-Historical Knowledge Graph from Early Modern Encyclopedic Texts",
+    "Construction automatique d’un graphe de connaissances géo-historiques à partir de textes encyclopédiques anciens"
+  ],
+  [
+    "Evaluation of Transformer Models (from BERT to GPT) for Geographic Information Recognition",
+    "Évaluation des modèles Transformer (de BERT à GPT) pour la reconnaissance des informations géographiques"
+  ],
+  [
+    "Evaluating Named Entity Recognition Using Few-Shot Prompting with Large Language Models",
+    "Évaluation de la reconnaissance d’entités nommées par grands modèles de langage à partir de quelques exemples"
+  ],
+  [
+    "From BERT Fine-Tuning to LLM Prompting",
+    "De l’ajustement de BERT à la formulation de requêtes pour les LLM"
+  ],
+  [
+    "A digital exploration of geographic knowledge in Diderot and d’Alembert’s Encyclopédie",
+    "Exploration numérique des connaissances géographiques dans l’Encyclopédie de Diderot et d’Alembert"
+  ],
+  [
+    "Spring Data/Culture Workshop: Search inside maps with MapReader",
+    "Atelier Data/Culture de printemps : explorer les cartes avec MapReader"
+  ],
+  [
+    "GeoEDdA: A Gold Standard Dataset for Geo-semantic Annotation of Diderot & d’Alembert’s Encyclopédie",
+    "GeoEDdA : un jeu de données de référence pour l’annotation géosémantique de l’Encyclopédie de Diderot et d’Alembert"
+  ],
+  [
+    "PhD jury member",
+    "Membre d’un jury de thèse"
+  ],
+  [
+    "7th ACM SIGSPATIAL International Workshop on Geospatial Humanities",
+    "7ᵉ atelier international ACM SIGSPATIAL sur les humanités numériques spatialisées"
+  ],
+  [
+    "Perdido: Python library for geoparsing and geocoding French texts",
+    "Perdido : bibliothèque Python pour le géoparsing et le géocodage de textes en français"
+  ],
+  [
+    "6th ACM SIGSPATIAL International Workshop on Geospatial Humanities",
+    "6ᵉ atelier international ACM SIGSPATIAL sur les humanités numériques spatialisées"
+  ],
+  [
+    "Tutorial - Natural Language Processing (NLP) for historical texts",
+    "Tutoriel – Traitement automatique des langues pour les textes historiques"
+  ],
+  [
+    "Meeting of the ‘Digital Spatial Humanities’ working group",
+    "Réunion du groupe de travail Humanités numériques spatialisées"
+  ],
+  [
+    "Launch meeting of the ‘Digital Spatial Humanities’ working group",
+    "Réunion de lancement du groupe de travail Humanités numériques spatialisées"
+  ],
+  [
+    "Workshop GAST 2020",
+    "Atelier GAST 2020"
+  ],
+  [
+    "Adapting and integrating existing open source projects",
+    "Adapter et intégrer des projets libres existants"
+  ],
+  [
+    "13th Workshop on Geographic Information Retrieval (GIR)",
+    "13ᵉ atelier sur la recherche d’information géographique (GIR)"
+  ],
+  [
+    "GeoDISCO: Encyclopedic Geographical Discourse in France from the Enlightenment to Wikipedia",
+    "GeoDISCO : le discours géographique encyclopédique en France, des Lumières à Wikipédia"
+  ],
+  [
+    "Spatial Entity Matching with GeoAlign (demo paper)",
+    "Appariement d’entités spatiales avec GeoAlign (démonstration)"
+  ],
+  [
+    "3rd ACM SIGSPATIAL International Workshop on Geospatial Humanities",
+    "3ᵉ atelier international ACM SIGSPATIAL sur les humanités numériques spatialisées"
+  ],
+  [
+    "Toponym Disambiguation in Historical Documents Using Network Analysis of Qualitative Relationships",
+    "Désambiguïsation de toponymes dans les documents historiques par analyse des réseaux de relations qualitatives"
+  ],
+  [
+    "Towards the geoparsing and geocoding of enviromental narratives",
+    "Vers le géoparsing et le géocodage de récits environnementaux"
+  ],
+  [
+    "Automated geoparsing of paris street names in 19th century novels.",
+    "Géoparsing automatique des noms de rues de Paris dans les romans du XIXᵉ siècle"
+  ],
+  [
+    "Extended Named Entity Recognition Using Finite-State Transducers: An Application To Place Names.",
+    "Reconnaissance étendue d’entités nommées par transducteurs à états finis appliquée aux noms de lieux"
+  ],
+  [
+    "Pluridisciplinary aspects of NLP and GIS: an application to itinerary reconstruction",
+    "Approches interdisciplinaires du TAL et des SIG pour la reconstruction d’itinéraires"
+  ],
+  [
+    "Geocoding for texts with fine-grain toponyms",
+    "Géocodage de textes contenant des toponymes très précis"
+  ],
+  [
+    "Automatic itinerary reconstruction from texts",
+    "Reconstruction automatique d’itinéraires à partir de textes"
+  ],
+  [
+    "Topographic subtyping of place named entities: a linguistic approach",
+    "Sous-typage topographique des noms de lieux par une approche linguistique"
+  ],
+  [
+    "Materials for the SunoikisisDC Summer 2022 Course on",
+    "Supports du cours d’été SunoikisisDC 2022 sur le"
+  ],
+  [
+    "Natural Language Processing (NLP) for historical texts",
+    "traitement automatique des langues pour les textes historiques"
+  ],
+  [
+    "I gave a talk on “Extraction et visualisation d’information géographique à partir de textes”.",
+    "J’ai présenté « Extraction et visualisation d’information géographique à partir de textes »."
+  ],
+  [
+    "Full text",
+    "Texte intégral"
+  ],
+  [
+    "Language",
+    "Langue"
+  ],
+  [
+    "(JDSA): special issue on Environmental and Geospatial Data Analytics",
+    "(JDSA) : numéro spécial sur les données environnementales et géospatiales"
+  ],
+  [
+    "Yassir Lairgi's PhD defense",
+    "Soutenance de thèse de Yassir Lairgi"
+  ],
+  [
+    "Rémy Decoupes' PhD defense",
+    "Soutenance de thèse de Rémy Decoupes"
+  ],
+  [
+    "A digital exploration of geographic knowledge in Diderot and d'Alembert's Encyclopédie",
+    "Exploration numérique des connaissances géographiques dans l’Encyclopédie de Diderot et d’Alembert"
+  ],
+  [
+    "GeoEDdA: A Gold Standard Dataset for Geo-semantic Annotation of Diderot & d'Alembert's Encyclopédie",
+    "GeoEDdA : un jeu de données de référence pour l’annotation géosémantique de l’Encyclopédie de Diderot et d’Alembert"
+  ],
+  [
+    "Meeting of the 'Digital Spatial Humanities' working group",
+    "Réunion du groupe de travail Humanités numériques spatialisées"
+  ],
+  [
+    "Launch meeting of the 'Digital Spatial Humanities' working group",
+    "Réunion de lancement du groupe de travail Humanités numériques spatialisées"
+  ],
+  [
+    "This map is generated from a Jupyter Notebook file in",
+    "Cette carte est générée à partir d'un fichier Jupyter Notebook dans"
+  ],
+  [
+    "The contents above will be part of a list of publications, if the user clicks the link for the publication than the contents of section will be rendered as a full page, allowing you to provide more information about the paper for the reader. When publications are displayed as a single page, the contents of the above “citation” field will automatically be included below this section in a smaller font.",
+    "Le contenu ci-dessus fera partie d'une liste de publications, si l'utilisateur clique sur le lien de la publication que le contenu de la section sera rendu comme une page complète, vous permettant de fournir plus d'informations sur le papier pour le lecteur. Lorsque les publications sont affichées en une seule page, le contenu du champ ci-dessus \"citation\" sera automatiquement inclus sous cette section dans une police plus petite."
+  ],
+  [
+    "This is a page not in the menu. You can use markdown in this page.",
+    "Il s'agit d'une page qui n'est pas dans le menu. Vous pouvez utiliser balisage dans cette page."
+  ],
+  [
+    "Heading 1",
+    "Rubrique 1"
+  ],
+  [
+    "Heading 2",
+    "Rubrique 2"
+  ],
+  [
+    "Locations of key files/directories",
+    "Emplacements des fichiers/répertoires clés"
+  ],
+  [
+    "Collections of pages are .md or .html files in:",
+    "Les collections de pages sont des fichiers .md ou .html dans :"
+  ],
+  [
+    "Static files (like PDFs): /files/",
+    "Fichiers statiques (comme les PDF): /files/"
+  ],
+  [
+    "Tips and hints",
+    "Conseils et conseils"
+  ],
+  [
+    "Name a file “.md” to have it render in markdown, name it “.html” to render in HTML.",
+    "Nommez un fichier pour l'avoir rendu dans balisage, nommez-le dans le fichier HTML."
+  ],
+  [
+    "Go to the",
+    "Allez à la"
+  ],
+  [
+    "commit list",
+    "liste de validation"
+  ],
+  [
+    "Green check: successful build",
+    "Contrôle vert: construction réussie"
+  ],
+  [
+    "Orange circle: building",
+    "Cercle orange: bâtiment"
+  ],
+  [
+    "Red X: error",
+    "Rouge X : erreur"
+  ],
+  [
+    "No icon: not built",
+    "Pas d'icône : pas construit"
+  ],
+  [
+    "Academic Pages uses",
+    "Utilisation des pages académiques"
+  ],
+  [
+    "Some of emoji supported on GitHub should be supposed via the",
+    "Certains emoji soutenus sur GitHub devraient être supposés via le"
+  ],
+  [
+    "The best list of the supported emoji can be found in the",
+    "La meilleure liste de l'emoji pris en charge peut être trouvée dans le"
+  ],
+  [
+    "Emojis for Jekyll via Jemoji",
+    "Emojis pour Jekyll via Jemoji"
+  ],
+  [
+    "Liquid syntax guide",
+    "Guide syntaxique liquide"
+  ],
+  [
+    "MathJax Documentation",
+    "Documentation MathJax"
+  ],
+  [
+    "Support for MathJax Version 3.0 is included in the template:",
+    "La prise en charge de MathJax Version 3.0 est incluse dans le modèle:"
+  ],
+  [
+    "The default delimiters of",
+    "Les délimiteurs par défaut de"
+  ],
+  [
+    "are supported for displayed mathematics, while",
+    "sont pris en charge pour les mathématiques affichées, tandis que"
+  ],
+  [
+    "should be used for in-line mathematics (ex., \\(a^2 + b^2 = c^2\\))",
+    "Pour les mathématiques en ligne (ex. \\(a^2 + b^2 = c^2\\))"
+  ],
+  [
+    "that since Academic Pages uses Markdown which cases some interference with MathJax and LaTeX for escaping characters and new lines, although",
+    "que depuis Academic Pages utilise Markdown qui cas une certaine interférence avec MathJax et LaTeX pour échapper aux caractères et aux nouvelles lignes, bien que"
+  ],
+  [
+    "some workarounds exist",
+    "Il existe des solutions de rechange."
+  ],
+  [
+    "Markdown guide",
+    "Guide de marquage"
+  ],
+  [
+    "for Markdown rendering, which has some differences from other Markdown implementations such as GitHub’s. In addition to this guide, please see the",
+    "pour le rendu Markdown, qui a quelques différences par rapport à d'autres implémentations Markdown telles que GitHub. En plus de ce guide, voir le"
+  ],
+  [
+    "kramdown Syntax page",
+    "page de syntaxe de kramdown"
+  ],
+  [
+    "for full documentation.",
+    "pour la documentation complète."
+  ],
+  [
+    "Header three",
+    "En-tête trois"
+  ],
+  [
+    "Header four",
+    "En-tête quatre"
+  ],
+  [
+    "Header five",
+    "En-tête cinq"
+  ],
+  [
+    "Header six",
+    "En-tête six"
+  ],
+  [
+    "Single line blockquote:",
+    "Cote-bloc d'une ligne unique:"
+  ],
+  [
+    "Quotes are cool.",
+    "Les citations sont cool."
+  ],
+  [
+    "Table 1",
+    "Tableau 1"
+  ],
+  [
+    "Description of the item in the list",
+    "Description de l'élément de la liste"
+  ],
+  [
+    "Table 2",
+    "Tableau 2"
+  ],
+  [
+    "Definition Lists",
+    "Listes de définitions"
+  ],
+  [
+    "Definition List Title",
+    "Titre de la liste de définitions"
+  ],
+  [
+    "Definition list division.",
+    "Division de la liste des définitions."
+  ],
+  [
+    "A startup company or startup is a company or temporary organization designed to search for a repeatable and scalable business model.",
+    "Une entreprise ou une startup est une entreprise ou une organisation temporaire conçue pour rechercher un modèle d'entreprise répétable et évolutive."
+  ],
+  [
+    "Coined by Rob Dyrdek and his personal body guard Christopher “Big Black” Boykins, “Do Work” works as a self motivator, to motivating your friends.",
+    "Coined by Rob Dyrdek and his personal body guard Christopher Big Black, \"Do Work\" fonctionne comme un automotivateur, pour motiver vos amis."
+  ],
+  [
+    "Do It Live",
+    "Faites-le vivre"
+  ],
+  [
+    "I’ll let Bill O’Reilly",
+    "Je laisserai Bill O-Reilly"
+  ],
+  [
+    "We'll Do It Live",
+    "Nous le ferons en direct."
+  ],
+  [
+    "this one.",
+    "Celui-ci."
+  ],
+  [
+    "Unordered Lists (Nested)",
+    "Listes non ordonnées (nécessaires)"
+  ],
+  [
+    "List item one",
+    "Liste de l'élément un"
+  ],
+  [
+    "List item two",
+    "Énumérer le point deux"
+  ],
+  [
+    "List item three",
+    "Énumérer le point 3"
+  ],
+  [
+    "List item four",
+    "Liste de l'élément quatre"
+  ],
+  [
+    "Ordered List (Nested)",
+    "Liste ordonnée (nécessaire)"
+  ],
+  [
+    "Make any link standout more when applying the",
+    "Faire de n'importe quel lien plus marquant lors de l'application de la"
+  ],
+  [
+    "Basic notices or call-outs are supported using the following syntax:",
+    "Les avis de base ou les appels d'offres sont pris en charge en utilisant la syntaxe suivante :"
+  ],
+  [
+    "You can also add notices by appending",
+    "Vous pouvez également ajouter des avis en ajoutant"
+  ],
+  [
+    "to the line following paragraph. {: .notice}",
+    "à la ligne suivante. {: .notice}"
+  ],
+  [
+    "which wil render as:",
+    "qui rend comme suit:"
+  ],
+  [
+    "Watch out!",
+    "Fais gaffe !"
+  ],
+  [
+    "to the line following paragraph.",
+    "à la ligne suivante."
+  ],
+  [
+    "Footnotes can be useful for clarifying points in the text, or citing information.",
+    "Les notes de bas de page peuvent être utiles pour clarifier des points dans le texte ou pour citer des renseignements."
+  ],
+  [
+    "Markdown support numeric footnotes, as well as text as long as the values are unique.",
+    "Markdown prend en charge les notes de bas de page numériques, ainsi que le texte tant que les valeurs sont uniques."
+  ],
+  [
+    "This is the regular text.[^1] This is more regular text.[^note]",
+    "Il s'agit du texte régulier.[^1] Il s'agit d'un texte plus régulier.[^note]"
+  ],
+  [
+    "is the footnote itself.",
+    "est la note de bas de page elle-même."
+  ],
+  [
+    "is another footnote.",
+    "est une autre note de bas de page."
+  ],
+  [
+    "HTML Tags",
+    "Mots clés HTML"
+  ],
+  [
+    "Address Tag",
+    "Étiquette d'adresse"
+  ],
+  [
+    "Anchor Tag (aka. Link)",
+    "Étiquette d'ancrage (alias Lien)"
+  ],
+  [
+    "This is an example of a",
+    "C'est un exemple de"
+  ],
+  [
+    "Abbreviation Tag",
+    "Étiquette d'abréviation"
+  ],
+  [
+    "The abbreviation",
+    "Abréviation"
+  ],
+  [
+    "Cascading Style Sheets",
+    "Feuilles de style en cascade"
+  ],
+  [
+    "stands for “Cascading Style Sheets”.",
+    "représente les feuilles de style en cascade."
+  ],
+  [
+    "Cite Tag",
+    "Citer l'étiquette"
+  ],
+  [
+    "Code Tag",
+    "Étiquette de code"
+  ],
+  [
+    "You will learn later on in these tests that",
+    "Vous apprendrez plus tard dans ces tests que"
+  ],
+  [
+    "will be your best friend.",
+    "sera votre meilleur ami."
+  ],
+  [
+    "You can also write larger blocks of code with syntax highlighting supported for some languages, such as Python:",
+    "Vous pouvez également écrire de plus grands blocs de code avec une syntaxe en surbrillance supportée pour certaines langues, comme Python :"
+  ],
+  [
+    "or R:",
+    "ou R:"
+  ],
+  [
+    "Details Tag (collapsible sections)",
+    "Détails Étiquette (sections collapsibles)"
+  ],
+  [
+    "The HTML",
+    "Le HTML"
+  ],
+  [
+    "tag works well with Markdown and allows you to include collapsible sections, see",
+    "tag fonctionne bien avec Markdown et vous permet d'inclure des sections pliables, voir"
+  ],
+  [
+    "for more information on how to use the tag.",
+    "pour plus d'informations sur la façon d'utiliser l'étiquette."
+  ],
+  [
+    "Collapsed by default",
+    "Supprimé par défaut"
+  ],
+  [
+    "This section was collapsed by default!",
+    "Cette section s'est effondrée par défaut !"
+  ],
+  [
+    "The source code:",
+    "Le code source:"
+  ],
+  [
+    "Or, you can leave a section open by default by including the",
+    "Ou, vous pouvez laisser une section ouverte par défaut en incluant le"
+  ],
+  [
+    "attribute in the tag:",
+    "attribut dans l'étiquette :"
+  ],
+  [
+    "Open by default",
+    "Ouvrir par défaut"
+  ],
+  [
+    "This section is open by default thanks to open in the <details open> tag!",
+    "Cette section est ouverte par défaut grâce à l'ouverture de la balise <details open>!"
+  ],
+  [
+    "Emphasize Tag",
+    "Mettre en évidence l'étiquette"
+  ],
+  [
+    "The emphasize tag should",
+    "L'étiquette de mise en évidence devrait"
+  ],
+  [
+    "Insert Tag",
+    "Insérer une étiquette"
+  ],
+  [
+    "This tag should denote",
+    "Cette balise doit indiquer"
+  ],
+  [
+    "Keyboard Tag",
+    "Étiquette de clavier"
+  ],
+  [
+    "This scarcely known tag emulates",
+    "Ce tag à peine connu émule"
+  ],
+  [
+    "keyboard text",
+    "Texte du clavier"
+  ],
+  [
+    "Preformatted Tag",
+    "Étiquette préformatée"
+  ],
+  [
+    "This tag styles large blocks of code.",
+    "Cette balise style de grands blocs de code."
+  ],
+  [
+    "Quote Tag",
+    "Étiquette du devis"
+  ],
+  [
+    "Developers, developers, developers…",
+    "Développeurs, développeurs, développeurs..."
+  ],
+  [
+    "Strike Tag",
+    "Étiquette de frappe"
+  ],
+  [
+    "This tag will let you",
+    "Cette étiquette vous laissera"
+  ],
+  [
+    "strikeout text",
+    "texte biffé"
+  ],
+  [
+    "Strong Tag",
+    "Étiquette forte"
+  ],
+  [
+    "This tag shows",
+    "Cette balise montre"
+  ],
+  [
+    "bold text",
+    "Texte en caractères gras"
+  ],
+  [
+    "Subscript Tag",
+    "Étiquette des sous-titres"
+  ],
+  [
+    "Getting our science styling on with H",
+    "Mettre en valeur notre style scientifique avec H"
+  ],
+  [
+    "O, which should push the “2” down.",
+    "O, qui devrait pousser le . . . . . . . ."
+  ],
+  [
+    "Superscript Tag",
+    "Étiquette de supercritère"
+  ],
+  [
+    "Still sticking with science and Isaac Newton’s E = MC",
+    "Toujours en accord avec la science et Isaac Newton E = MC"
+  ],
+  [
+    "Variable Tag",
+    "Étiquette variable"
+  ],
+  [
+    "This allows you to denote",
+    "Cela vous permet d'indiquer"
+  ],
+  [
+    "The footnotes in the page will be returned following this line, return to the section on",
+    "Les notes de bas de page de la page seront retournées après cette ligne, retour à la section sur"
+  ],
+  [
+    "Markdown Footnotes",
+    "Note de bas de page"
+  ],
+  [
+    "Such as this footnote.",
+    "Comme la présente note."
+  ],
+  [
+    "When using text for footnotes markers, no spaces are permitted in the name.",
+    "Lors de l'utilisation du texte pour les notes de bas de page, aucun espace n'est autorisé dans le nom."
+  ],
+  [
+    "A variety of common markup showing how the theme styles them.",
+    "Une variété de balisage commun montrant comment le thème les styles."
+  ],
+  [
+    "Header one",
+    "En-tête 1"
+  ],
+  [
+    "Header two",
+    "En-tête deux"
+  ],
+  [
+    "to a paragraph.",
+    "à un paragraphe."
+  ],
+  [
+    "June 06, 2016",
+    "06 juin 2016"
+  ],
+  [
+    "On This Page",
+    "Sur cette page"
+  ],
+  [
+    "Privacy Policy",
+    "Politique de confidentialité"
+  ],
+  [
+    "Log Files",
+    "Fichiers journaux"
+  ],
+  [
+    "Cookies and Web Beacons",
+    "Cookies et balises web"
+  ],
+  [
+    "Google Analytics",
+    "Google Analytics"
+  ],
+  [
+    "The privacy of my visitors is extremely important. This Privacy Policy outlines the types of personal information that is received and collected and how it is used.",
+    "La confidentialité des visiteurs est essentielle. Cette politique décrit les données personnelles reçues et collectées sur ce site et leur utilisation."
+  ],
+  [
+    "First and foremost, I will never share your email address or any other personal information to anyone without your direct consent.",
+    "Je ne communiquerai jamais votre adresse électronique ou toute autre donnée personnelle à un tiers sans votre consentement explicite."
+  ],
+  [
+    "Like many other websites, this site uses log files to help learn about when, from where, and how often traffic flows to this site. The information in these log files include:",
+    "Comme de nombreux sites, ce site utilise des fichiers journaux pour connaître les heures, la provenance et la fréquence des visites. Ces fichiers contiennent les éléments suivants."
+  ],
+  [
+    "Internet Protocol addresses (IP)",
+    "Adresses IP"
+  ],
+  [
+    "Types of browser",
+    "Types de navigateurs"
+  ],
+  [
+    "Internet Service Provider (ISP)",
+    "Fournisseur d’accès à Internet"
+  ],
+  [
+    "Date and time stamp",
+    "Date et heure"
+  ],
+  [
+    "Referring and exit pages",
+    "Pages de provenance et de sortie"
+  ],
+  [
+    "Number of clicks",
+    "Nombre de clics"
+  ],
+  [
+    "All of this information is not linked to anything that is personally identifiable.",
+    "Ces informations ne sont associées à aucune donnée permettant de vous identifier personnellement."
+  ],
+  [
+    "When you visit this site “convenience” cookies are stored on your computer when you submit a comment to help you log in faster to",
+    "Lorsque vous laissez un commentaire, des cookies sont enregistrés sur votre ordinateur pour faciliter votre prochaine connexion à"
+  ],
+  [
+    "Disqus",
+    "Disqus"
+  ],
+  [
+    "the next time you leave a comment.",
+    "lors de votre prochain commentaire."
+  ],
+  [
+    "Third-party advertisers may also place and read cookies on your browser and/or use web beacons to collect information. This site has no access or control over these cookies. You should review the respective privacy policies on any and all third-party ad servers for more information regarding their practices and how to opt-out.",
+    "Des annonceurs tiers peuvent également déposer et lire des cookies dans votre navigateur ou utiliser des balises web pour collecter des informations. Ce site ne peut ni accéder à ces cookies ni les contrôler. Consultez les politiques de confidentialité des régies publicitaires concernées pour connaître leurs pratiques et les possibilités de refus."
+  ],
+  [
+    "If you wish to disable cookies, you may do so through your web browser options. Instructions for doing so can be found on the specific web browsers’ websites.",
+    "Vous pouvez désactiver les cookies dans les paramètres de votre navigateur. Vous trouverez les instructions sur le site du navigateur concerné."
+  ],
+  [
+    "Google Analytics is a web analytics tool I use to help understand how visitors engage with this website. It reports website trends using cookies and web beacons without identifying individual visitors. You can read",
+    "J’utilise Google Analytics pour comprendre comment les visiteurs interagissent avec ce site. Cet outil mesure les tendances de fréquentation à l’aide de cookies et de balises web sans identifier les visiteurs individuellement. Consultez la"
+  ],
+  [
+    "Google Analytics Privacy Policy",
+    "politique de confidentialité de Google Analytics"
+  ],
+  [
+    "at the SAGEO conference. La Rochelle (online).",
+    "à la conférence SAGEO. La Rochelle (en ligne)."
+  ],
+  [
+    "at the EGC conference. Bruxelles, Belgium.",
+    "à la conférence EGC. Bruxelles, Belgique."
+  ],
+  [
+    "at the EGC conference. Metz, France.",
+    "à la conférence EGC. Metz, France."
+  ],
+  [
+    ") at",
+    ") à"
+  ],
+  [
+    "at the EGC conference",
+    "à la conférence EGC"
+  ],
+  [
+    "at the Conference on",
+    "à la conférence sur"
+  ],
+  [
+    "at the GIScience 2018 conférence",
+    "à la conférence GIScience 2018"
+  ],
+  [
+    ": special issue on Semantic Historical Gazetteers",
+    ": numéro spécial sur les répertoires géographiques historiques sémantiques"
+  ],
+  [
+    "Archive Layout with Content",
+    "Exemple de mise en page des archives"
+  ],
+  [
+    "Posts by Category",
+    "Articles par catégorie"
+  ],
+  [
+    "Posts by Collection",
+    "Articles par collection"
+  ],
+  [
+    "Page not in menu",
+    "Page hors menu"
+  ],
+  [
+    "Page Archive",
+    "Archives des pages"
+  ],
+  [
+    "Posts by Tags",
+    "Articles par mot-clé"
+  ],
+  [
+    "Talk map",
+    "Carte des interventions"
+  ],
+  [
+    "Terms and Privacy Policy",
+    "Conditions d’utilisation et politique de confidentialité"
+  ],
+  [
+    "Blog posts",
+    "Articles de blog"
+  ],
+  [
+    "Posts",
+    "Articles"
+  ],
+  [
+    "Published in",
+    "Publié dans"
+  ],
+  [
+    "Download Paper",
+    "Télécharger l’article"
+  ],
+  [
+    "Download Slides",
+    "Télécharger les diapositives"
+  ],
+  [
+    "Workshop on Geographic Information Extraction from Texts",
+    "sur l’extraction d’information géographique à partir de textes"
+  ],
+  [
+    "1st International",
+    "1ᵉʳ atelier international"
+  ],
+  [
+    "2nd International",
+    "2ᵉ atelier international"
+  ],
+  [
+    "3rd International",
+    "3ᵉ atelier international"
+  ],
+  [
+    "4th International",
+    "4ᵉ atelier international"
+  ],
+  [
+    "5th International",
+    "5ᵉ atelier international"
+  ]
+]

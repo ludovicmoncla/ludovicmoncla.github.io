@@ -1,16 +1,37 @@
 ---
-layout: archive
-title: "Talks and presentations"
+layout: default
+title: "Talks & News"
 permalink: /talks/
-author_profile: true
 ---
-
-{% if site.talkmap_link == true %}
-<div align="center">
-  <iframe src="/talkmap/map.html" height="550" width="850" style="border:none;"></iframe>
+<main id="main">
+  <h1 class="page__title">{{ page.title }}</h1>
+  {% if site.talkmap_link %}
+    <link rel="stylesheet" href="{{ site.baseurl }}/talkmap/vendor/leaflet.css">
+    <link rel="stylesheet" href="{{ site.baseurl }}/talkmap/vendor/MarkerCluster.css">
+    <div class="talk-toolbar" hidden>
+      <span>Select a point to explore talks. Numbers show how many talks are grouped together.</span>
+      <button type="button" id="reset-map">Show all locations</button>
+    </div>
+    <div id="talk-map" hidden aria-label="Interactive map of talk locations" role="region"></div>
+    <template id="talk-data">
+      {% for post in site.talks reversed %}
+        {% assign coords = site.data.talk_locations[post.location] %}
+        {% if coords %}
+          <div data-coords="{{ coords | join: ',' }}" data-place="{{ post.location | escape }}">
+            <small>{{ post.date | date: "%d %b %Y" }} · {{ post.location | escape }}</small>
+            <a href="{{ site.baseurl }}{{ post.url }}">{{ post.title | escape }}</a>
+            <span>{{ post.type | escape }} · {{ post.venue | escape }}</span>
+          </div>
+        {% endif %}
+      {% endfor %}
+    </template>
+    <script defer src="{{ site.baseurl }}/talkmap/vendor/leaflet.js"></script>
+    <script defer src="{{ site.baseurl }}/talkmap/vendor/leaflet.markercluster.js"></script>
+    <script defer src="{{ site.baseurl }}/assets/js/talk-map.js"></script>
+  {% endif %}
+  <div class="archive talk-list">
+    {% for post in site.talks reversed %}
+      {% include archive-single-talk.html %}
+    {% endfor %}
   </div>
-{% endif %}
-
-{% for post in site.talks reversed %}
-  {% include archive-single-talk.html %}
-{% endfor %}
+</main>

@@ -1,0 +1,149 @@
+- title: "Algorithmique, programmation et modélisation en UML"
+  school: insa
+  start: 2023
+  level: "3rd year"
+  format: TP (practicals)
+  moodle: https://moodle.insa-lyon.fr/enrol/index.php?id=2989
+
+- title: "Résolution Informatique de Problèmes"
+  school: insa
+  start: 2019
+  level: "3rd year"
+  format: CM (lectures) · TP (practicals)
+  moodle: https://moodle.insa-lyon.fr/enrol/index.php?id=5817
+
+- title: "Conception de bases de données et architecture des systèmes d'informations"
+  school: insa
+  start: 2023
+  level: "3rd year"
+  format: TP (practicals)
+  moodle: https://moodle.insa-lyon.fr/enrol/index.php?id=2251
+
+- title: "Introduction à la Supply Chain (VBA programming)"
+  school: insa
+  start: 2023
+  level: "3rd year"
+  format: TP (practicals)
+  moodle: https://moodle.insa-lyon.fr/enrol/index.php?id=2309
+
+- title: "Introduction à la science des données"
+  school: insa
+  start: 2024
+  level: "4th year"
+  format: CM (lectures) · TP (practicals)
+  github: https://github.com/ludovicmoncla/insa-4gi-isd
+  moodle: https://moodle.insa-lyon.fr/enrol/index.php?id=10059
+
+- title: "Data Science"
+  school: insa
+  start: 2018
+  level: "5th year"
+  format: CM (lectures) · TP (practicals)
+  github: https://github.com/ludovicmoncla/insa-5gi-dsc-tutorials
+  moodle: https://moodle.insa-lyon.fr/enrol/index.php?id=4628
+
+- title: "Industrie du futur - Projet"
+  school: insa
+  start: 2018
+  level: "5th year"
+  format: TP (practicals)
+  moodle: https://moodle.insa-lyon.fr/enrol/index.php?id=4545
+
+- title: "Algorithmique et Programmation"
+  school: insa
+  start: 2018
+  end: 2022
+  level: "4th year"
+  format: TP (practicals)
+
+- title: "Modélisation et conception orientée objets"
+  school: insa
+  start: 2018
+  end: 2022
+  level: "5th year"
+  format: TP (practicals)
+
+- title: "Bases de données et XML"
+  school: insa
+  start: 2018
+  end: 2022
+  level: "3rd year"
+  format: TP (practicals)
+
+- title: "Gestion et traitement des données spatio-temporelles"
+  school: lyon2
+  start: 2020
+  end: 2025
+  level: "M2"
+  format: TP (practicals)
+  github: https://github.com/ludovicmoncla/master-geonum-tutorials
+
+- title: "Architecture et Systèmes d’Information"
+  school: navale
+  start: 2016
+  end: 2018
+  level: "3rd year"
+  format: CM (lectures) · TP (practicals)
+
+- title: "Algorithmique et programmation procédurale"
+  school: navale
+  start: 2016
+  end: 2018
+  level: "3rd year"
+  format: CM (lectures) · TP (practicals)
+
+- title: "Base de données"
+  school: navale
+  start: 2016
+  end: 2018
+  level: "3rd year"
+  format: TP (practicals)
+
+- title: "Programmation avancée"
+  school: navale
+  start: 2016
+  end: 2018
+  level: "4th year"
+  format: TP (practicals)
+
+- title: "Introduction aux réseaux"
+  school: pau
+  start: 2015
+  end: 2016
+  level: "L1 Mathématiques / Informatique"
+  format: TP (practicals)
+
+- title: "Conception et élaboration de contenus scientifiques"
+  school: pau
+  start: 2015
+  end: 2016
+  level: "L1 / L2 informatique"
+  format: CM (lectures) · TP (practicals)
+
+- title: "Programmation et algorithmique"
+  school: pau
+  start: 2015
+  end: 2016
+  level: "L1 MIASHS"
+  format: TP (practicals)
+
+- title: "Réseaux"
+  school: pau
+  start: 2015
+  end: 2016
+  level: "L3 Informatique"
+  format: TP (practicals)
+
+- title: "Structures et modèles des contenus du Web"
+  school: pau
+  start: 2015
+  end: 2016
+  level: "M1 Informatique"
+  format: TP (practicals)
+
+- title: "Concepts et méthodes informatiques pour la recherche d’information"
+  school: pau
+  start: 2015
+  end: 2016
+  level: "M2 Informatique"
+  format: CM (lectures) · TP (practicals)

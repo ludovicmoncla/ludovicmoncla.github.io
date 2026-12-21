@@ -1,0 +1,35 @@
+---
+layout: archive
+title: "Students"
+permalink: /students/
+author_profile: true
+---
+<div class="cv">
+  <h1 class="page__title">Students &amp; research staff</h1>
+  <p>Current and past supervision by role. Select a category to see the projects and available documents.</p>
+  <nav class="student-summary" aria-label="Supervision by role">
+    {% for category in site.data.students %}
+      <a href="#{{ category.id }}">
+        <strong>{{ category.entries | size }}</strong>
+        {{ category.title }}
+      </a>
+    {% endfor %}
+  </nav>
+
+  {% for category in site.data.students %}
+    <h2 id="{{ category.id }}">{{ category.title }}</h2>
+    {% assign periods = category.entries | group_by: "period" %}
+    <dl>
+      {% for period in periods %}
+        <dt>{{ period.name }}</dt>
+        <dd>
+          <ul>
+            {% for entry in period.items %}
+              <li>{{ entry.description | markdownify | remove: '<p>' | remove: '</p>' }}</li>
+            {% endfor %}
+          </ul>
+        </dd>
+      {% endfor %}
+    </dl>
+  {% endfor %}
+</div>

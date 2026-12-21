@@ -1,0 +1,185 @@
+- name: "VulgatIA"
+  status: "current"
+  start: 2027
+  end: 2028
+  url: "https://fil.cnrs.fr/les-projets-2027-2028/"
+  budget: "10 k€"
+  funder: "Fédération Informatique de Lyon"
+  description: "Agentic pipeline for the automated identification and annotation of biblical quotations in medieval Latin texts"
+  leaders: "L. Moncla ([LIRIS](https://liris.cnrs.fr/)) and M. Burghart ([CIHAM](https://ciham.ens-lyon.fr))"
+  partners: "[LIRIS](https://liris.cnrs.fr/), [CIHAM](https://ciham.ens-lyon.fr)"
+
+- name: "KELHD"
+  status: "current"
+  start: 2027
+  end: 2027
+  budget: "7k€"
+  funder: "LIRIS Action transversale"
+  description: "Knowledge graph construction and Entity Linking for Historical Dictionaries"
+  leaders: "L. Moncla ([LIRIS](https://liris.cnrs.fr/))"
+  partners: "[LIRIS](https://liris.cnrs.fr/) (teams: DM2L, BD and TWEAK), [Universidade Federal Rural de Pernambuco](https://www.ufrpe.br)"
+
+- name: "DynET"
+  status: "current"
+  start: 2026
+  end: 2027
+  budget: "7k€"
+  funder: "MSH-LSE"
+  description: "Dynamique Évolutive du Trévoux"
+  leaders: "D. Vigier ([ICAR](http://icar.cnrs.fr/))"
+  partners: "[ICAR](http://icar.cnrs.fr/), [LIRIS](https://liris.cnrs.fr/)"
+
+- name: "OLR-LLM"
+  status: "current"
+  start: 2026
+  end: 2027
+  url: "https://www.ixxi.fr/projets/projets-finances-en-2025#section-4"
+  budget: "5k€"
+  funder: "IXXI / MSH LSE"
+  description: "Segmentation de corpus lexicographiques numérisés à l’aide de LLMs : étude du Dictionnaire Universel François-Latin et de La Grande Encyclopédie"
+  leaders: "L. Moncla ([LIRIS](https://liris.cnrs.fr/))"
+  partners: "[LIRIS](https://liris.cnrs.fr/), [ICAR](http://icar.cnrs.fr/)"
+
+- name: "TE2IA"
+  status: "past"
+  start: 2026
+  end: 2026
+  budget: "4k€"
+  funder: "LabEx ASLAN"
+  description: "Encodage en XML-TEI de gros volumes de données textuelles assistée par l’IA"
+  leaders: "D. Vigier ([ICAR](http://icar.cnrs.fr/)) & L. Moncla ([LIRIS](https://liris.cnrs.fr/))"
+  partners: "[ICAR](http://icar.cnrs.fr/), [LIRIS](https://liris.cnrs.fr/)"
+
+- name: "ECoDA"
+  status: "past"
+  start: 2025
+  end: 2026
+  url: "https://fil.cnrs.fr/les-projets-2025-2026/"
+  budget: "10 k€"
+  funder: "Fédération Informatique de Lyon"
+  description: "This inter-laboratory project revolves around two research objectives: 1. Automatic identification of knowledge domains and analysis of their evolution. 2. Construction of a geo-historical knowledge graph (involving spatial and temporal dimensions). These objectives will be applied to a corpus of texts composed of several editions of the Dictionnaire Universel François-Latin de Trévoux (DUFLT) published between 1704 and 1771."
+  leaders: "L. Moncla ([LIRIS](https://liris.cnrs.fr/)) and J. Velcin ([ERIC](https://eric.msh-lse.fr))"
+  partners: "[LIRIS](https://liris.cnrs.fr/), [ERIC](https://eric.msh-lse.fr), [ICAR](http://icar.cnrs.fr/)"
+
+- name: "PrepaEmadit"
+  status: "past"
+  start: 2024
+  end: 2025
+  budget: "30 k€"
+  funder: "Univ. Lumière Lyon 2"
+  description: "PrepaEmadit aims to carry out preliminary research into the automatic processing of lexicographical data extracted from Trévoux's Dictionnaire Universel François-Latin. The funds allocated will be used to acquire the annotated version of the 3rd edition (1743), to digitise the 7th edition (1743) in collaboration with the BnF and to organise a two-day workshop in Lyon."
+  leaders: "D. Vigier ([ICAR](http://icar.cnrs.fr/))"
+  partners: "[ICAR](http://icar.cnrs.fr/), [LIRIS](https://liris.cnrs.fr/), [ERIC](https://eric.msh-lse.fr)"
+
+- name: "Co-PrepaEmadit"
+  status: "past"
+  start: 2024
+  end: 2025
+  budget: "9 k€"
+  funder: "LabEx ASLAN"
+  description: "Co-PrepaEmadit aims to carry out preliminary research studies on the automatic processing of lexicographical data extracted from Trévoux's Dictionnaire Universel François-Latin. This funding enables us to recruit three Master 2 students in computer science and digital humanities for 6-month internships."
+  leaders: "D. Vigier ([ICAR](http://icar.cnrs.fr/))"
+  partners: "[ICAR](http://icar.cnrs.fr/), [LIRIS](https://liris.cnrs.fr/), [ERIC](https://eric.msh-lse.fr)"
+
+- name: "KOGIA"
+  status: "past"
+  start: 2023
+  end: 2026
+  funder: "CIFRE"
+  description: "Large Language Models, Knowledge Graphs and Dynamic Graph Neural Networks for competitive intelligence"
+  leaders: "L. Moncla ([LIRIS](https://liris.cnrs.fr/)) and P. Cleau ([Auvalie Innovation](https://auvalie.com))"
+  partners: "[LIRIS](https://liris.cnrs.fr/), [Auvalie Innovation](https://auvalie.com)"
+
+- name: "ESTD"
+  status: "past"
+  start: 2023
+  end: 2024
+  url: "https://fil.cnrs.fr/les-projets-2023-2024/"
+  budget: "7 k€"
+  funder: "Fédération Informatique de Lyon"
+  description: "The project deals with the spatio-temporal study of discourse, in two independent (and multilingual: French/English) corpora. The objective is to develop and experiment methods to answer the following questions: How to characterize discourse in general? How to measure and interpret temporal evolutions in the characteristics of discourse? How to spatialize the results obtained?"
+  leaders: "L. Moncla ([LIRIS](https://liris.cnrs.fr/)) and A. Guille ([ERIC](https://eric.msh-lse.fr))"
+  partners: "[LIRIS](https://liris.cnrs.fr/), [ERIC](https://eric.msh-lse.fr)"
+
+- name: "CARTIE"
+  status: "past"
+  start: 2021
+  end: 2021
+  url: "https://www.insa-lyon.fr/fr/hextgeo"
+  budget: "3 k€"
+  funder: "LabEx ASLAN"
+  description: "This project will be part of an interdisciplinary collaboration (computer science, linguistics and geography) whose objective is the development of methods for text classification and representation of information. This exploratory project is upstream of the work that will be carried out in the GEODE (2020-2024) project funded by LabEx ASLAN, the main objective of which is a diachronic study of geographical discourse within French encyclopedias."
+  leaders: "L. Moncla ([LIRIS](https://liris.cnrs.fr/)) and D. Vigier ([ICAR](http://icar.cnrs.fr/))"
+  partners: "[LIRIS](https://liris.cnrs.fr/), [ICAR](http://icar.cnrs.fr/)"
+
+- name: "GEODE"
+  status: "past"
+  start: 2020
+  end: 2024
+  url: "https://geode-project.github.io"
+  budget: "200 k€"
+  funder: "LabEx ASLAN"
+  description: "GEODE studies the major changes in geographic discourses in French encyclopedias between 1751 (the publication date of the first volume of the Encyclopédie ou dictionnaire raisonné des sciences, des arts et des métiers) and today (Wikipedia-France, 2018). The corpus will include not only these two encyclopedias, but also La Grande Encyclopédie (1885-1902), the Encyclopædia Universalis (2018). Each of these works constitutes a major step in the editorial history of encyclopedic publications in France since the Enlightenment. Our approach is resolutely interdisciplinary, including experts from linguistics, geographic information retrieval, computational linguistics, geography, history and digital humanities."
+  leaders: "L. Moncla ([LIRIS](https://liris.cnrs.fr/)) and D. Vigier ([ICAR](http://icar.cnrs.fr/))"
+  partners: "[LIRIS](https://liris.cnrs.fr/), [ICAR](http://icar.cnrs.fr/), [EVS](http://umr5600.cnrs.fr/fr/accueil/), [LLF](http://www.llf.cnrs.fr/), [LIDILEM](https://lidilem.univ-grenoble-alpes.fr/)"
+
+- name: "HExtGEO"
+  status: "past"
+  start: 2019
+  end: 2020
+  url: "https://aslan.universite-lyon.fr/projet-cartie-208581.kjsp?RH=1525438355903"
+  budget: "54 k€"
+  funder: "IDEX Lyon Impulsion"
+  description: "This project aims to design a software platform integrating different methods of the field of artificial intelligence combining **NLP** and **Data Mining** for the processing and analysis of **geographic information**. This project will strengthen interdisciplinary collaborations and federate research in engineering (computer science, data science) and social sciences (geography, history) around digital and societal issues related to the territory and the exploitation of textual data."
+  leaders: "L. Moncla ([LIRIS](https://liris.cnrs.fr/))"
+  partners: "[LIRIS](https://liris.cnrs.fr/)"
+
+- name: "GéoDisco"
+  status: "past"
+  start: 2019
+  end: 2020
+  url: "https://www.msh-lse.fr/projet19/geodisco"
+  funder: "MSH Lyon St-Etienne"
+  description: "Géodisco combines **GIS**, **NLP**, **textometry** and **discourse analysis** around the same question: “What geographical representations of the world do French encyclopedias convey through their discourses, and what do these representations tell us about the time when these encyclopedias were written and published? This project is part of a network of national and international collaborations around encyclopedias and dictionaries."
+  leaders: "D. Vigier ([ICAR](http://icar.cnrs.fr/))"
+  partners: "[ICAR](http://icar.cnrs.fr/), [LIRIS](https://liris.cnrs.fr/), [EVS](http://umr5600.cnrs.fr/fr/accueil/)"
+
+- name: "CHOUCAS"
+  status: "past"
+  start: 2017
+  end: 2021
+  url: "http://choucas.ign.fr/"
+  funder: "ANR project"
+  description: "Integration of heterogeneous data and spatial reasoning for assistance in locating victims in mountains. The project CHOUCAS is interdisciplinary involving researchers in geographic information sciences, computer science and natural language processing. The aim of the project is to provide methods and tools for enriching, structuring, querying and visualising spatial data coming from heterogeneous sources and reasoning to help the rescue teams to speed up the phase of victims location and to better estimate a probable location area."
+  leaders: "A.-M. Olteanu-Raimond ([LaSTIG](http://recherche.ign.fr/))"
+  partners: "[LaSTIG](http://recherche.ign.fr/), [LMAP](https://lma-umr5142.univ-pau.fr/fr/index.html), [LIG](https://www.liglab.fr/), PGHM de Grenoble"
+
+- name: "HIL"
+  status: "past"
+  start: 2017
+  end: 2020
+  url: "https://imu.universite-lyon.fr/projet/hil-intelligence-artificielle-pour-faciliter-la-recherche-immobiliere-systeme-de-recommandation-avec-visualisation-spatiale-et-non-spatiale-pour-la-recherche-immobiliere-2017/"
+  funder: "LabEx IMU"
+  description: "The aim of the project is to improve the **spatial recommendation procedures** by proposing neighbourhoods to people seeking housing. It consists of two parts. The first concerns the **analysis and categorisation of neighbourhoods** through a multidisciplinary perspective. Based on existing data, this involves producing an original typology of neighbourhoods in the Lyon conurbation and formalising these results and selected indicators in a computer model. The second part concerns the recommendation itself, with the aim of developing a method for matching the types of neighbourhood and the profiles of purchasers using the Home in Love platform."
+  leaders: "L. Bonneval ([CMW](https://www.centre-max-weber.fr/)) and F. Favetta ([LIRIS](https://liris.cnrs.fr/))"
+  partners: "[CMW](https://www.centre-max-weber.fr/), [LIRIS](https://liris.cnrs.fr/), [Home in Love](https://homeinlove.fr/)"
+
+- name: "YACA"
+  status: "past"
+  start: 2015
+  end: 2017
+  url: "http://erig.univ-pau.fr/PERDIDO/"
+  funder: "Interreg Aquitaine-Aragon"
+  description: "Open Source implementation of the multilingual processing chain for recognition, disambiguation and geocoding of place names from hiking descriptions."
+  leaders: "M. Gaio ([LIUPPA](https://liuppa.univ-pau.fr/fr/index.html))"
+  partners: "[LIUPPA](https://liuppa.univ-pau.fr/fr/index.html), [IAAA](https://www.iaaa.es/)"
+
+- name: "PERDIDO"
+  status: "past"
+  start: 2012
+  end: 2015
+  url: "http://erig.univ-pau.fr/PERDIDO/"
+  funder: "CDAPP-IGN"
+  description: "Project for extracting and retrieving displacements from textual documents. The main objective is the automatic geocoding of itineraries described in natural language. The work is divided into two main tasks. The first task aims at identifying and extracting information describing the itinerary in texts such as spatial named entities and expressions of displacement or perception. The second task deals with the reconstruction of the itinerary."
+  leaders: "M. Gaio ([LIUPPA](https://liuppa.univ-pau.fr/fr/index.html))"
+  partners: "[LIUPPA](https://liuppa.univ-pau.fr/fr/index.html), [IAAA](https://www.iaaa.es/), [COGIT IGN](http://recherche.ign.fr/labos/cogit/accueilCOGIT.php)"
