@@ -1,0 +1,12 @@
+<article data-kind="{{ item.docType_s | escape }}">
+  <h3 translate="no"><a href="{{ item.uri_s | escape }}">{{ item.title_s.first | escape }}</a></h3>
+  <p translate="no">{% if include.show_year %}{{ item.producedDateY_i }} · {% endif %}{{ item.authFullName_s | join: ", " | escape }}</p>
+  <em translate="no">{{ item.journalTitle_s | default: item.conferenceTitle_s | default: item.bookTitle_s | escape }}</em>
+  <div>
+    <a href="{{ item.uri_s | escape }}">HAL</a>
+    {% assign hal_id = item.uri_s | split: "/" | last | split: "v" | first %}
+    {% assign doi = item.doiId_s | default: site.data.hal_dois[hal_id] %}
+    {% if doi %}<a href="https://doi.org/{{ doi | escape }}">DOI{% if doi contains "10.48550/" %} · arXiv{% endif %}</a>{% endif %}
+    {% if item.fileMain_s %}<a class="full-text" href="{{ item.fileMain_s | escape }}">Full text</a>{% endif %}
+  </div>
+</article>

@@ -72,10 +72,12 @@
     filter();
   }
 
-  setup();
-  document.getElementById('filters').hidden = false;
-  query.addEventListener('input', filter);
-  kind.addEventListener('change', filter);
+  if (papers) {
+    setup();
+    document.getElementById('filters').hidden = false;
+    query.addEventListener('input', filter);
+    kind.addEventListener('change', filter);
+  }
 
   function add(parent, tag, text, url) {
     const element = document.createElement(tag);
@@ -83,6 +85,35 @@
     if (url && /^https?:\/\//i.test(url)) element.href = url;
     parent.append(element);
     return element;
+  }
+
+  function renderReference(parent, record, prefix = '') {
+    const article = add(parent, 'article', '');
+    article.dataset.kind = record.docType_s;
+    add(add(article, 'h3', ''), 'a', record.title_s[0], record.uri_s);
+    add(article, 'p', prefix + record.authFullName_s.join(', '));
+    add(article, 'em', record.journalTitle_s || record.conferenceTitle_s || record.bookTitle_s || '');
+    const links = add(article, 'div', '');
+    add(links, 'a', 'HAL', record.uri_s);
+    const halId = record.uri_s.split('/').pop().replace(/v\d+$/, '');
+    const doi = record.doiId_s || supplementalDois[halId];
+    if (doi) add(links, 'a', doi.startsWith('10.48550/') ? 'DOI · arXiv' : 'DOI', 'https://doi.org/' + doi);
+    if (record.fileMain_s) add(links, 'a', french ? 'Texte intégral' : 'Full text', record.fileMain_s).className = 'full-text';
+  }
+
+  function updateStudents(docs) {
+    for (const panel of document.querySelectorAll('.student-papers')) {
+      const names = [panel.dataset.author, panel.dataset.name].map(normalize);
+      const shared = docs.filter(doc => doc.authFullName_s.some(name => names.includes(normalize(name))));
+      const list = document.createDocumentFragment();
+      for (const record of shared) {
+        renderReference(list, record, record.producedDateY_i + ' · ');
+      }
+      panel.querySelector('.references').replaceChildren(list);
+      panel.querySelector('summary b').textContent = '(' + shared.length + ')';
+      panel.querySelector('details').hidden = !shared.length;
+      panel.querySelector('.no-papers').hidden = !!shared.length;
+    }
   }
 
   async function refresh() {
@@ -93,6 +124,7 @@
     const result = await fetch('https://api.archives-ouvertes.fr/search/?' + params);
     const {docs, numFound} = (await result.json()).response;
     if (!docs.length || docs.length !== numFound) return;
+    if (!papers) return updateStudents(docs);
     const list = document.createDocumentFragment();
     let section, year;
     for (const record of docs) {
@@ -104,17 +136,7 @@
         heading.append(' ');
         add(heading, 'small', '');
       }
-      const article = add(section, 'article', '');
-      article.dataset.kind = record.docType_s;
-      add(add(article, 'h3', ''), 'a', record.title_s[0], record.uri_s);
-      add(article, 'p', record.authFullName_s.join(', '));
-      add(article, 'em', record.journalTitle_s || record.conferenceTitle_s || record.bookTitle_s || '');
-      const links = add(article, 'div', '');
-      add(links, 'a', 'HAL', record.uri_s);
-      const halId = record.uri_s.split('/').pop().replace(/v\d+$/, '');
-      const doi = record.doiId_s || supplementalDois[halId];
-      if (doi) add(links, 'a', doi.startsWith('10.48550/') ? 'DOI · arXiv' : 'DOI', 'https://doi.org/' + doi);
-      if (record.fileMain_s) add(links, 'a', french ? 'Texte intégral' : 'Full text', record.fileMain_s).className = 'full-text';
+      renderReference(section, record);
     }
     papers.replaceChildren(list);
     setup();

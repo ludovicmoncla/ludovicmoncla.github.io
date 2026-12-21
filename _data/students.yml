@@ -2,94 +2,124 @@
   id: phd-students
   entries:
     - period: "Oct. 2024 – present"
+      name: Antoine Taroni
+      profile: https://cv.hal.science/antoine-taroni
       description: >-
-        **[Antoine Taroni](https://cv.hal.science/antoine-taroni)**, Interpretability of large language models: towards a hybrid neuro-symbolic approach for geographical discourse analysis. Co-supervised with [Frédérique Laforest](https://perso.liris.cnrs.fr/flaforest/). INSA Lyon doctoral grant.
+        Interpretability of large language models: towards a hybrid neuro-symbolic approach for geographical discourse analysis. Co-supervised with [Frédérique Laforest](https://perso.liris.cnrs.fr/flaforest/). INSA Lyon doctoral grant.
     - period: "Apr. 2024 – present"
+      name: Baptiste Brunet de la Charie
+      profile: https://liris.cnrs.fr/page-membre/baptiste-brunet-charie
       description: >-
-        **[Baptiste Brunet de la Charie](https://liris.cnrs.fr/page-membre/baptiste-brunet-charie)**, Design of a semantic search engine to improve medical risk management: an approach based on the exploitation of internal data and scientific literature. Co-supervised with [Elod Egyed-Zsigmond](https://perso.liris.cnrs.fr/eegyedzs/dw/doku.php). CIFRE.
+        Design of a semantic search engine to improve medical risk management: an approach based on the exploitation of internal data and scientific literature. Co-supervised with [Elod Egyed-Zsigmond](https://perso.liris.cnrs.fr/eegyedzs/dw/doku.php). CIFRE.
     - period: "Dec. 2023 – Dec. 2026"
+      name: Yassir Lairgi
+      profile: https://lairgiyassir.github.io
       description: >-
-        **[Yassir Lairgi](https://lairgiyassir.github.io)**, Detection of Weak Signals in Graph-oriented Data: An Approach using LLM and DGNN. Co-supervised with [Khalid Bendabdeslem](http://kbenabde.free.fr/) and [Remy Cazabet](https://cazabetremy.fr). CIFRE.
+        Detection of Weak Signals in Graph-oriented Data: An Approach using LLM and DGNN. Co-supervised with [Khalid Bendabdeslem](http://kbenabde.free.fr/) and [Remy Cazabet](https://cazabetremy.fr). CIFRE.
         <br> [Manuscript](https://theses.fr/s414244)
     - period: "Feb. 2021 – Jun. 2025"
+      name: Alice Brenon
+      profile: https://perso.liris.cnrs.fr/abrenon/
       description: >-
-        **[Alice Brenon](https://perso.liris.cnrs.fr/abrenon/)**, Methods and Tools for the Diachronic Study of Geographic Discourse in French Encylopedia. GEODE project. Co-supervised with [Frédérique Laforest](https://perso.liris.cnrs.fr/flaforest/) and [Denis Vigier](http://www.icar.cnrs.fr/membre/dvigier/). LabEx ASLAN.
+        Methods and Tools for the Diachronic Study of Geographic Discourse in French Encylopedia. GEODE project. Co-supervised with [Frédérique Laforest](https://perso.liris.cnrs.fr/flaforest/) and [Denis Vigier](http://www.icar.cnrs.fr/membre/dvigier/). LabEx ASLAN.
         <br> [Manuscript](https://theses.fr/2025ISAL0044)
 - title: Postdoctoral researchers
   id: postdoctoral-students
   entries:
     - period: "2020"
+      name: Jacques Fize
+      profile: https://jacquesfize.com
       description: >-
-        **[Jacques Fize](https://jacquesfize.com)**, Design of hybrid NLP and Data Mining methods for extracting geographical information. HextGEO project. IMPULSION IDEX LYON.
+        Design of hybrid NLP and Data Mining methods for extracting geographical information. HextGEO project. IMPULSION IDEX LYON.
 - title: Research engineers
   id: research-engineers
   entries:
     - period: "Sep. 2023 – Aug. 2024"
+      name: Antoine Taroni
       description: >-
-        **Antoine Taroni**, Toponym Disambiguation, Entity Linking and Geographic Knowledge Graphs. GEODE project. LabEx ASLAN.
+        Toponym Disambiguation, Entity Linking and Geographic Knowledge Graphs. GEODE project. LabEx ASLAN.
 - title: MSc students
   id: msc-students
   entries:
     - period: "2026"
+      name: Johannes Ott-thiel
       description: >-
-        **Johannes Ott-thiel**, Frugal and Sovereign Knowledge Graph Construction from Heterogeneous Data Using Local LLMs and Agentic Systems. Industrial Engineering INSA Lyon. Co-supervised with Mehdi Kaytoue (LIRIS).
+        Frugal and Sovereign Knowledge Graph Construction from Heterogeneous Data Using Local LLMs and Agentic Systems. Industrial Engineering INSA Lyon. Co-supervised with Mehdi Kaytoue (LIRIS).
     - period: "2026"
+      name: Antoine Salazar
       description: >-
-        **Antoine Salazar**, Interprétation et raisonnement explicable sur les graphes de connaissance pour l’identification de signaux faibles. Master Mathématiques Appliquées Statistiques, Lyon 1. Co-encadrement avec Khalid Benabdeslem (LIRIS) et Rémy Cazabet (LIRIS).
+        Interprétation et raisonnement explicable sur les graphes de connaissance pour l’identification de signaux faibles. Master Mathématiques Appliquées Statistiques, Lyon 1. Co-encadrement avec Khalid Benabdeslem (LIRIS) et Rémy Cazabet (LIRIS).
         <br> [Report](/files/2026_rapport-stage_SALAZAR_Antoine.pdf)
     - period: "2026"
+      name: Nicolas Neila
       description: >-
-        **Nicolas Neila**, Identification automatique de domaines de connaissances et analyse de leur évolution. Licence Sciences du langage, Lyon 2. Co-encadrement avec Sabine Loudcher (ERIC). Financement FIL.
+        Identification automatique de domaines de connaissances et analyse de leur évolution. Licence Sciences du langage, Lyon 2. Co-encadrement avec Sabine Loudcher (ERIC). Financement FIL.
     - period: "2026"
+      name: Aya Rahouti
       description: >-
-        **Aya Rahouti**, IA & Deep Learning : OCR et LLMs pour la segmentation de dictionnaires anciens. Ecole Centrale Lyon. Co-encadrement avec Véronique Eglin (LIRIS). Financement MSH-LSE / IXXI.
+        IA & Deep Learning : OCR et LLMs pour la segmentation de dictionnaires anciens. Ecole Centrale Lyon. Co-encadrement avec Véronique Eglin (LIRIS). Financement MSH-LSE / IXXI.
         <br> [Report](/files/2026_rapport-stage_RAHOUTI_Aya.pdf) [Slides](/files/2026_slides-soutenance-stage_RAHOUTI_Aya.pdf)
     - period: "2026"
+      name: Maritza Beatriz García Rodríguez
+      hal_name: Maritza Garcia-Rodriguez
       description: >-
-        **Maritza Beatriz García Rodríguez**, Encodage en XML-TEI de gros volumes de données textuelles assistée par l’IA . Master Humanités Numériques, Université Lyon 2. Co-encadrement avec Denis Vigier (ICAR). Financement LabEx ASLAN.
+        Encodage en XML-TEI de gros volumes de données textuelles assistée par l’IA . Master Humanités Numériques, Université Lyon 2. Co-encadrement avec Denis Vigier (ICAR). Financement LabEx ASLAN.
         <br> [Report](/files/2026_rapport-stage_GARCIA_Maritza.pdf)
     - period: "2026"
+      name: Enzo Varas
       description: >-
-        **Enzo Varas**, Trends of Energy Transition in Social Media. Industrial Engineering INSA Lyon. Co-supervised with Carlos Olivos (Universidad Católica del Norte, Chile).
+        Trends of Energy Transition in Social Media. Industrial Engineering INSA Lyon. Co-supervised with Carlos Olivos (Universidad Católica del Norte, Chile).
     - period: "2025"
+      name: Bin Yang
       description: >-
-        **Bin Yang**, Construction automatique d’un graphe de connaissances géo-historiques à partir d’entrées encyclopédiques. Master Sciences du langage, Université Grenoble Alpes. Co-encadrement avec Fabien Duchateau (LIRIS) et Frédérique Laforest (LIRIS). Financement FIL.
+        Construction automatique d’un graphe de connaissances géo-historiques à partir d’entrées encyclopédiques. Master Sciences du langage, Université Grenoble Alpes. Co-encadrement avec Fabien Duchateau (LIRIS) et Frédérique Laforest (LIRIS). Financement FIL.
         <br> [Report](/files/2025_rapport-stage_YANG_Bin.pdf) [Slides](/files/2025_slides-soutenance-stage_YANG_Bin.pdf)
     - period: "2024"
+      name: Hedi Zeghidi
+      hal_name: Hédi Zeghidi
       description: >-
-        **Hedi Zeghidi**, IA hybride (neuro-symbolique) pour la recherche d’information géographique. Master International Machine Learning, Université Jean Monnet. LabEx ASLAN.
+        IA hybride (neuro-symbolique) pour la recherche d’information géographique. Master International Machine Learning, Université Jean Monnet. LabEx ASLAN.
         <br> [Report](/files/2024_rapport-stage_ZEGHIDI_Hedi.pdf) [Slides](/files/2024_slides-soutenance-stage_ZEGHIDI_Hedi.pdf)
     - period: "2024"
+      name: Marc-Antoine Péguet
       description: >-
-        **Marc-Antoine Péguet**, Classification automatique des domaines de connaissance d'entrées lexicographiques. Master LLCER Parcours TAL, Université de Franche-Comté. Co-encadrement avec Julien Velcin (ERIC). Financement LabEx ASLAN.
+        Classification automatique des domaines de connaissance d'entrées lexicographiques. Master LLCER Parcours TAL, Université de Franche-Comté. Co-encadrement avec Julien Velcin (ERIC). Financement LabEx ASLAN.
     - period: "2024"
+      name: Edina Adjaro Patoussi
       description: >-
-        **Edina Adjaro Patoussi**, Expérimentation et évaluation d’outils d’OLR/OCR. M1 Informatique, Univ. Lyon 2. Co-encadrement avec Julien Velcin (ERIC). Financement Univ. Lyon 2.
+        Expérimentation et évaluation d’outils d’OLR/OCR. M1 Informatique, Univ. Lyon 2. Co-encadrement avec Julien Velcin (ERIC). Financement Univ. Lyon 2.
         <br> [Report](/files/2024_rapport-stage_ADJARO_PATOUSSI_Edina.pdf) [Slides](/files/2024_slides-soutenance-stage_ADJARO_PATOUSSI_Edina.pdf)
     - period: "2023"
+      name: Anas Ouardini
       description: >-
-        **Anas Ouardini**, Graph Neural Network for Named Entity Recognition and Nested Named Entity Classification. Master DISS, Université Claude Bernard Lyon 1. Financement FIL (Fédération Informatique de Lyon).
+        Graph Neural Network for Named Entity Recognition and Nested Named Entity Classification. Master DISS, Université Claude Bernard Lyon 1. Financement FIL (Fédération Informatique de Lyon).
         <br> [Report](/files/2023_rapport-stage_OUARDINI_Anas.pdf) [Slides](/files/2023_slides-soutenance-stage_OUARDINI_Anas.pdf)
     - period: "2023"
+      name: Matheus Saraiva
       description: >-
-        **Matheus Saraiva**, Analyse géographique et recherche d’information textuelle pour la cartographie de l’Encyclopédie de Diderot et d’Alembert. M1 Géographie Numérique, Université de Saint-Etienne. Financement LabEx ASLAN.
+        Analyse géographique et recherche d’information textuelle pour la cartographie de l’Encyclopédie de Diderot et d’Alembert. M1 Géographie Numérique, Université de Saint-Etienne. Financement LabEx ASLAN.
         <br> [Report](/files/2023_rapport-stage_SARAIVA_Saraiva.pdf)
     - period: "2022"
+      name: Tiphaine Bourgeois
       description: >-
-        **Tiphaine Bourgeois**, Graph Neural Network pour l’annotation automatique d’entités nommées imbriquées. Master Technologie des langues, Université de Strasbourg. Financement LabEx ASLAN.
+        Graph Neural Network pour l’annotation automatique d’entités nommées imbriquées. Master Technologie des langues, Université de Strasbourg. Financement LabEx ASLAN.
     - period: "2021"
+      name: Khaled Chabane
       description: >-
-        **Khaled Chabane**, Machine Learning et Word embeddings pour la classification et l’analyse d’articles encyclopédiques. M2 Informatique – Data Mining, Université Lumière Lyon 2. Financement LabEx ASLAN.
+        Machine Learning et Word embeddings pour la classification et l’analyse d’articles encyclopédiques. M2 Informatique – Data Mining, Université Lumière Lyon 2. Financement LabEx ASLAN.
         <br> [Report](/files/2021_rapport-stage_CHABANE_Khaled.pdf)
     - period: "2020"
+      name: Hussam Ghanem
       description: >-
-        **Hussam Ghanem**, Word embeddings et Deep Learning pour la segmentation automatique de textes et l’extraction d’information géographique. M2 Informatique – Sciences des données et des systèmes complexes, Université de Strasbourg. (co-supervised with Prof. Thierry Joliveau). Financement LabEx IMU.
+        Word embeddings et Deep Learning pour la segmentation automatique de textes et l’extraction d’information géographique. M2 Informatique – Sciences des données et des systèmes complexes, Université de Strasbourg. (co-supervised with Prof. Thierry Joliveau). Financement LabEx IMU.
         <br> [Report](/files/2020_rapport-stage_GHANEM_Hussam.pdf)
     - period: "2019"
+      name: Christopher Gizard
       description: >-
-        **Christopher Gizard**, Conception d’une méthode hybride d’extraction d’informations géographiques à partir de données textuelles. Université Claude Bernard Lyon 1 (co-supervised with Prof. Thierry Joliveau). Financement LabEx IMU.
+        Conception d’une méthode hybride d’extraction d’informations géographiques à partir de données textuelles. Université Claude Bernard Lyon 1 (co-supervised with Prof. Thierry Joliveau). Financement LabEx IMU.
         <br> [Report](/files/2019_rapport-stage_GIZARD_Christopher.pdf) [Slides](/files/2019_slides-soutenance-stage_GIZARD_Christopher.pdf)
     - period: "2019"
+      name: Fabien le Chevanton
       description: >-
-        **Fabien le Chevanton**, Extraction des connaissances relatives à la navigation maritime côtière à partir de données textuelles pour le peuplement d’ontologie. Université de Bretagne Occidentale (co-supervised with Prof. Eric Saux and Wissame Laddada). Financement Ecole navale.
+        Extraction des connaissances relatives à la navigation maritime côtière à partir de données textuelles pour le peuplement d’ontologie. Université de Bretagne Occidentale (co-supervised with Prof. Eric Saux and Wissame Laddada). Financement Ecole navale.
         <br> [Report](/files/2019_rapport-stage_LeCHEVANTON_Fabien.pdf)

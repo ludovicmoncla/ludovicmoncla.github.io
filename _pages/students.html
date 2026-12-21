@@ -16,6 +16,7 @@ author_profile: true
     {% endfor %}
   </nav>
 
+  {% assign records = site.data.hal | sort: "producedDate_s" | reverse %}
   {% for category in site.data.students %}
     <h2 id="{{ category.id }}">{{ category.title }}</h2>
     {% assign periods = category.entries | group_by: "period" %}
@@ -25,7 +26,22 @@ author_profile: true
         <dd>
           <ul>
             {% for entry in period.items %}
-              <li>{{ entry.description | markdownify | remove: '<p>' | remove: '</p>' }}</li>
+              {% assign author = entry.hal_name | default: entry.name %}
+              {% assign shared = records | where_exp: "paper", "paper.authFullName_s contains author" %}
+              <li>
+                <strong>{% if entry.profile %}<a href="{{ entry.profile | escape }}">{{ entry.name }}</a>{% else %}{{ entry.name }}{% endif %}</strong>, {{ entry.description | markdownify | remove: '<p>' | remove: '</p>' }}
+                <div class="student-papers" data-author="{{ author | escape }}" data-name="{{ entry.name | escape }}">
+                  <span class="no-papers"{% if shared.size > 0 %} hidden{% endif %}>Co-authored publications (0)</span>
+                  <details{% if shared.size == 0 %} hidden{% endif %}>
+                    <summary><span>Co-authored publications</span> <b>({{ shared.size }})</b></summary>
+                    <div class="references">
+                      {% for item in shared %}
+                        {% include hal-reference.html show_year=true %}
+                      {% endfor %}
+                    </div>
+                  </details>
+                </div>
+              </li>
             {% endfor %}
           </ul>
         </dd>
@@ -33,3 +49,6 @@ author_profile: true
     </dl>
   {% endfor %}
 </div>
+
+<script type="application/json" id="hal-dois">{{ site.data.hal_dois | jsonify }}</script>
+<script defer src="{{ site.baseurl }}/assets/js/publications.js?v={{ site.time | date: '%s' }}"></script>

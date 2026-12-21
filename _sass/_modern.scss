@@ -41,14 +41,18 @@ body {
 }
 h1, h2, h3, .author__name { color: var(--heading); }
 a, a:visited { color: var(--accent); }
-a:hover { color: var(--hover); text-decoration: underline; }
+// Override the theme's section-specific hover decorations.
+a:hover { color: var(--hover); text-decoration: none !important; }
+a:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
 .masthead {
   background: var(--surface);
   border-bottom: 1px solid $line;
   box-shadow: 0 3px 16px rgba(22,46,73,.04);
 }
 .greedy-nav a, .greedy-nav a:visited { color: var(--heading); font-weight: 600; }
-.greedy-nav .visible-links a:before, .greedy-nav button { background: $teal; }
+.greedy-nav .visible-links a:before { display: none; }
+.greedy-nav a:hover { color: var(--accent); }
+.greedy-nav button { background: $teal; }
 #main { margin-top: 2rem; }
 #main .sidebar { opacity: 1; }
 .author__avatar img { border: 3px solid var(--surface); box-shadow: 0 0 0 2px #bcdedb; }
@@ -115,7 +119,7 @@ a:hover { color: var(--hover); text-decoration: underline; }
   input { flex-grow: 2; }
 }
 #count { margin-top: .75em; font-size: .85em; }
-#papers {
+#papers, .student-papers .references {
   h2 small { color: var(--accent); font-size: .75em; font-weight: 500; }
   [hidden] { display: none; }
   article {
@@ -154,7 +158,6 @@ a:hover { color: var(--hover); text-decoration: underline; }
     &:hover, &:focus-visible {
       color: white;
       background: $ink;
-      text-decoration: underline;
     }
   }
 }
@@ -181,7 +184,7 @@ a:hover { color: var(--hover); text-decoration: underline; }
     font-size: 1.18em;
     line-height: 1.35;
     a { color: var(--heading); text-decoration: none; }
-    a:hover, a:focus-visible { text-decoration: underline; }
+    a:hover, a:focus-visible { color: var(--accent); }
   }
   .page__meta { color: var(--accent); font-weight: 600; }
   .talk-venue { color: var(--muted); font-size: .9em; margin: .35em 0 0; }
@@ -632,7 +635,7 @@ a:hover { color: var(--hover); text-decoration: underline; }
     font-weight: 550;
     text-decoration: none;
     overflow-wrap: anywhere;
-    &:hover, &:focus-visible { color: var(--accent); text-decoration: underline; }
+    &:hover, &:focus-visible { color: var(--accent); }
   }
 }
 
@@ -658,7 +661,7 @@ a:hover { color: var(--hover); text-decoration: underline; }
     line-height: 1.4;
     font-weight: 650;
     &[aria-current] { color: white; background: $teal; }
-    &:hover { text-decoration: underline; }
+    &:hover { box-shadow: inset 0 0 0 1px var(--accent); }
   }
 }
 .no-js .language-switch { display: none; }
@@ -721,13 +724,13 @@ a:hover { color: var(--hover); text-decoration: underline; }
     }
     .cv .cv-nav a { background: var(--tint); color: var(--tint-text); }
     .cv .cv-nav a:hover { background: $teal; color: white; }
-    #papers div a, .course-links a[href*="moodle"] { background: #482e26; color: #ffbf97; }
-    #papers div a[href^="https://doi.org/"] { background: #283c63; color: #c1d7ff; }
-    #papers div a.full-text, .cv a[href^="/files/"], .cv dd a[href^="https://theses.fr/"] {
+    #papers div a, .references div a, .course-links a[href*="moodle"] { background: #482e26; color: #ffbf97; }
+    #papers div a[href^="https://doi.org/"], .references div a[href^="https://doi.org/"] { background: #283c63; color: #c1d7ff; }
+    #papers div a.full-text, .references div a.full-text, .cv a[href^="/files/"], .cv dd a[href^="https://theses.fr/"] {
       background: var(--tint);
       color: var(--tint-text);
     }
-    #papers div a:hover, .course-links a:hover { text-decoration: underline; }
+    #papers div a:hover, .references div a:hover, .course-links a:hover { box-shadow: inset 0 0 0 1px currentColor; }
     #talk-map {
       background: var(--canvas);
       .leaflet-tile-pane { filter: invert(1) hue-rotate(180deg) brightness(.85) saturate(.6); }
@@ -739,3 +742,30 @@ a:hover { color: var(--hover); text-decoration: underline; }
 }
 
 .changing-theme * { transition: none !important; }
+
+.student-papers {
+  margin-top: .5em;
+  [hidden] { display: none; }
+  .no-papers { color: var(--muted); font-size: .85em; }
+  summary {
+    width: fit-content;
+    cursor: pointer;
+    background: var(--tint);
+    color: var(--tint-text);
+    border-radius: 1.2em;
+    padding: .3em .8em;
+    font-size: .85em;
+    font-weight: 600;
+    &:hover, &:focus-visible { box-shadow: inset 0 0 0 1px currentColor; }
+  }
+  .references {
+    margin-top: .6em;
+    article {
+      padding: .75em .9em;
+      background: var(--canvas);
+      box-shadow: none;
+      margin-bottom: .45em;
+    }
+    h3 { font-size: .96em; }
+  }
+}
