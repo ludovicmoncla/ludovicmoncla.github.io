@@ -699,7 +699,7 @@ a:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
     background: var(--canvas);
     .greedy-nav, .greedy-nav .hidden-links, .page__footer, .notice,
     .archive__item-teaser, .pagination a, .pagination--pager,
-    .author__urls, .sidebar .btn, code, pre, th, td {
+    .sidebar .btn, code, pre, th, td {
       color: var(--text);
       background-color: var(--surface);
       border-color: var(--line);
@@ -712,6 +712,7 @@ a:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
     }
     .page__footer a, .page__meta, .page__date, .page__footer-follow,
     .author__urls a, .archive__item-title a { color: var(--muted); }
+    .author__urls .fa-github { color: var(--heading); }
     .notice a, .pagination a:hover, .author__urls a:hover { color: var(--accent); }
     .author__avatar img { box-shadow: 0 0 0 2px var(--rail); }
     .project-timeline {
