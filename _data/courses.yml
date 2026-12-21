@@ -53,14 +53,14 @@
   school: insa
   start: 2018
   end: 2022
-  level: "4th year"
+  level: "3rd year"
   format: TP (practicals)
 
 - title: "Modélisation et conception orientée objets"
   school: insa
   start: 2018
   end: 2022
-  level: "5th year"
+  level: "3rd year"
   format: TP (practicals)
 
 - title: "Bases de données et XML"
