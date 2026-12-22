@@ -31,6 +31,10 @@ I study how to extract knowledge from text and represent it in knowledge graphs 
       <time datetime="{{ entry.date | date: '%Y-%m-%d' }}">{{ entry.date | date: "%d %b %Y" }}</time>
       <span>
         <a href="{{ entry.url | relative_url }}">{{ entry.title | escape }}</a>
+        {% case entry.type %}
+          {% when "Conference talk", "Talk", "Invited talk" %}
+            {% if entry.venue and entry.venue != blank %}<small> · {{ entry.venue | escape }}</small>{% endif %}
+        {% endcase %}
         {% if entry.location != blank %}<small> · {{ entry.location | escape }}</small>{% endif %}
       </span>
     </li>
